@@ -1,5 +1,7 @@
 # IBPS RRB PO & Clerk Mains 2025 — Verbatim Memory-Based PYQs
 
+> **Vault Navigation**: [[00_START_HERE|Start Here]] · [[PYQ_Analysis|PYQ Analysis]]
+
 > [!NOTE]
 > **Strict PYQ Integrity**: Every entry below (`264` questions) is extracted verbatim from archived memory-based coaching PDFs (`source_tier: 2`). Answers & explanations match the published source keys. Expected 2026 practice items are kept strictly separate inside `05_Resources/Question_Bank/question_bank.json` (`label: "expected"`).
 

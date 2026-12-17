@@ -1,5 +1,7 @@
 # Verbatim Official Syllabus & Pattern Extract — IBPS CRP-RRBs-XV (Officer Scale-II: IT Officer)
 
+> **Vault Navigation**: [[00_START_HERE|Start Here]] · [[Exam_Brief|Exam Brief]] · [[Detailed_Syllabus_Map|Detailed Syllabus Map]]
+
 - **Notification Name**: Common Recruitment Process for Recruitment of Officers (Scale-I, II & III) and Office Assistants (Multipurpose) in Regional Rural Banks (RRBs) — CRP RRBs XV
 - **Notification Date**: `2026-09-01` (Revised PDF dated `2026-10-05` checked; identical on Clauses B.VI, D, E, F, G, J, K)
 - **Official Source URL**: https://www.ibps.in/wp-content/uploads/CRP-RRBs-XV-notification_Revised.pdf

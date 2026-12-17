@@ -210,7 +210,7 @@ Evaluated: **`FROM / JOIN` $\to$ `WHERE` $\to$ `GROUP BY` $\to$ `HAVING` $\to$ `
   - **Triggers**: `CREATE TRIGGER name BEFORE INSERT ON Employee FOR EACH ROW ...`
   - **Views & Cursors**: Virtual saved queries (`CREATE VIEW`); **Cursors** process query results row-by-row via `DECLARE -> OPEN -> FETCH -> CLOSE`.
 
-**Data Warehousing & NoSQL Quick Map** (see `[[Banking Technology and Emerging IT]]` for enterprise DW/BI):
+**Data Warehousing & NoSQL Quick Map** (see [[Banking Technology and Emerging IT]] for enterprise DW/BI):
 - **Star Schema**: One central Fact table linked to denormalized Dimension tables (faster joins). **Snowflake Schema**: Normalized sub-dimensions (less redundancy, more joins). **Fact Constellation (Galaxy)**: Multiple fact tables sharing common dimension tables.
 - **OLAP Operations**: **Roll-up** (aggregate up hierarchy), **Drill-down** (detail down), **Slice** (fix one dimension to extract a sub-cube), **Dice** (range selection on $\ge 2$ dimensions), **Pivot** (rotate axes). A **Cuboid** represents a summarized slice/view of the multidimensional data cube.
 - **NoSQL Families**: **Document** (MongoDB — supports replication for high availability & sharding for horizontal scale), **Key-Value** (Redis), **Column-Family / Wide-Column** (Apache Cassandra, HBase), **Graph** (Neo4j).
@@ -230,6 +230,10 @@ Evaluated: **`FROM / JOIN` $\to$ `WHERE` $\to$ `GROUP BY` $\to$ `HAVING` $\to$ `
 - [[Web Technologies and Server Stack]]
 - [[Banking Technology and Emerging IT]]
 - [[Computer Fundamentals Hardware and Memory]]
+- [[MS Office Suite Word Excel PowerPoint]]
+- [[Networking Internet Ports and Cyber Hygiene]]
+- [[Reading Comprehension and Cloze Test]]
+- [[01_Study_Plan|3-Day Study Plan]]
 
 ## Likely questions and PYQs
 

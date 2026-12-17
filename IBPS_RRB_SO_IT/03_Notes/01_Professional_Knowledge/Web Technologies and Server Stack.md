@@ -116,6 +116,8 @@ The sequence diagram traces a dynamic server-side web request across client, app
 - [[Data Communication and Computer Networks]]
 - [[Information Security and Cryptography]]
 - [[Networking Internet Ports and Cyber Hygiene]]
+- [[Software Engineering and Testing]]
+- [[01_Study_Plan|3-Day Study Plan]]
 
 ## Likely questions and PYQs
 

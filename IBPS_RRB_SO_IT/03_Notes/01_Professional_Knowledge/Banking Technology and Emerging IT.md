@@ -140,6 +140,9 @@ The diagram tracks a card or ATM transaction end-to-end through the banking swit
 - [[Data Communication and Computer Networks]]
 - [[Digital Payments and NPCI Systems]]
 - [[Networking Internet Ports and Cyber Hygiene]]
+- [[Banking and Financial Current Affairs Jun-Dec 2026]]
+- [[Software Engineering and Testing]]
+- [[01_Study_Plan|3-Day Study Plan]]
 
 ## Likely questions and PYQs
 

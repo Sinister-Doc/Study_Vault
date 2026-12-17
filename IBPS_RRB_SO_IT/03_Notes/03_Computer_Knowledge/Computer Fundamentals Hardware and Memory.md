@@ -120,6 +120,11 @@ The memory hierarchy diagram orders computer storage from the CPU core outward. 
 - [[Number Systems Logic and Abbreviations]]
 - [[Operating Systems Extensions and Shortcuts]]
 - [[Networking Internet Ports and Cyber Hygiene]]
+- [[DBMS and SQL Fundamentals]]
+- [[Data Communication and Computer Networks]]
+- [[MS Office Suite Word Excel PowerPoint]]
+- [[Operating Systems and Linux]]
+- [[01_Study_Plan|3-Day Study Plan]]
 
 ## Likely questions and PYQs
 

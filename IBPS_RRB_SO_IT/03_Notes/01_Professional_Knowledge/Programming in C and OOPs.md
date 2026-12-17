@@ -148,6 +148,7 @@ In OOP, a **class** is a user-defined blueprint specifying data attributes (stat
 - [[Web Technologies and Server Stack]]
 - [[Software Engineering and Testing]]
 - [[Number Systems Logic and Abbreviations]]
+- [[01_Study_Plan|3-Day Study Plan]]
 
 ## Likely questions and PYQs
 

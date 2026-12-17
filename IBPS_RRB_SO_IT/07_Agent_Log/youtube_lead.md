@@ -1,5 +1,7 @@
 # YouTube curation log — Lead agent
 
+> **Vault Navigation**: [[00_START_HERE|Start Here]] · [[YouTube_Resources|YouTube Resources]] · [[Key_Video_Study_Notes|Video Study Notes]]
+
 Retrieved & verified via YouTube oEmbed + page metadata on `2026-12-17`. Coursework, study marathons, PYQ practice, and paper-pattern videos only (no notification or application-form videos).
 
 | Title | Channel | URL | Duration | Topic / Syllabus ID | Why chosen |

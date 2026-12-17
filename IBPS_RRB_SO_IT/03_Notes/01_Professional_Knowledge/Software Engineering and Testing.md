@@ -133,6 +133,8 @@ Estimates Effort ($\text{Person-Months} = a \cdot (\text{KLOC})^b$) and Developm
 - [[Computer Organization and Compiler Design]]
 - [[Banking Technology and Emerging IT]]
 - [[Operating Systems and Linux]]
+- [[Data Structures and Algorithms]]
+- [[01_Study_Plan|3-Day Study Plan]]
 
 ## Likely questions and PYQs
 

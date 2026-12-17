@@ -104,6 +104,8 @@ This routing diagram contrasts RBI-operated core systems (`RTGS`, `NEFT`, `e₹`
 - [[RBI Circulars and MPC Tracker 2026]]
 - [[Financial Markets and Banking Instruments]]
 - [[Indian Banking Structure and Regulators]]
+- [[Number Systems Logic and Abbreviations]]
+- [[01_Study_Plan|3-Day Study Plan]]
 
 ## Likely questions and PYQs
 

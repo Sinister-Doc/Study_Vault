@@ -149,6 +149,8 @@ The conversion graph highlights Binary as the universal pivot across bases. Grou
 - [[Operating Systems Extensions and Shortcuts]]
 - [[Networking Internet Ports and Cyber Hygiene]]
 - [[Digital Payments and NPCI Systems]]
+- [[Programming in C and OOPs]]
+- [[01_Study_Plan|3-Day Study Plan]]
 
 ## Likely questions and PYQs
 

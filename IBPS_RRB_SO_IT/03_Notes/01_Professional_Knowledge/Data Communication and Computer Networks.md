@@ -212,6 +212,8 @@ The DNS resolution flowchart illustrates the exact hierarchical lookup sequence 
 - [[Operating Systems and Linux]]
 - [[Web Technologies and Server Stack]]
 - [[Computer Fundamentals Hardware and Memory]]
+- [[Banking Technology and Emerging IT]]
+- [[01_Study_Plan|3-Day Study Plan]]
 
 ## Likely questions and PYQs
 

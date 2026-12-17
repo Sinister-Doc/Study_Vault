@@ -133,6 +133,11 @@ The diagram above maps India's apex financial governance architecture under the 
 - [[NPA Basel PSL and Inclusion Schemes]]
 - [[RBI Circulars and MPC Tracker 2026]]
 - [[Banking and Financial Current Affairs Jun-Dec 2026]]
+- [[Digital Payments and NPCI Systems]]
+- [[Financial Markets and Banking Instruments]]
+- [[Reading Comprehension and Cloze Test]]
+- [[Union Budget 2026-27 and Financial Acts]]
+- [[01_Study_Plan|3-Day Study Plan]]
 
 ## Likely questions and PYQs
 

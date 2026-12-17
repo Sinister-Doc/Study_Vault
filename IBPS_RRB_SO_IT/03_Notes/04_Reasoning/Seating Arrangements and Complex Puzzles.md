@@ -50,6 +50,8 @@ The workflow diagram above shows how to avoid puzzle-induced time traps in a str
 - [[Syllogism Inequalities Coding and Input Output]]
 - [[Blood Relations Directions Ranking and Series]]
 - [[Data Sufficiency and Critical Reasoning]]
+- [[Reading Comprehension and Cloze Test]]
+- [[01_Study_Plan|3-Day Study Plan]]
 
 ## Likely questions and PYQs
 

@@ -80,6 +80,7 @@ This scheme ecosystem diagram maps each citizen segment—unbanked households, f
 - [[RBI Circulars and MPC Tracker 2026]]
 - [[Union Budget 2026-27 and Financial Acts]]
 - [[Financial Markets and Banking Instruments]]
+- [[01_Study_Plan|3-Day Study Plan]]
 
 ## Likely questions and PYQs
 

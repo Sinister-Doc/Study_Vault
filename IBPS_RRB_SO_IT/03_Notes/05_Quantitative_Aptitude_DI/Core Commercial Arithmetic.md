@@ -67,6 +67,8 @@ The pricing triangle diagram connects Cost Price, Marked Price, and Selling Pric
 - [[Speed Maths Approximation Series and Quadratics]]
 - [[Data Interpretation and Data Sufficiency]]
 - [[Applied Arithmetic Mensuration and Probability]]
+- [[Reading Comprehension and Cloze Test]]
+- [[01_Study_Plan|3-Day Study Plan]]
 
 ## Likely questions and PYQs
 

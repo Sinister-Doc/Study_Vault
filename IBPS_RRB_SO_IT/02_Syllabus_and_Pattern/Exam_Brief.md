@@ -1,5 +1,7 @@
 # Exam brief: IBPS RRB Officer Scale-II (Specialist Cadre — Information Technology Officer) [CRP-RRBs-XV]
 
+> **Vault Navigation**: [[00_START_HERE|Start Here]] · [[01_Study_Plan|Study Plan]] · [[Detailed_Syllabus_Map|Detailed Syllabus Map]] · [[Traceability_Matrix|Traceability Matrix]] · [[Discrepancy_Log|Discrepancy Log]] · [[Official_Section_D_Verbatim|Verbatim Official Extract]] · [[Source_Registry|Source Registry]] · [[PYQ_Analysis|PYQ Analysis]] · [[06_Mock_Tests/README|Mock Test Guide]]
+
 Source: CRP RRBs XV Detailed Notification dated `2026-09-01` ([official revised PDF](https://www.ibps.in/wp-content/uploads/CRP-RRBs-XV-notification_Revised.pdf), local copy `CRP-RRBs-XV-notification.pdf`, retrieved `2026-12-17`), IBPS Tentative Calendar 2026–27 dated `2026-01-16` ([PDF](https://www.ibps.in/wp-content/uploads/IBPS_CALENDAR_2026-27_final.pdf)), and IBPS Rural Banks XV Portal ([rural-bank-xv](https://www.ibps.in/index.php/rural-bank-xv/)).
 
 Corrigenda / addenda & official notices retrieved `2026-12-17`:

@@ -61,6 +61,7 @@ The DI workflow prevents the two costliest errors in Scale-II papers: misreading
 - [[Speed Maths Approximation Series and Quadratics]]
 - [[Core Commercial Arithmetic]]
 - [[Applied Arithmetic Mensuration and Probability]]
+- [[01_Study_Plan|3-Day Study Plan]]
 
 ## Likely questions and PYQs
 

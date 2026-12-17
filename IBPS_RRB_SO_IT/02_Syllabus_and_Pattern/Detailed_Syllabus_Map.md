@@ -1,5 +1,7 @@
 # Detailed Syllabus Map — IBPS RRB Officer Scale-II (IT Officer) [CRP-RRBs-XV]
 
+> **Vault Navigation**: [[00_START_HERE|Start Here]] · [[Exam_Brief|Exam Brief]] · [[Official_Section_D_Verbatim|Verbatim Official Extract]] · [[Traceability_Matrix|Traceability Matrix]] · [[Discrepancy_Log|Discrepancy Log]] · [[01_Study_Plan|Study Plan]]
+
 > [!NOTE]
 > **Official Status**: IBPS publishes only the 6 section titles in Clause D and desirable IT stack (`ASP, PHP, C++, Java, VB, VC, OCP etc.`) in Clause B.VI of the [CRP-RRBs-XV Notification](https://www.ibps.in/wp-content/uploads/CRP-RRBs-XV-notification_Revised.pdf). Unit, topic, and subtopic granularity below is triangulated from **Oliveboard**, **ixamBee**, **Adda247 / BankersAdda 2025 Exam Analysis**, **Testbook**, and **The Victory Key** (all retrieved `2026-12-17`). Topic-level priority tags and weightage notes are **estimates** derived from past exam analyses (not official IBPS weightages) and supplement—never replace—the locked syllabus.
 

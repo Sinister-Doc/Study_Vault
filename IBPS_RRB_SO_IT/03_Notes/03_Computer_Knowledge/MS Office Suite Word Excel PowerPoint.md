@@ -132,6 +132,7 @@ The suite map contrasts the four primary Microsoft Office applications across fo
 - [[Computer Fundamentals Hardware and Memory]]
 - [[DBMS and SQL Fundamentals]]
 - [[Networking Internet Ports and Cyber Hygiene]]
+- [[01_Study_Plan|3-Day Study Plan]]
 
 ## Likely questions and PYQs
 

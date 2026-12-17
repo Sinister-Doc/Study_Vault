@@ -1,5 +1,7 @@
 # YouTube Transcript & Study Reference Notes (Personal Study Reference Only)
 
+> **Vault Navigation**: [[00_START_HERE|Start Here]] · [[01_Study_Plan|Study Plan]] · [[YouTube_Resources|YouTube Resources]] · [[PYQ_Analysis|PYQ Analysis]] · [[youtube_lead|YouTube Curation Log]]
+
 > **Source notice**: Excerpts below capture key topic breakdowns, exam-trend counts, and syllabus guidance from retrieved video transcripts (`2026-12-17`) strictly as personal study references.
 
 ## 1. IBPS SO IT Officer 2026 Orientation & 2025 Paper Breakdown (`2t2QT9zEG9A` — Vivek Pandey, Adda247)

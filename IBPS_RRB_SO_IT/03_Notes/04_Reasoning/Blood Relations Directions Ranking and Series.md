@@ -58,6 +58,7 @@ The diagram outlines the fast vector approach for Direction Sense problems. Chec
 - [[Seating Arrangements and Complex Puzzles]]
 - [[Syllogism Inequalities Coding and Input Output]]
 - [[Data Sufficiency and Critical Reasoning]]
+- [[01_Study_Plan|3-Day Study Plan]]
 
 ## Likely questions and PYQs
 

@@ -142,6 +142,11 @@ The protocol map separates name resolution, web access, and the three email prot
 - [[DBMS and SQL Fundamentals]]
 - [[Banking Technology and Emerging IT]]
 - [[Operating Systems Extensions and Shortcuts]]
+- [[Computer Fundamentals Hardware and Memory]]
+- [[MS Office Suite Word Excel PowerPoint]]
+- [[Number Systems Logic and Abbreviations]]
+- [[Web Technologies and Server Stack]]
+- [[01_Study_Plan|3-Day Study Plan]]
 
 ## Likely questions and PYQs
 

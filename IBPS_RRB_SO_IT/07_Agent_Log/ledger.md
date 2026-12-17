@@ -1,7 +1,7 @@
 <!-- examkit-ledger v1 -->
 # Task ledger
 
-Status is one of todo | doing | done. Resume from the first `doing`, else the first `todo`.
+Status is one of todo | doing | done. Resume from the first `doing`, else the first `todo`. Back to [[00_START_HERE|Start Here]] · [[decisions|Decisions]] · [[qa_report|QA Report]].
 
 - [done] T001 | Phase 0: Setup, env check, tool smoke test, init, decisions log
 - [done] T002 | Phase 1: Official framework, corrigenda check, Exam_Brief.md and exam_config.json

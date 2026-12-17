@@ -56,6 +56,7 @@ The flow diagram captures the three-glance protocol for Machine Input-Output: ch
 - [[Seating Arrangements and Complex Puzzles]]
 - [[Blood Relations Directions Ranking and Series]]
 - [[Data Sufficiency and Critical Reasoning]]
+- [[01_Study_Plan|3-Day Study Plan]]
 
 ## Likely questions and PYQs
 

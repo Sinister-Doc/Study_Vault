@@ -175,6 +175,8 @@ The perimeter defense-in-depth diagram shows how layered network security isolat
 - [[DBMS and SQL Fundamentals]]
 - [[Web Technologies and Server Stack]]
 - [[Banking Technology and Emerging IT]]
+- [[Operating Systems and Linux]]
+- [[01_Study_Plan|3-Day Study Plan]]
 
 ## Likely questions and PYQs
 

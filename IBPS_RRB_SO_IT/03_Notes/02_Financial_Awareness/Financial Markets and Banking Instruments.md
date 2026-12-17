@@ -125,6 +125,8 @@ The diagram splits India's financial markets along the **1-year maturity boundar
 - [[Digital Payments and NPCI Systems]]
 - [[Union Budget 2026-27 and Financial Acts]]
 - [[Banking and Financial Current Affairs Jun-Dec 2026]]
+- [[Government Financial Inclusion and Rural Schemes 2026]]
+- [[01_Study_Plan|3-Day Study Plan]]
 
 ## Likely questions and PYQs
 

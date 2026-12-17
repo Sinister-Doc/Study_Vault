@@ -2,7 +2,7 @@
 
 - **Start Date**: `2026-12-17`
 - **Exam Date**: **`2026-12-20`** (**3 days available**: Dec 17, Dec 18, Dec 19)
-- **Track**: **Compressed Time-Boxed High-Yield Sprint** (prioritizing **Professional Knowledge**, **Financial Awareness**, and **Computer Knowledge**, reinforced with **Reasoning**, **Quant & DI**, and **English** mocks)
+- **Track**: **Compressed Time-Boxed High-Yield Sprint** (prioritizing **Professional Knowledge**, **Financial Awareness**, and **Computer Knowledge**, reinforced with **Reasoning**, **Quant & DI**, and **English** mocks) — Back to [[00_START_HERE|Vault Index]] · [[Detailed_Syllabus_Map|Syllabus Map]] · [[06_Mock_Tests/README|Mock Test Guide]]
 
 ## Core Sprint Principles
 
@@ -87,8 +87,8 @@
 
 ### Block B: Rapid Quick-Revision & Video Walkthroughs (`3` hrs)
 - [ ] Read ONLY the `> [!summary] Quick revision` boxes across all `10` IT notes (`03_Notes/01_Professional_Knowledge/`) and `10` FA + CA notes (`03_Notes/02_Financial_Awareness/` + `04_Current_Affairs_GK/`)
-- [ ] Watch selective high-ROI revision sessions from `[[YouTube_Resources]]` for weak spots (e.g., Vivek Pandey 2025 IT Officer breakdown, BankExamsToday Financial Awareness trend analysis, Vivek Sir Dec 2026 Computer Marathon)
-- [ ] Review missed Qs from `Full_Scale2_IT_v1..v3` and revisit corresponding entries in `[[PYQ_Analysis]]`
+- [ ] Watch selective high-ROI revision sessions from [[YouTube_Resources]] (see summary in [[Key_Video_Study_Notes]]) for weak spots (e.g., Vivek Pandey 2025 IT Officer breakdown, BankExamsToday Financial Awareness trend analysis, Vivek Sir Dec 2026 Computer Marathon)
+- [ ] Review missed Qs from `Full_Scale2_IT_v1..v3` and revisit corresponding entries in [[PYQ_Analysis]]
 
 ### Block C: Logistics & Calm Shutdown (Evening — finish by 21:30 IST)
 - [ ] Pack documents per Notification Clauses D & N: Call Letter with pasted photo, **1 identical spare photo**, **original Photo ID + 1 photocopy**, pens

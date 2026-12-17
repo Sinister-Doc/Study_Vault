@@ -119,6 +119,9 @@ This diagram highlights the twin pillars of **Union Budget 2026–27**: steady f
 - [[Indian Banking Structure and Regulators]]
 - [[Financial Markets and Banking Instruments]]
 - [[NPA Basel PSL and Inclusion Schemes]]
+- [[Government Financial Inclusion and Rural Schemes 2026]]
+- [[Monetary Policy and RBI Tools]]
+- [[01_Study_Plan|3-Day Study Plan]]
 
 ## Likely questions and PYQs
 

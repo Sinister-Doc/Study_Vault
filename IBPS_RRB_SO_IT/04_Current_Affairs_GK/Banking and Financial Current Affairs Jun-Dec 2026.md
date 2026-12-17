@@ -93,6 +93,11 @@ This chronological timeline groups the six busiest months before the **20 Decemb
 - [[Banking Technology and Emerging IT]]
 - [[Regulatory Heads and Appointments Dec 2026]]
 - [[Union Budget 2026-27 and Financial Acts]]
+- [[Financial Markets and Banking Instruments]]
+- [[Government Financial Inclusion and Rural Schemes 2026]]
+- [[Indian Banking Structure and Regulators]]
+- [[NPA Basel PSL and Inclusion Schemes]]
+- [[01_Study_Plan|3-Day Study Plan]]
 
 ## Likely questions and PYQs
 

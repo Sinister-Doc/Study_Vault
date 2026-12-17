@@ -189,7 +189,7 @@ The virtual address translation diagram traces how the Memory Management Unit (M
 | `grep` | Pattern search in text (`-i` ignore case, `-v` invert match, `-c` count lines, `-n` line numbers, `-r` recursive, `-E` extended regex) | Regex anchors: `^` start of line, `$` end of line |
 | `sed` | Stream editor (`sed 's/old/new/g' file`, `-i` in-place edit) | Without `g`, replaces only the **first** match per line |
 | `awk` | Field-based text processing (`awk -F':' '{print $1, $NF}' /etc/passwd`) | `$0` = whole line, `$1` = 1st field, `$NF` = last field, `NR` = current line number |
-| `nmap` / `tcpdump` | `nmap`: network port scanner/auditor; `tcpdump`: CLI packet sniffer | Covered further in `[[Information Security and Cryptography]]` |
+| `nmap` / `tcpdump` | `nmap`: network port scanner/auditor; `tcpdump`: CLI packet sniffer | Covered further in [[Information Security and Cryptography]] |
 | **Bash Special Vars** | **`$?`** = exit status of **last executed command** (`0` = success); `$$` = current shell PID; `$!` = last background job PID; `$#` = arg count; `$@` = all positional args | Standard Bash `for` loop: `for i in 1 2 3; do echo $i; done` (`$(cmd)` for command substitution) |
 
 ## Mnemonics
@@ -207,6 +207,9 @@ The virtual address translation diagram traces how the Memory Management Unit (M
 - [[Information Security and Cryptography]]
 - [[Data Structures and Algorithms]]
 - [[Computer Fundamentals Hardware and Memory]]
+- [[Operating Systems Extensions and Shortcuts]]
+- [[Software Engineering and Testing]]
+- [[01_Study_Plan|3-Day Study Plan]]
 
 ## Likely questions and PYQs
 

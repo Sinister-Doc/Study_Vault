@@ -134,6 +134,8 @@ The layered diagram illustrates how user requests cross the OS boundary. Applica
 - [[Computer Fundamentals Hardware and Memory]]
 - [[MS Office Suite Word Excel PowerPoint]]
 - [[Networking Internet Ports and Cyber Hygiene]]
+- [[Number Systems Logic and Abbreviations]]
+- [[01_Study_Plan|3-Day Study Plan]]
 
 ## Likely questions and PYQs
 

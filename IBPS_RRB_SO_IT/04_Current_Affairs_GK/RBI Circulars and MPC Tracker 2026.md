@@ -98,6 +98,9 @@ This process diagram captures RBI's **November 27, 2026 KYC Money Mule SOP** (ef
 - [[Banking and Financial Current Affairs Jun-Dec 2026]]
 - [[NPA Basel PSL and Inclusion Schemes]]
 - [[Digital Payments and NPCI Systems]]
+- [[Government Financial Inclusion and Rural Schemes 2026]]
+- [[Regulatory Heads and Appointments Dec 2026]]
+- [[01_Study_Plan|3-Day Study Plan]]
 
 ## Likely questions and PYQs
 

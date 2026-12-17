@@ -60,6 +60,7 @@ Scale-II Cloze Tests increasingly ask two formats: **standard 5–7 blank editor
 - [[Grammar Error Spotting and Sentence Improvement]]
 - [[Para Jumbles Match Columns and Vocabulary]]
 - [[Data Sufficiency and Critical Reasoning]]
+- [[01_Study_Plan|3-Day Study Plan]]
 
 ## Likely questions and PYQs
 

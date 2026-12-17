@@ -143,6 +143,8 @@ The diagram tracks source translation from character stream to running memory im
 - [[Computer Fundamentals Hardware and Memory]]
 - [[Number Systems Logic and Abbreviations]]
 - [[Software Engineering and Testing]]
+- [[Data Structures and Algorithms]]
+- [[01_Study_Plan|3-Day Study Plan]]
 
 ## Likely questions and PYQs
 

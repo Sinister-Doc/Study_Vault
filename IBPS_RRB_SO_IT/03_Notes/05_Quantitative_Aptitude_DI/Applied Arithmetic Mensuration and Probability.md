@@ -63,6 +63,7 @@ The Alligation cross diagram ensures quantities end up under the correct ingredi
 - [[Speed Maths Approximation Series and Quadratics]]
 - [[Data Interpretation and Data Sufficiency]]
 - [[Core Commercial Arithmetic]]
+- [[01_Study_Plan|3-Day Study Plan]]
 
 ## Likely questions and PYQs
 

@@ -7,23 +7,23 @@
 
 ## How to Use This Vault (3-Day Sprint)
 
-1. Read `[[Exam_Brief]]` first for the exact `6`-section marking split (`0.5M` vs `1.0M`), sectional cut-off rules, and **20 Dec 2026** venue requirements.
-2. Follow `[[01_Study_Plan]]` day by day (`Dec 17`, `Dec 18`, `Dec 19`) — prioritized around **Professional Knowledge (IT)**, **Financial Awareness**, and **Computer Knowledge**, followed by **Reasoning**, **Quant & DI**, and **English**.
-3. Study from the `36` Obsidian notes in `03_Notes/` and `04_Current_Affairs_GK/` (all notes stamped `2026-12-17`, validated against primary sources in `[[fact_check_ledger]]`, zero dead links, all `41` Mermaid diagrams SVG-verified).
-4. Reinforce with curated external video sessions and full PDFs in `[[YouTube_Resources]]` (`27` verified videos) and verbatim past-paper sets in `05_Resources/PYQ_Archive/` (`1,802` verbatim PYQs analysed in `[[PYQ_Analysis]]`).
-5. Practice under real exam pressure in [06_Mock_Tests/README.md](06_Mock_Tests/README.md): **3 Full-Length CBT Mocks** (`240 Qs`) + **12 Subject-Wise CBT Mocks** (`40 Qs` each, zero overlap within full mocks and within sectional tracks).
+1. Read [[Exam_Brief]] first for the exact `6`-section marking split (`0.5M` vs `1.0M`), sectional cut-off rules, and **20 Dec 2026** venue requirements.
+2. Follow [[01_Study_Plan]] day by day (`Dec 17`, `Dec 18`, `Dec 19`) — prioritized around **Professional Knowledge (IT)**, **Financial Awareness**, and **Computer Knowledge**, followed by **Reasoning**, **Quant & DI**, and **English**.
+3. Study from the `36` Obsidian notes in `03_Notes/` and `04_Current_Affairs_GK/` (all notes stamped `2026-12-17`, validated against primary sources in [[fact_check_ledger]], zero dead links, all `41` Mermaid diagrams SVG-verified).
+4. Reinforce with curated external video sessions and full PDFs in [[YouTube_Resources]] (`27` verified videos, plus [[Key_Video_Study_Notes]]) and verbatim past-paper sets in `05_Resources/PYQ_Archive/` (`1,802` verbatim PYQs analysed in [[PYQ_Analysis]]).
+5. Practice under real exam pressure in [[06_Mock_Tests/README|Mock Test Guide]] ([06_Mock_Tests/README.md](06_Mock_Tests/README.md)): **3 Full-Length CBT Mocks** (`240 Qs`) + **12 Subject-Wise CBT Mocks** (`40 Qs` each, zero overlap within full mocks and within sectional tracks).
 
 ## Folder Map
 
-- `[[Exam_Brief]]` (`02_Syllabus_and_Pattern/Exam_Brief.md`) — Official rules, 6-section exam table, 182 RRB-wise vacancies, and CBT-to-Interview weightage (`80:20`).
-- `[[Detailed_Syllabus_Map]]` (`02_Syllabus_and_Pattern/Detailed_Syllabus_Map.md`) — Triangulated `32`-unit syllabus mapping official outline + Scale-II IT trends.
-- `[[Traceability_Matrix]]` (`02_Syllabus_and_Pattern/Traceability_Matrix.md`) — Syllabus coverage ledger (**32 covered, 0 partial, 0 missing**).
-- `[[Discrepancy_Log]]` (`02_Syllabus_and_Pattern/Discrepancy_Log.md`) — Official vs coaching site discrepancies resolved strictly in favour of IBPS notices.
+- [[Exam_Brief]] (`02_Syllabus_and_Pattern/Exam_Brief.md`) — Official rules, 6-section exam table, 182 RRB-wise vacancies, and CBT-to-Interview weightage (`80:20`).
+- [[Detailed_Syllabus_Map]] (`02_Syllabus_and_Pattern/Detailed_Syllabus_Map.md`) — Triangulated `32`-unit syllabus mapping official outline + Scale-II IT trends, anchored in [[Official_Section_D_Verbatim]].
+- [[Traceability_Matrix]] (`02_Syllabus_and_Pattern/Traceability_Matrix.md`) — Syllabus coverage ledger (**32 covered, 0 partial, 0 missing**).
+- [[Discrepancy_Log]] (`02_Syllabus_and_Pattern/Discrepancy_Log.md`) — Official vs coaching site discrepancies resolved strictly in favour of IBPS notices.
 - `03_Notes/` — `32` topic notes across `01_Professional_Knowledge/` (`10`), `02_Financial_Awareness/` (`6`), `03_Computer_Knowledge/` (`5`), `04_Reasoning/` (`4`), `05_Quantitative_Aptitude_DI/` (`4`), and `06_English_Language/` (`3`).
 - `04_Current_Affairs_GK/` — `4` current affairs & RBI Circular digests (`As of 2026-12-17`, covering last 12 months heavily weighted to June–December 2026 + Dec 4 MPC `6.00%` repo rate).
-- `[[Source_Registry]]`, `[[YouTube_Resources]]`, `[[PYQ_Analysis]]` (`05_Resources/`) — Downloaded memory-based PDFs (`05_Resources/PYQ_Archive/pdfs/`), `9` readable verbatim PYQ archives (`1,802` PYQs), and `question_bank.json` (`2,156` verified Qs).
-- [Mock Test Guide](06_Mock_Tests/README.md) (`06_Mock_Tests/`) — `3` Full-Length (`240Q`) + `12` Sectional (`40Q`) offline browser CBT HTMLs.
-- `07_Agent_Log/` — Audit logs (`ledger.md`, `decisions.md`, `fact_check_ledger.md`, `_Unverified_Parking_Lot.md`, `qa_report.md`).
+- [[Source_Registry]], [[YouTube_Resources]], [[Key_Video_Study_Notes]], [[PYQ_Analysis]] (`05_Resources/`) — Downloaded memory-based PDFs (`05_Resources/PYQ_Archive/pdfs/`), `9` readable verbatim PYQ archives ([[2025_IBPS_SO_IT_Mains|2025 SO IT]], [[2024_IBPS_SO_IT_Mains|2024 SO IT]], [[2023_IBPS_SO_IT_Mains|2023 SO IT]], [[2022_IBPS_SO_IT_Mains|2022 SO IT]], [[2023_IBPS_RRB_Scale2_GBO|2023 Scale-II]], [[2025_IBPS_RRB_PO_Clerk_Mains|2025 RRB PO/Clerk]], [[2024_IBPS_RRB_PO_Clerk_Mains|2024 RRB PO/Clerk]], [[2021_2023_IBPS_RRB_PO_Clerk_Mains|2021–23 RRB PO/Clerk]], [[2021_2024_RRB_Computer_Capsule_PYQs|2021–24 Computer PYQs]]), and `question_bank.json` (`2,156` verified Qs).
+- [[06_Mock_Tests/README|Mock Test Guide]] (`06_Mock_Tests/`) — `3` Full-Length (`240Q`) + `12` Sectional (`40Q`) offline browser CBT HTMLs.
+- `07_Agent_Log/` — Audit logs: [[ledger]], [[decisions]], [[fact_check_ledger]], [[_Unverified_Parking_Lot]], [[qa_report]], and [[youtube_lead]].
 
 ## Vault Coverage & Question Bank Summary
 

@@ -1,5 +1,7 @@
 # Decisions log
 
+> **Vault Navigation**: [[00_START_HERE|Start Here]] · [[ledger|Task Ledger]] · [[qa_report|QA Report]]
+
 One entry per decision: date, options considered, choice, reason.
 
 

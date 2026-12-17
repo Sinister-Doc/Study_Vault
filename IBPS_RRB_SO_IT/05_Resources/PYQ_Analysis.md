@@ -1,5 +1,7 @@
 # PYQ & Question Bank Empirical Analysis — IBPS RRB Officer Scale-II (IT Officer)
 
+> **Vault Navigation**: [[00_START_HERE|Start Here]] · [[01_Study_Plan|Study Plan]] · [[Exam_Brief|Exam Brief]] · [[Traceability_Matrix|Traceability Matrix]] · [[Source_Registry|Source Registry]] · [[Key_Video_Study_Notes|Video Study Notes]] · [[06_Mock_Tests/README|Mock Test Guide]]
+
 Generated from `05_Resources/Question_Bank/question_bank.json` (`2156` total questions: **`1802` verbatim PYQs** across 2021–2025 + **`354` cited 2026 expected questions**).
 
 ## 1. Section-Wise Question Bank Breakdown
@@ -73,12 +75,12 @@ Generated from `05_Resources/Question_Bank/question_bank.json` (`2156` total que
 
 ## 5. Verbatim Archive Files Index
 
-- [IBPS RRB PO & Clerk Mains (2021–2023) — Verbatim Memory-Based PYQs](PYQ_Archive/2021_2023_IBPS_RRB_PO_Clerk_Mains.md) (`507` verbatim PYQs)
-- [IBPS RRB PO & Clerk (2021–2024) Computer Knowledge — Verbatim PYQs](PYQ_Archive/2021_2024_RRB_Computer_Capsule_PYQs.md) (`203` verbatim PYQs)
-- [IBPS SO IT Officer Mains 2022 — Verbatim Memory-Based PYQs](PYQ_Archive/2022_IBPS_SO_IT_Mains.md) (`57` verbatim PYQs)
-- [IBPS RRB Officer Scale-II 2023 — Verbatim Memory-Based PYQs](PYQ_Archive/2023_IBPS_RRB_Scale2_GBO.md) (`193` verbatim PYQs)
-- [IBPS SO IT Officer Mains 2023 — Verbatim Memory-Based PYQs](PYQ_Archive/2023_IBPS_SO_IT_Mains.md) (`60` verbatim PYQs)
-- [IBPS RRB PO & Clerk Mains 2024 — Verbatim Memory-Based PYQs](PYQ_Archive/2024_IBPS_RRB_PO_Clerk_Mains.md) (`346` verbatim PYQs)
-- [IBPS SO IT Officer Mains 2024 — Verbatim Memory-Based PYQs](PYQ_Archive/2024_IBPS_SO_IT_Mains.md) (`60` verbatim PYQs)
-- [IBPS RRB PO & Clerk Mains 2025 — Verbatim Memory-Based PYQs](PYQ_Archive/2025_IBPS_RRB_PO_Clerk_Mains.md) (`264` verbatim PYQs)
-- [IBPS SO IT Officer Mains 2025 — Verbatim Memory-Based PYQs](PYQ_Archive/2025_IBPS_SO_IT_Mains.md) (`112` verbatim PYQs)
+- [[2021_2023_IBPS_RRB_PO_Clerk_Mains|IBPS RRB PO & Clerk Mains (2021–2023) — Verbatim Memory-Based PYQs]] (`507` verbatim PYQs)
+- [[2021_2024_RRB_Computer_Capsule_PYQs|IBPS RRB PO & Clerk (2021–2024) Computer Knowledge — Verbatim PYQs]] (`203` verbatim PYQs)
+- [[2022_IBPS_SO_IT_Mains|IBPS SO IT Officer Mains 2022 — Verbatim Memory-Based PYQs]] (`57` verbatim PYQs)
+- [[2023_IBPS_RRB_Scale2_GBO|IBPS RRB Officer Scale-II 2023 — Verbatim Memory-Based PYQs]] (`193` verbatim PYQs)
+- [[2023_IBPS_SO_IT_Mains|IBPS SO IT Officer Mains 2023 — Verbatim Memory-Based PYQs]] (`60` verbatim PYQs)
+- [[2024_IBPS_RRB_PO_Clerk_Mains|IBPS RRB PO & Clerk Mains 2024 — Verbatim Memory-Based PYQs]] (`346` verbatim PYQs)
+- [[2024_IBPS_SO_IT_Mains|IBPS SO IT Officer Mains 2024 — Verbatim Memory-Based PYQs]] (`60` verbatim PYQs)
+- [[2025_IBPS_RRB_PO_Clerk_Mains|IBPS RRB PO & Clerk Mains 2025 — Verbatim Memory-Based PYQs]] (`264` verbatim PYQs)
+- [[2025_IBPS_SO_IT_Mains|IBPS SO IT Officer Mains 2025 — Verbatim Memory-Based PYQs]] (`112` verbatim PYQs)

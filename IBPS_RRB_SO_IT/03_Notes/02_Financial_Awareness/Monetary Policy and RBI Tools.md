@@ -106,6 +106,7 @@ This diagram shows how RBI anchors short-term money market rates inside a symmet
 - [[Financial Markets and Banking Instruments]]
 - [[Regulatory Heads and Appointments Dec 2026]]
 - [[Union Budget 2026-27 and Financial Acts]]
+- [[01_Study_Plan|3-Day Study Plan]]
 
 ## Likely questions and PYQs
 

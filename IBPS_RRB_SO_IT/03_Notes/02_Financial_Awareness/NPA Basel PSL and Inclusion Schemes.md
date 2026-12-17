@@ -130,6 +130,7 @@ This flowchart traces loan asset deterioration from early delinquency (`SMA-0`, 
 - [[RBI Circulars and MPC Tracker 2026]]
 - [[Union Budget 2026-27 and Financial Acts]]
 - [[Banking and Financial Current Affairs Jun-Dec 2026]]
+- [[01_Study_Plan|3-Day Study Plan]]
 
 ## Likely questions and PYQs
 

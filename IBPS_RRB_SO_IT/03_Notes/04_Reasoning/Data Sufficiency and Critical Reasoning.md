@@ -57,6 +57,8 @@ The decision tree enforces the **strict memory-reset rule** between Statement I 
 - [[Seating Arrangements and Complex Puzzles]]
 - [[Syllogism Inequalities Coding and Input Output]]
 - [[Reading Comprehension and Cloze Test]]
+- [[Blood Relations Directions Ranking and Series]]
+- [[01_Study_Plan|3-Day Study Plan]]
 
 ## Likely questions and PYQs
 

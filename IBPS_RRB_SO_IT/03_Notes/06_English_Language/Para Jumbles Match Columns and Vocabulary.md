@@ -73,6 +73,7 @@ For **Double Fillers**, solve **Blank 2 first** whenever Blank 1 admits multiple
 
 - [[Reading Comprehension and Cloze Test]]
 - [[Grammar Error Spotting and Sentence Improvement]]
+- [[01_Study_Plan|3-Day Study Plan]]
 
 ## Likely questions and PYQs
 

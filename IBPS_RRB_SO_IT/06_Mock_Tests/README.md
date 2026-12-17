@@ -1,5 +1,7 @@
 # Mock tests — IBPS RRB Officer Scale-II (IT Officer) [CRP-RRBs-XV]
 
+> **Vault Navigation**: [[00_START_HERE|Start Here]] · [[01_Study_Plan|Study Plan]] · [[Exam_Brief|Exam Brief]] · [[PYQ_Analysis|PYQ Analysis]] · [[qa_report|QA Audit Report]]
+
 Offline, self-contained **Computer-Based Test (CBT)** HTML mock tests generated directly from `05_Resources/Question_Bank/question_bank.json` (`2,156` verified questions) and `02_Syllabus_and_Pattern/exam_config.json`. Works offline in any desktop or mobile browser with persistent local progress saving (`localStorage`), section palette, mark-for-review, pause/resume timer, exact negative marking (`-0.25` for 1-mark questions; `-0.125` for 0.5-mark questions), and full solution/source review after submission.
 
 ## 1. Full-Length CBT Mocks (`240` Questions | `200` Marks | `150` Minutes)

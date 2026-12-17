@@ -1,5 +1,7 @@
 # Discrepancy log — Syllabus, Exam Pattern & Vacancies
 
+> **Vault Navigation**: [[00_START_HERE|Start Here]] · [[Exam_Brief|Exam Brief]] · [[Detailed_Syllabus_Map|Detailed Syllabus Map]] · [[Source_Registry|Source Registry]]
+
 All conflicts detected during Phase 1–2 source triangulation (`2026-12-17`). Per `references/evidence_rule.md`, the **official IBPS notification and official corrigenda always win**.
 
 | Line / Item | Official IBPS Source Text & Value | Conflicting Secondary Source | Source URL | Retrieval Date | Resolution |

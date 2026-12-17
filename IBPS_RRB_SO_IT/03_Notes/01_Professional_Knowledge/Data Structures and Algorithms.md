@@ -90,7 +90,7 @@ flowchart TD
 
 The AVL rebalancing flowchart classifies the four rotation cases triggered whenever an insertion or deletion breaks the $\{-1, 0, +1\}$ balance-factor invariant. Outer-branch imbalances (**LL** and **RR**) are restored with a **single** opposite-direction rotation, whereas inner zig-zag imbalances (**LR** and **RL**) first align the child subtree with an inner rotation before rotating the unbalanced ancestor to restore logarithmic height.
 
-- **B-Tree & B+ Tree**: Multi-way balanced search trees optimizing disk block I/O. In a **B-Tree** of order $m$, each internal node has $\lceil m/2 \rceil$ to $m$ children. In a **B+ Tree**, all data records/pointers sit at leaf level linked sequentially, supporting fast range scans (see `[[DBMS and SQL Fundamentals]]`).
+- **B-Tree & B+ Tree**: Multi-way balanced search trees optimizing disk block I/O. In a **B-Tree** of order $m$, each internal node has $\lceil m/2 \rceil$ to $m$ children. In a **B+ Tree**, all data records/pointers sit at leaf level linked sequentially, supporting fast range scans (see [[DBMS and SQL Fundamentals]]).
 - **Binary Heap (0-indexed Array)**: Complete binary tree where `parent(i) = (i - 1) // 2`, `left(i) = 2i + 1`, `right(i) = 2i + 2`.
   - `Peek-Max/Min`: **$O(1)$** | `Insert`: **$O(\log n)$** | `Extract-Max/Min`: **$O(\log n)$** | **`Build-Heap` (bottom-up Floyd's algorithm): $O(n)$** *(NOT $O(n \log n)$!)*.
 
@@ -175,6 +175,7 @@ The algorithm selection decision map connects common IBPS exam constraints direc
 - [[Operating Systems and Linux]]
 - [[Computer Organization and Compiler Design]]
 - [[Software Engineering and Testing]]
+- [[01_Study_Plan|3-Day Study Plan]]
 
 ## Likely questions and PYQs
 

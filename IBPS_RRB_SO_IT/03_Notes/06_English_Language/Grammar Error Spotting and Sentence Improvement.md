@@ -64,6 +64,7 @@ Walking left-to-right through these four structural filters eliminates impulsive
 
 - [[Reading Comprehension and Cloze Test]]
 - [[Para Jumbles Match Columns and Vocabulary]]
+- [[01_Study_Plan|3-Day Study Plan]]
 
 ## Likely questions and PYQs
 

@@ -1,5 +1,7 @@
 # Fact-check ledger
 
+> **Vault Navigation**: [[00_START_HERE|Start Here]] · [[Source_Registry|Source Registry]] · [[qa_report|QA Report]] · [[_Unverified_Parking_Lot|Parking Lot]]
+
 | claim | note | source URL | retrieved | verdict |
 |---|---|---|---|---|
 | 64th RBI MPC (Dec 4, 2026): Repo Rate raised +50 bps to 6.00% (5–1; Dr. Nagesh Kumar +25 bps), SDF 5.75%, MSF & Bank Rate 6.25%, Fixed Reverse Repo 3.35%, stance "calibrated tightening" (5–1; Prof. Ram Singh Neutral) | `04_Current_Affairs_GK/RBI Circulars and MPC Tracker 2026.md`, `03_Notes/02_Financial_Awareness/Monetary Policy and RBI Tools.md` | https://www.rbi.org.in/SCRIPTs/BS_PressReleaseDisplay.aspx?prid=64116 | 2026-12-17 | confirmed |

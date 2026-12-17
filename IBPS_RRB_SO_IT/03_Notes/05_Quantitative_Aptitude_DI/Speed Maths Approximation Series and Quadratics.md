@@ -63,6 +63,7 @@ The decision path shows the exact first-6-minute sweep order in Quant: Quadratic
 - [[Data Interpretation and Data Sufficiency]]
 - [[Core Commercial Arithmetic]]
 - [[Applied Arithmetic Mensuration and Probability]]
+- [[01_Study_Plan|3-Day Study Plan]]
 
 ## Likely questions and PYQs
 

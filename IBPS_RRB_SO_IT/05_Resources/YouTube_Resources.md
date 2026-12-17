@@ -1,5 +1,7 @@
 # YouTube resources — IBPS RRB Officer Scale-II (IT Officer) [CRP-RRBs-XV]
 
+> **Vault Navigation**: [[00_START_HERE|Start Here]] · [[01_Study_Plan|Study Plan]] · [[Key_Video_Study_Notes|Video Study Notes]] · [[Source_Registry|Source Registry]] · [[youtube_lead|YouTube Curation Log]]
+
 27 curated, link-checked study, marathon, PYQ, and pattern-strategy videos retrieved `2026-12-17` (verified live via YouTube oEmbed). Grouped by syllabus unit; excludes notification/application videos.
 
 ## 1. Professional Knowledge (IT) (`P1-1.1`–`P1-1.10`)

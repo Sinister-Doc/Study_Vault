@@ -107,6 +107,7 @@ This leadership map organizes the five clusters IBPS RRB examiners pull from: Fi
 - [[Banking and Financial Current Affairs Jun-Dec 2026]]
 - [[Union Budget 2026-27 and Financial Acts]]
 - [[Monetary Policy and RBI Tools]]
+- [[01_Study_Plan|3-Day Study Plan]]
 
 ## Likely questions and PYQs
 
