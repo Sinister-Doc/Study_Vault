@@ -1,0 +1,88 @@
+{
+  "exam": "IBPS RRB Officer Scale-II (Specialist Cadre - Information Technology Officer) [CRP-RRBs-XV]",
+  "body": "Institute of Banking Personnel Selection (IBPS)",
+  "notification": {
+    "name": "CRP RRBs XV — Common Recruitment Process for Recruitment of Officers (Scale-I, II & III) and Office Assistants (Multipurpose) in Regional Rural Banks (RRBs)",
+    "date": "2026-09-01",
+    "url": "https://www.ibps.in/wp-content/uploads/CRP-RRBs-XV-notification_Revised.pdf"
+  },
+  "format": "cbt",
+  "languages": ["English", "Hindi"],
+  "multiple": "wrong",
+  "papers": [
+    {
+      "id": "P1",
+      "name": "Single Level Online Examination — Officer Scale-II (Specialist Cadre: IT Officer)",
+      "duration_min": 150,
+      "qualifying": "Candidates must secure minimum cut-off marks in each test (sectional cut-off) and rank sufficiently high in total score to be shortlisted for Common Interview (up to 3x declared category-wise vacancies). Online Examination and Common Interview (100 marks; min 40% Gen/EWS, 35% SC/ST/OBC/PwBD) carry 80:20 weightage in final merit.",
+      "sections": [
+        {
+          "id": "S1",
+          "name": "Professional Knowledge",
+          "subject": "Professional Knowledge",
+          "questions": 40,
+          "marks_correct": 1,
+          "negative": "0.25",
+          "blank": 0,
+          "multiple": "wrong",
+          "duration_min": 30
+        },
+        {
+          "id": "S2",
+          "name": "Reasoning",
+          "subject": "Reasoning",
+          "questions": 40,
+          "marks_correct": 1,
+          "negative": "0.25",
+          "blank": 0,
+          "multiple": "wrong",
+          "duration_min": 30
+        },
+        {
+          "id": "S3",
+          "name": "Financial Awareness",
+          "subject": "Financial Awareness",
+          "questions": 40,
+          "marks_correct": 1,
+          "negative": "0.25",
+          "blank": 0,
+          "multiple": "wrong",
+          "duration_min": 15
+        },
+        {
+          "id": "S4",
+          "name": "English Language",
+          "subject": "English Language",
+          "questions": 40,
+          "marks_correct": 0.5,
+          "negative": "0.125",
+          "blank": 0,
+          "multiple": "wrong",
+          "duration_min": 30
+        },
+        {
+          "id": "S5",
+          "name": "Computer Knowledge",
+          "subject": "Computer Knowledge",
+          "questions": 40,
+          "marks_correct": 0.5,
+          "negative": "0.125",
+          "blank": 0,
+          "multiple": "wrong",
+          "duration_min": 15
+        },
+        {
+          "id": "S6",
+          "name": "Quantitative Aptitude & Data Interpretation",
+          "subject": "Quantitative Aptitude & Data Interpretation",
+          "questions": 40,
+          "marks_correct": 1,
+          "negative": "0.25",
+          "blank": 0,
+          "multiple": "wrong",
+          "duration_min": 30
+        }
+      ]
+    }
+  ]
+}

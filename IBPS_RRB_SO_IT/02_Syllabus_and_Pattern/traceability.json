@@ -1,0 +1,329 @@
+[
+  {
+    "id": "P1-1.1",
+    "text": "Official Section: Professional Knowledge (IT Officer: Computer Science/IT degree scope). Triangulated Unit: DBMS architecture, ER modeling, keys, normalization (1NF-BCNF), ACID transactions, 2PL/timestamp concurrency, recovery, B/B+ tree indexing, SQL queries/joins/views/triggers, NoSQL.",
+    "notes": [
+      "[[DBMS and SQL Fundamentals]]"
+    ],
+    "pyq": 36,
+    "expected": 17,
+    "status": "covered"
+  },
+  {
+    "id": "P1-1.2",
+    "text": "Official Section: Professional Knowledge (IT Officer). Triangulated Unit: Process states, PCB, threads, CPU scheduling (FCFS/SJF/SRTF/RR), semaphores/monitors, Banker's deadlock avoidance, paging/segmentation/page replacement (FIFO/LRU/Optimal), thrashing, disk scheduling, Linux/UNIX commands & permissions.",
+    "notes": [
+      "[[Operating Systems and Linux]]"
+    ],
+    "pyq": 25,
+    "expected": 9,
+    "status": "covered"
+  },
+  {
+    "id": "P1-1.3",
+    "text": "Official Section: Professional Knowledge (IT Officer). Triangulated Unit: OSI 7-layer vs TCP/IP stack, CSMA/CD & CSMA/CA, framing/CRC/sliding window, IPv4/IPv6/CIDR/subnetting/NAT/ARP/ICMP, RIP/OSPF/BGP routing, TCP 3-way handshake & congestion control, DNS/HTTP/FTP/SMTP/POP3/IMAP/DHCP.",
+    "notes": [
+      "[[Data Communication and Computer Networks]]"
+    ],
+    "pyq": 47,
+    "expected": 20,
+    "status": "covered"
+  },
+  {
+    "id": "P1-1.4",
+    "text": "Official Section: Professional Knowledge (IT Officer). Triangulated Unit: AES/DES, RSA/ECC, SHA-256/MD5, digital signatures, PKI & X.509 certificates, SSL/TLS handshake, firewalls, IDS/IPS, IPSec VPN, OWASP vulnerabilities (SQLi, XSS, CSRF), ransomware, MITM, phishing, DDoS.",
+    "notes": [
+      "[[Information Security and Cryptography]]"
+    ],
+    "pyq": 21,
+    "expected": 15,
+    "status": "covered"
+  },
+  {
+    "id": "P1-1.5",
+    "text": "Official Section: Professional Knowledge (IT Officer). Triangulated Unit: Asymptotic complexity (Big-O/Theta/Omega), arrays, linked lists, infix/postfix/prefix stacks, queues, BST/AVL/B/B+ trees, binary heaps, BFS/DFS/topological sort, Dijkstra/Bellman-Ford/Prim/Kruskal, Quick/Merge/Heap/Binary search.",
+    "notes": [
+      "[[Data Structures and Algorithms]]"
+    ],
+    "pyq": 25,
+    "expected": 7,
+    "status": "covered"
+  },
+  {
+    "id": "P1-1.6",
+    "text": "Official Section: Professional Knowledge (IT Officer; Notification Clause B.VI desirable: C++, Java, VC etc.). Triangulated Unit: C types, pointers, arrays, structs/unions, dynamic allocation, preprocessor, OOP concepts (encapsulation, abstraction, inheritance, polymorphism), constructors/destructors, exceptions.",
+    "notes": [
+      "[[Programming in C and OOPs]]"
+    ],
+    "pyq": 35,
+    "expected": 9,
+    "status": "covered"
+  },
+  {
+    "id": "P1-1.7",
+    "text": "Official Section: Professional Knowledge (IT Officer). Triangulated Unit: SDLC models (Waterfall, Spiral, Incremental, RAD, Agile/Scrum), SRS, modularity/coupling/cohesion, UML diagrams, white-box vs black-box testing, cyclomatic complexity, COCOMO, Git & CI/CD.",
+    "notes": [
+      "[[Software Engineering and Testing]]"
+    ],
+    "pyq": 4,
+    "expected": 0,
+    "status": "covered"
+  },
+  {
+    "id": "P1-1.8",
+    "text": "Official Section: Professional Knowledge (IT Officer; Notification Clause B.VI desirable: ASP, PHP, VB, OCP etc.). Triangulated Unit: HTML5, CSS3, JavaScript DOM/ES6+, XML/XSD/DTD, JSON, HTTP methods & REST APIs, server-side web concepts (ASP, PHP, session/cookies).",
+    "notes": [
+      "[[Web Technologies and Server Stack]]"
+    ],
+    "pyq": 6,
+    "expected": 0,
+    "status": "covered"
+  },
+  {
+    "id": "P1-1.9",
+    "text": "Official Section: Professional Knowledge (IT Officer). Triangulated Unit: Logic gates, K-maps, flip-flops, multiplexers, addressing modes, RISC vs CISC, cache mapping (direct/associative/set-associative), pipelining & hazards, interrupts/DMA, linker/loader, compiler phases & parsing.",
+    "notes": [
+      "[[Computer Organization and Compiler Design]]"
+    ],
+    "pyq": 77,
+    "expected": 21,
+    "status": "covered"
+  },
+  {
+    "id": "P1-1.10",
+    "text": "Official Section: Professional Knowledge (IT Officer). Triangulated Unit: Core Banking Solutions (CBS), RTGS/NEFT/IMPS/UPI/ATM switching (ISO 8583, HSM, EMV), RBI Cyber Security Framework & CERT-In norms, DR/BCP (RPO/RTO), cloud (IaaS/PaaS/SaaS, containers), data warehouse/mining & AI/ML.",
+    "notes": [
+      "[[Banking Technology and Emerging IT]]"
+    ],
+    "pyq": 13,
+    "expected": 2,
+    "status": "covered"
+  },
+  {
+    "id": "P1-2.1",
+    "text": "Official Section: Reasoning (40 Qs, 40 Marks, 30 min). Triangulated Unit: High-weightage seating arrangements (circular/linear/square, facing in/out, uncertain count) and scheduling/floor/box/attribute puzzles.",
+    "notes": [
+      "[[Seating Arrangements and Complex Puzzles]]"
+    ],
+    "pyq": 189,
+    "expected": 11,
+    "status": "covered"
+  },
+  {
+    "id": "P1-2.2",
+    "text": "Official Section: Reasoning. Triangulated Unit: Syllogisms (only, only a few, possibility), direct & coded inequalities, substitution/condition-based coding-decoding, and word/number shifting Machine Input-Output.",
+    "notes": [
+      "[[Syllogism Inequalities Coding and Input Output]]"
+    ],
+    "pyq": 82,
+    "expected": 15,
+    "status": "covered"
+  },
+  {
+    "id": "P1-2.3",
+    "text": "Official Section: Reasoning. Triangulated Unit: Coded & paragraph blood relations, grid/angle/shadow direction sense, order & ranking, pair formation, word rearrangement, and alphanumeric-symbol sequences.",
+    "notes": [
+      "[[Blood Relations Directions Ranking and Series]]"
+    ],
+    "pyq": 70,
+    "expected": 7,
+    "status": "covered"
+  },
+  {
+    "id": "P1-2.4",
+    "text": "Official Section: Reasoning. Triangulated Unit: 2-statement & 3-statement Data Sufficiency and critical reasoning (statement-assumption, strong/weak arguments, course of action, inference, cause & effect).",
+    "notes": [
+      "[[Data Sufficiency and Critical Reasoning]]"
+    ],
+    "pyq": 9,
+    "expected": 7,
+    "status": "covered"
+  },
+  {
+    "id": "P1-3.1",
+    "text": "Official Section: Financial Awareness (40 Qs, 40 Marks, 15 min). Triangulated Unit: Structure of Indian banking, RRB Act 1976 & ownership (50:15:35 Centre/State/Sponsor Bank), amalgamation to 28 RRBs, functions/governors/heads of RBI, NABARD, SEBI, IRDAI, PFRDA, DICGC, Banking Ombudsman.",
+    "notes": [
+      "[[Indian Banking Structure and Regulators]]",
+      "[[Regulatory Heads and Appointments Dec 2026]]"
+    ],
+    "pyq": 109,
+    "expected": 11,
+    "status": "covered"
+  },
+  {
+    "id": "P1-3.2",
+    "text": "Official Section: Financial Awareness. Triangulated Unit: Monetary Policy Committee (MPC), RBI policy corridor (Repo, SDF, MSF, Bank Rate), reserve ratios (CRR, SLR), LAF, OMO, LTRO, CPI inflation targeting (4% +/- 2%) & latest 2026 RBI MPC rates.",
+    "notes": [
+      "[[Monetary Policy and RBI Tools]]",
+      "[[RBI Circulars and MPC Tracker 2026]]"
+    ],
+    "pyq": 25,
+    "expected": 6,
+    "status": "covered"
+  },
+  {
+    "id": "P1-3.3",
+    "text": "Official Section: Financial Awareness. Triangulated Unit: Money market instruments (T-Bills, CPs, CDs, Call Money, CBLO/TREPS), capital markets (IPO, ASBA, SEBI rules, REITs/InvITs), CASA/NRE/NRO/FCNR accounts, negotiable instruments, factoring, break-even, Rule 72/114/144.",
+    "notes": [
+      "[[Financial Markets and Banking Instruments]]"
+    ],
+    "pyq": 5,
+    "expected": 10,
+    "status": "covered"
+  },
+  {
+    "id": "P1-3.4",
+    "text": "Official Section: Financial Awareness. Triangulated Unit: Payment & Settlement Systems Act 2007, NPCI suite (UPI limits & UPI Circle, IMPS, RuPay, NACH, AePS, BBPS, NETC FASTag), RTGS/NEFT settlement rules, RBI CBDC (e-Rupee), Payments Vision 2025/2026, UDGAM, PRAVAAH.",
+    "notes": [
+      "[[Digital Payments and NPCI Systems]]",
+      "[[Banking and Financial Current Affairs Jun-Dec 2026]]"
+    ],
+    "pyq": 4,
+    "expected": 9,
+    "status": "covered"
+  },
+  {
+    "id": "P1-3.5",
+    "text": "Official Section: Financial Awareness. Triangulated Unit: IRAC NPA classification (SMA-0/1/2, Sub-standard/Doubtful/Loss), SARFAESI Act, IBC, NARCL, Basel III capital ratios (CRAR, CET1, CCB, LCR, NSFR), RRB Priority Sector Lending (75% ANBC target), PMJDY, PMMY (MUDRA), PMJJBY, PMSBY, APY, KCC.",
+    "notes": [
+      "[[NPA Basel PSL and Inclusion Schemes]]",
+      "[[Government Financial Inclusion and Rural Schemes 2026]]"
+    ],
+    "pyq": 16,
+    "expected": 15,
+    "status": "covered"
+  },
+  {
+    "id": "P1-3.6",
+    "text": "Official Section: Financial Awareness. Triangulated Unit: Union Budget 2026-27 & Economic Survey highlights, fiscal/revenue/primary deficit targets, GDP forecasts, recent RBI circulars/penalties/committees, IMF/World Bank/ADB/BRICS updates, banking appointments & awards as of Dec 2026.",
+    "notes": [
+      "[[Union Budget 2026-27 and Financial Acts]]",
+      "[[Banking and Financial Current Affairs Jun-Dec 2026]]",
+      "[[RBI Circulars and MPC Tracker 2026]]",
+      "[[Regulatory Heads and Appointments Dec 2026]]"
+    ],
+    "pyq": 41,
+    "expected": 9,
+    "status": "covered"
+  },
+  {
+    "id": "P1-4.1",
+    "text": "Official Section: English Language (40 Qs, 20 Marks, 30 min; optional with Hindi Language). Triangulated Unit: Economy/tech/banking reading comprehension passages (main idea, inference, vocab synonyms/antonyms) and contextual Cloze Test passages.",
+    "notes": [
+      "[[Reading Comprehension and Cloze Test]]"
+    ],
+    "pyq": 215,
+    "expected": 8,
+    "status": "covered"
+  },
+  {
+    "id": "P1-4.2",
+    "text": "Official Section: English Language. Triangulated Unit: Spotting grammatical errors, sentence correction/improvement, phrase replacement, voice/narration consistency, and connector usage.",
+    "notes": [
+      "[[Grammar Error Spotting and Sentence Improvement]]"
+    ],
+    "pyq": 100,
+    "expected": 9,
+    "status": "covered"
+  },
+  {
+    "id": "P1-4.3",
+    "text": "Official Section: English Language. Triangulated Unit: 5-6 sentence Para Jumbles, Match the Columns, single/double/triple fillers, word swap/rearrangement, idioms & one-word substitutions.",
+    "notes": [
+      "[[Para Jumbles Match Columns and Vocabulary]]"
+    ],
+    "pyq": 24,
+    "expected": 8,
+    "status": "covered"
+  },
+  {
+    "id": "P1-5.1",
+    "text": "Official Section: Computer Knowledge (40 Qs, 20 Marks, 15 min). Triangulated Unit: Computer generations (vacuum tubes to ULSI/AI), hardware components, input/output peripherals, memory hierarchy (Registers, Cache, RAM, SRAM/DRAM, ROM/PROM/EPROM/EEPROM, SSD/HDD), BIOS & firmware.",
+    "notes": [
+      "[[Computer Fundamentals Hardware and Memory]]"
+    ],
+    "pyq": 245,
+    "expected": 60,
+    "status": "covered"
+  },
+  {
+    "id": "P1-5.2",
+    "text": "Official Section: Computer Knowledge. Triangulated Unit: Binary/octal/decimal/hexadecimal conversions, memory units (bit to yottabyte), ASCII/EBCDIC/Unicode, programming generations, assembler/compiler/interpreter, standard computer & banking abbreviations.",
+    "notes": [
+      "[[Number Systems Logic and Abbreviations]]"
+    ],
+    "pyq": 16,
+    "expected": 4,
+    "status": "covered"
+  },
+  {
+    "id": "P1-5.3",
+    "text": "Official Section: Computer Knowledge. Triangulated Unit: OS types (batch, time-sharing, real-time, distributed), Windows/Linux/MS-DOS basics & commands, file extensions (.docx, .xlsx, .pptx, .pdf, .exe, .bat), system utilities & universal keyboard shortcuts.",
+    "notes": [
+      "[[Operating Systems Extensions and Shortcuts]]"
+    ],
+    "pyq": 34,
+    "expected": 11,
+    "status": "covered"
+  },
+  {
+    "id": "P1-5.4",
+    "text": "Official Section: Computer Knowledge. Triangulated Unit: MS Word (formatting, mail merge, shortcuts), MS Excel (formulas SUM/AVERAGE/IF/VLOOKUP/COUNT, absolute/relative references, chart types, shortcuts), MS PowerPoint (slide master, views, F5/Shift+F5), MS Access basics.",
+    "notes": [
+      "[[MS Office Suite Word Excel PowerPoint]]"
+    ],
+    "pyq": 28,
+    "expected": 9,
+    "status": "covered"
+  },
+  {
+    "id": "P1-5.5",
+    "text": "Official Section: Computer Knowledge. Triangulated Unit: Network types & topologies (Mesh, Star, Bus, Ring, Hybrid), hub/switch/router/gateway/modem, IPv4 (32-bit) vs IPv6 (128-bit), common port numbers (HTTP 80, HTTPS 443, POP3 110, SMTP 25), DBMS keys/SQL basics, viruses/worms/trojans/spyware/phishing.",
+    "notes": [
+      "[[Networking Internet Ports and Cyber Hygiene]]"
+    ],
+    "pyq": 49,
+    "expected": 15,
+    "status": "covered"
+  },
+  {
+    "id": "P1-6.1",
+    "text": "Official Section: Quantitative Aptitude & Data Interpretation (40 Qs, 40 Marks, 30 min). Triangulated Unit: Simplification & approximation, missing & wrong number series patterns, and quadratic equation root comparison (Quantity I vs II).",
+    "notes": [
+      "[[Speed Maths Approximation Series and Quadratics]]"
+    ],
+    "pyq": 93,
+    "expected": 10,
+    "status": "covered"
+  },
+  {
+    "id": "P1-6.2",
+    "text": "Official Section: Quantitative Aptitude & Data Interpretation. Triangulated Unit: Multi-graph & comparative DI (bar, double pie chart, line, table), arithmetic/Venn caselet DI, missing table DI, and Quantitative Data Sufficiency.",
+    "notes": [
+      "[[Data Interpretation and Data Sufficiency]]"
+    ],
+    "pyq": 45,
+    "expected": 6,
+    "status": "covered"
+  },
+  {
+    "id": "P1-6.3",
+    "text": "Official Section: Quantitative Aptitude & Data Interpretation. Triangulated Unit: Percentage-fraction equivalents, ratios/proportions/ages, weighted averages, partnership profit sharing, markup/discount/dishonest dealer, simple & compound interest.",
+    "notes": [
+      "[[Core Commercial Arithmetic]]"
+    ],
+    "pyq": 94,
+    "expected": 6,
+    "status": "covered"
+  },
+  {
+    "id": "P1-6.4",
+    "text": "Official Section: Quantitative Aptitude & Data Interpretation. Triangulated Unit: Time & work/efficiency/pipes, TSD/trains/boats & streams, mixture & alligation, 2D/3D mensuration formulas, permutation & combination, and probability.",
+    "notes": [
+      "[[Applied Arithmetic Mensuration and Probability]]"
+    ],
+    "pyq": 20,
+    "expected": 8,
+    "status": "covered"
+  }
+]

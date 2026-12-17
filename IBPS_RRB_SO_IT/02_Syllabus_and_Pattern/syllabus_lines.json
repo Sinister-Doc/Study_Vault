@@ -1,0 +1,299 @@
+{
+  "exam": "IBPS RRB Officer Scale-II (Specialist Cadre - Information Technology Officer) [CRP-RRBs-XV]",
+  "source_url": "https://www.ibps.in/wp-content/uploads/CRP-RRBs-XV-notification_Revised.pdf",
+  "retrieved": "2026-12-17",
+  "notification": {
+    "name": "CRP RRBs XV Detailed Notification (01.09.2026; Revised PDF 05.10.2026)",
+    "date": "2026-09-01"
+  },
+  "lines": [
+    {
+      "id": "P1-1.1",
+      "paper": "P1",
+      "subject": "Professional Knowledge",
+      "unit": "Database Management Systems (DBMS & SQL)",
+      "topic": "RDBMS, ER Model, Normalization, Transactions, Concurrency, Indexing, SQL & NoSQL",
+      "text": "Official Section: Professional Knowledge (IT Officer: Computer Science/IT degree scope). Triangulated Unit: DBMS architecture, ER modeling, keys, normalization (1NF-BCNF), ACID transactions, 2PL/timestamp concurrency, recovery, B/B+ tree indexing, SQL queries/joins/views/triggers, NoSQL.",
+      "priority": "high"
+    },
+    {
+      "id": "P1-1.2",
+      "paper": "P1",
+      "subject": "Professional Knowledge",
+      "unit": "Operating Systems & Linux/UNIX",
+      "topic": "Processes, CPU Scheduling, Synchronization, Deadlocks, Virtual Memory, File & Disk Systems",
+      "text": "Official Section: Professional Knowledge (IT Officer). Triangulated Unit: Process states, PCB, threads, CPU scheduling (FCFS/SJF/SRTF/RR), semaphores/monitors, Banker's deadlock avoidance, paging/segmentation/page replacement (FIFO/LRU/Optimal), thrashing, disk scheduling, Linux/UNIX commands & permissions.",
+      "priority": "high"
+    },
+    {
+      "id": "P1-1.3",
+      "paper": "P1",
+      "subject": "Professional Knowledge",
+      "unit": "Data Communication & Computer Networks",
+      "topic": "OSI & TCP/IP Models, Switching, Error Control, IPv4/IPv6 Subnetting, Routing, TCP/UDP & App Protocols",
+      "text": "Official Section: Professional Knowledge (IT Officer). Triangulated Unit: OSI 7-layer vs TCP/IP stack, CSMA/CD & CSMA/CA, framing/CRC/sliding window, IPv4/IPv6/CIDR/subnetting/NAT/ARP/ICMP, RIP/OSPF/BGP routing, TCP 3-way handshake & congestion control, DNS/HTTP/FTP/SMTP/POP3/IMAP/DHCP.",
+      "priority": "high"
+    },
+    {
+      "id": "P1-1.4",
+      "paper": "P1",
+      "subject": "Professional Knowledge",
+      "unit": "Information Security, Cryptography & Cyber Security",
+      "topic": "Symmetric/Asymmetric Crypto, Hashing, PKI, SSL/TLS, Firewalls, VPN & Cyber Attacks",
+      "text": "Official Section: Professional Knowledge (IT Officer). Triangulated Unit: AES/DES, RSA/ECC, SHA-256/MD5, digital signatures, PKI & X.509 certificates, SSL/TLS handshake, firewalls, IDS/IPS, IPSec VPN, OWASP vulnerabilities (SQLi, XSS, CSRF), ransomware, MITM, phishing, DDoS.",
+      "priority": "high"
+    },
+    {
+      "id": "P1-1.5",
+      "paper": "P1",
+      "subject": "Professional Knowledge",
+      "unit": "Data Structures & Algorithms",
+      "topic": "Arrays, Linked Lists, Stacks, Queues, Trees, Heaps, Graphs, Sorting, Searching & Complexity",
+      "text": "Official Section: Professional Knowledge (IT Officer). Triangulated Unit: Asymptotic complexity (Big-O/Theta/Omega), arrays, linked lists, infix/postfix/prefix stacks, queues, BST/AVL/B/B+ trees, binary heaps, BFS/DFS/topological sort, Dijkstra/Bellman-Ford/Prim/Kruskal, Quick/Merge/Heap/Binary search.",
+      "priority": "high"
+    },
+    {
+      "id": "P1-1.6",
+      "paper": "P1",
+      "subject": "Professional Knowledge",
+      "unit": "Programming Languages & Object-Oriented Programming",
+      "topic": "C Programming, Pointers, Memory Allocation, C++/Java/Python & OOP Pillars",
+      "text": "Official Section: Professional Knowledge (IT Officer; Notification Clause B.VI desirable: C++, Java, VC etc.). Triangulated Unit: C types, pointers, arrays, structs/unions, dynamic allocation, preprocessor, OOP concepts (encapsulation, abstraction, inheritance, polymorphism), constructors/destructors, exceptions.",
+      "priority": "high"
+    },
+    {
+      "id": "P1-1.7",
+      "paper": "P1",
+      "subject": "Professional Knowledge",
+      "unit": "Software Engineering, Testing & DevOps",
+      "topic": "SDLC Models, Agile, SRS, Coupling/Cohesion, Testing, Metrics & Git/CI-CD",
+      "text": "Official Section: Professional Knowledge (IT Officer). Triangulated Unit: SDLC models (Waterfall, Spiral, Incremental, RAD, Agile/Scrum), SRS, modularity/coupling/cohesion, UML diagrams, white-box vs black-box testing, cyclomatic complexity, COCOMO, Git & CI/CD.",
+      "priority": "medium"
+    },
+    {
+      "id": "P1-1.8",
+      "paper": "P1",
+      "subject": "Professional Knowledge",
+      "unit": "Web Technologies & Notification Desirable Stack",
+      "topic": "HTML5, CSS3, JavaScript, XML, JSON, REST APIs, ASP & PHP",
+      "text": "Official Section: Professional Knowledge (IT Officer; Notification Clause B.VI desirable: ASP, PHP, VB, OCP etc.). Triangulated Unit: HTML5, CSS3, JavaScript DOM/ES6+, XML/XSD/DTD, JSON, HTTP methods & REST APIs, server-side web concepts (ASP, PHP, session/cookies).",
+      "priority": "medium"
+    },
+    {
+      "id": "P1-1.9",
+      "paper": "P1",
+      "subject": "Professional Knowledge",
+      "unit": "Computer Organization, Digital Logic & Compiler Design",
+      "topic": "Boolean Logic, CPU Organization, Cache/Virtual Memory, Pipelining & Compiler Phases",
+      "text": "Official Section: Professional Knowledge (IT Officer). Triangulated Unit: Logic gates, K-maps, flip-flops, multiplexers, addressing modes, RISC vs CISC, cache mapping (direct/associative/set-associative), pipelining & hazards, interrupts/DMA, linker/loader, compiler phases & parsing.",
+      "priority": "medium"
+    },
+    {
+      "id": "P1-1.10",
+      "paper": "P1",
+      "subject": "Professional Knowledge",
+      "unit": "Banking Technology, Fintech & Emerging IT",
+      "topic": "CBS, ISO 8583, HSM/EMV, RBI Cyber Security Framework, DR/BCP, Cloud & Data Warehousing",
+      "text": "Official Section: Professional Knowledge (IT Officer). Triangulated Unit: Core Banking Solutions (CBS), RTGS/NEFT/IMPS/UPI/ATM switching (ISO 8583, HSM, EMV), RBI Cyber Security Framework & CERT-In norms, DR/BCP (RPO/RTO), cloud (IaaS/PaaS/SaaS, containers), data warehouse/mining & AI/ML.",
+      "priority": "high"
+    },
+    {
+      "id": "P1-2.1",
+      "paper": "P1",
+      "subject": "Reasoning",
+      "unit": "Puzzles & Seating Arrangements",
+      "topic": "Circular, Linear, Uncertain, Floor/Box, Day/Month-Date & Multi-Variable Puzzles",
+      "text": "Official Section: Reasoning (40 Qs, 40 Marks, 30 min). Triangulated Unit: High-weightage seating arrangements (circular/linear/square, facing in/out, uncertain count) and scheduling/floor/box/attribute puzzles.",
+      "priority": "high"
+    },
+    {
+      "id": "P1-2.2",
+      "paper": "P1",
+      "subject": "Reasoning",
+      "unit": "Syllogism, Inequalities, Coding-Decoding & Input-Output",
+      "topic": "Only-a-Few Syllogism, Coded Inequalities, Chinese/New-Pattern Coding & Machine Input-Output",
+      "text": "Official Section: Reasoning. Triangulated Unit: Syllogisms (only, only a few, possibility), direct & coded inequalities, substitution/condition-based coding-decoding, and word/number shifting Machine Input-Output.",
+      "priority": "high"
+    },
+    {
+      "id": "P1-2.3",
+      "paper": "P1",
+      "subject": "Reasoning",
+      "unit": "Miscellaneous Verbal & Alphanumeric Reasoning",
+      "topic": "Blood Relations, Direction Sense, Order & Ranking, Alpha-Numeric-Symbol Series",
+      "text": "Official Section: Reasoning. Triangulated Unit: Coded & paragraph blood relations, grid/angle/shadow direction sense, order & ranking, pair formation, word rearrangement, and alphanumeric-symbol sequences.",
+      "priority": "medium"
+    },
+    {
+      "id": "P1-2.4",
+      "paper": "P1",
+      "subject": "Reasoning",
+      "unit": "Data Sufficiency & Critical Reasoning",
+      "topic": "Two/Three-Statement Data Sufficiency, Assumptions, Arguments, Conclusions, Inferences & Cause-Effect",
+      "text": "Official Section: Reasoning. Triangulated Unit: 2-statement & 3-statement Data Sufficiency and critical reasoning (statement-assumption, strong/weak arguments, course of action, inference, cause & effect).",
+      "priority": "medium"
+    },
+    {
+      "id": "P1-3.1",
+      "paper": "P1",
+      "subject": "Financial Awareness",
+      "unit": "Indian Banking Structure, RRBs & Regulatory Institutions",
+      "topic": "RBI, NABARD, SEBI, IRDAI, PFRDA, SIDBI, NHB, EXIM, DICGC & RRB Framework",
+      "text": "Official Section: Financial Awareness (40 Qs, 40 Marks, 15 min). Triangulated Unit: Structure of Indian banking, RRB Act 1976 & ownership (50:15:35 Centre/State/Sponsor Bank), amalgamation to 28 RRBs, functions/governors/heads of RBI, NABARD, SEBI, IRDAI, PFRDA, DICGC, Banking Ombudsman.",
+      "priority": "high"
+    },
+    {
+      "id": "P1-3.2",
+      "paper": "P1",
+      "subject": "Financial Awareness",
+      "unit": "Monetary Policy, Policy Rates & Liquidity Management",
+      "topic": "MPC Framework, Repo/SDF/MSF/CRR/SLR/Bank Rate, OMO & Inflation Targeting",
+      "text": "Official Section: Financial Awareness. Triangulated Unit: Monetary Policy Committee (MPC), RBI policy corridor (Repo, SDF, MSF, Bank Rate), reserve ratios (CRR, SLR), LAF, OMO, LTRO, CPI inflation targeting (4% +/- 2%) & latest 2026 RBI MPC rates.",
+      "priority": "high"
+    },
+    {
+      "id": "P1-3.3",
+      "paper": "P1",
+      "subject": "Financial Awareness",
+      "unit": "Financial Markets, Instruments, Accounts & Banking Ratios",
+      "topic": "Money Market, Capital Market, Mutual Funds, Bank Deposits/Accounts, Financial Ratios & Time Value of Money",
+      "text": "Official Section: Financial Awareness. Triangulated Unit: Money market instruments (T-Bills, CPs, CDs, Call Money, CBLO/TREPS), capital markets (IPO, ASBA, SEBI rules, REITs/InvITs), CASA/NRE/NRO/FCNR accounts, negotiable instruments, factoring, break-even, Rule 72/114/144.",
+      "priority": "high"
+    },
+    {
+      "id": "P1-3.4",
+      "paper": "P1",
+      "subject": "Financial Awareness",
+      "unit": "Digital Payments, Settlement Systems & Banking Tech Initiatives",
+      "topic": "NPCI, UPI, UPI Lite/123PAY, IMPS, NEFT, RTGS, RuPay, NACH, BBPS, AePS & Digital Rupee (e-Rupee)",
+      "text": "Official Section: Financial Awareness. Triangulated Unit: Payment & Settlement Systems Act 2007, NPCI suite (UPI limits & UPI Circle, IMPS, RuPay, NACH, AePS, BBPS, NETC FASTag), RTGS/NEFT settlement rules, RBI CBDC (e-Rupee), Payments Vision 2025/2026, UDGAM, PRAVAAH.",
+      "priority": "high"
+    },
+    {
+      "id": "P1-3.5",
+      "paper": "P1",
+      "subject": "Financial Awareness",
+      "unit": "NPAs, Basel Norms, Risk Management, PSL & Government Schemes",
+      "topic": "NPA Classification, SARFAESI, IBC, ARCs, Basel I/II/III, PCA, PSL Targets & Social Security Schemes",
+      "text": "Official Section: Financial Awareness. Triangulated Unit: IRAC NPA classification (SMA-0/1/2, Sub-standard/Doubtful/Loss), SARFAESI Act, IBC, NARCL, Basel III capital ratios (CRAR, CET1, CCB, LCR, NSFR), RRB Priority Sector Lending (75% ANBC target), PMJDY, PMMY (MUDRA), PMJJBY, PMSBY, APY, KCC.",
+      "priority": "high"
+    },
+    {
+      "id": "P1-3.6",
+      "paper": "P1",
+      "subject": "Financial Awareness",
+      "unit": "Union Budget 2026-27, Economic Survey & Financial Current Affairs",
+      "topic": "Fiscal Deficit, Key Budget Allocations, Macro Indicators, Mergers, MoUs & Banking News (last 6-12 months)",
+      "text": "Official Section: Financial Awareness. Triangulated Unit: Union Budget 2026-27 & Economic Survey highlights, fiscal/revenue/primary deficit targets, GDP forecasts, recent RBI circulars/penalties/committees, IMF/World Bank/ADB/BRICS updates, banking appointments & awards as of Dec 2026.",
+      "priority": "high"
+    },
+    {
+      "id": "P1-4.1",
+      "paper": "P1",
+      "subject": "English Language",
+      "unit": "Reading Comprehension & Cloze Test",
+      "topic": "Inference, Theme, Tone, Vocab-in-Context & Contextual Cloze Passages",
+      "text": "Official Section: English Language (40 Qs, 20 Marks, 30 min; optional with Hindi Language). Triangulated Unit: Economy/tech/banking reading comprehension passages (main idea, inference, vocab synonyms/antonyms) and contextual Cloze Test passages.",
+      "priority": "medium"
+    },
+    {
+      "id": "P1-4.2",
+      "paper": "P1",
+      "subject": "English Language",
+      "unit": "Grammar, Error Detection & Sentence Improvement",
+      "topic": "Subject-Verb Agreement, Tenses, Prepositions, Conditionals, Modifiers & Phrase Replacement",
+      "text": "Official Section: English Language. Triangulated Unit: Spotting grammatical errors, sentence correction/improvement, phrase replacement, voice/narration consistency, and connector usage.",
+      "priority": "medium"
+    },
+    {
+      "id": "P1-4.3",
+      "paper": "P1",
+      "subject": "English Language",
+      "unit": "Para Jumbles, Match the Columns, Fillers & Vocabulary",
+      "topic": "Sentence Rearrangement, Single/Double Fillers, Match-the-Columns & Word Usage",
+      "text": "Official Section: English Language. Triangulated Unit: 5-6 sentence Para Jumbles, Match the Columns, single/double/triple fillers, word swap/rearrangement, idioms & one-word substitutions.",
+      "priority": "low"
+    },
+    {
+      "id": "P1-5.1",
+      "paper": "P1",
+      "subject": "Computer Knowledge",
+      "unit": "Computer Fundamentals, History, Hardware & Memory",
+      "topic": "Generations, CPU/ALU/CU, Input-Output Devices, RAM/ROM/Cache/Registers & Firmware",
+      "text": "Official Section: Computer Knowledge (40 Qs, 20 Marks, 15 min). Triangulated Unit: Computer generations (vacuum tubes to ULSI/AI), hardware components, input/output peripherals, memory hierarchy (Registers, Cache, RAM, SRAM/DRAM, ROM/PROM/EPROM/EEPROM, SSD/HDD), BIOS & firmware.",
+      "priority": "high"
+    },
+    {
+      "id": "P1-5.2",
+      "paper": "P1",
+      "subject": "Computer Knowledge",
+      "unit": "Number Systems, Data Representation, Languages & Abbreviations",
+      "topic": "Binary/Octal/Decimal/Hex Conversions, ASCII/Unicode, Translators & Standard IT Acronyms",
+      "text": "Official Section: Computer Knowledge. Triangulated Unit: Binary/octal/decimal/hexadecimal conversions, memory units (bit to yottabyte), ASCII/EBCDIC/Unicode, programming generations, assembler/compiler/interpreter, standard computer & banking abbreviations.",
+      "priority": "high"
+    },
+    {
+      "id": "P1-5.3",
+      "paper": "P1",
+      "subject": "Computer Knowledge",
+      "unit": "Operating Systems, File Extensions & Shortcut Keys",
+      "topic": "Windows, MS-DOS, Linux/UNIX, Time-Sharing/RTOS, Extensions & Windows/Browser Shortcuts",
+      "text": "Official Section: Computer Knowledge. Triangulated Unit: OS types (batch, time-sharing, real-time, distributed), Windows/Linux/MS-DOS basics & commands, file extensions (.docx, .xlsx, .pptx, .pdf, .exe, .bat), system utilities & universal keyboard shortcuts.",
+      "priority": "high"
+    },
+    {
+      "id": "P1-5.4",
+      "paper": "P1",
+      "subject": "Computer Knowledge",
+      "unit": "MS Office Productivity Suite (Word, Excel, PowerPoint, Access)",
+      "topic": "Ribbon Commands, Mail Merge, Excel Functions & Cell Referencing, Slide Shortcuts & Views",
+      "text": "Official Section: Computer Knowledge. Triangulated Unit: MS Word (formatting, mail merge, shortcuts), MS Excel (formulas SUM/AVERAGE/IF/VLOOKUP/COUNT, absolute/relative references, chart types, shortcuts), MS PowerPoint (slide master, views, F5/Shift+F5), MS Access basics.",
+      "priority": "high"
+    },
+    {
+      "id": "P1-5.5",
+      "paper": "P1",
+      "subject": "Computer Knowledge",
+      "unit": "Internet, Networking Basics, DBMS Basics & Cyber Security",
+      "topic": "LAN/MAN/WAN, Topologies, Devices, IPv4/IPv6, Ports (HTTP/FTP/SMTP/POP3), Malware & Firewalls",
+      "text": "Official Section: Computer Knowledge. Triangulated Unit: Network types & topologies (Mesh, Star, Bus, Ring, Hybrid), hub/switch/router/gateway/modem, IPv4 (32-bit) vs IPv6 (128-bit), common port numbers (HTTP 80, HTTPS 443, POP3 110, SMTP 25), DBMS keys/SQL basics, viruses/worms/trojans/spyware/phishing.",
+      "priority": "high"
+    },
+    {
+      "id": "P1-6.1",
+      "paper": "P1",
+      "subject": "Quantitative Aptitude & Data Interpretation",
+      "unit": "Speed Maths: Approximation, Number Series & Quadratic Equations",
+      "topic": "BODMAS Approximation, Missing & Wrong Number Series & Quadratic Root Comparisons",
+      "text": "Official Section: Quantitative Aptitude & Data Interpretation (40 Qs, 40 Marks, 30 min). Triangulated Unit: Simplification & approximation, missing & wrong number series patterns, and quadratic equation root comparison (Quantity I vs II).",
+      "priority": "high"
+    },
+    {
+      "id": "P1-6.2",
+      "paper": "P1",
+      "subject": "Quantitative Aptitude & Data Interpretation",
+      "unit": "Data Interpretation & Data Sufficiency",
+      "topic": "Tabular, Bar, Line, Double-Pie Charts, Missing DI & Caselet DI",
+      "text": "Official Section: Quantitative Aptitude & Data Interpretation. Triangulated Unit: Multi-graph & comparative DI (bar, double pie chart, line, table), arithmetic/Venn caselet DI, missing table DI, and Quantitative Data Sufficiency.",
+      "priority": "high"
+    },
+    {
+      "id": "P1-6.3",
+      "paper": "P1",
+      "subject": "Quantitative Aptitude & Data Interpretation",
+      "unit": "Core Commercial Arithmetic",
+      "topic": "Percentage, Ratio & Proportion, Averages, Ages, Partnership, Profit/Loss/Discount & SI/CI",
+      "text": "Official Section: Quantitative Aptitude & Data Interpretation. Triangulated Unit: Percentage-fraction equivalents, ratios/proportions/ages, weighted averages, partnership profit sharing, markup/discount/dishonest dealer, simple & compound interest.",
+      "priority": "high"
+    },
+    {
+      "id": "P1-6.4",
+      "paper": "P1",
+      "subject": "Quantitative Aptitude & Data Interpretation",
+      "unit": "Applied Arithmetic, Mensuration & Counting",
+      "topic": "Time & Work, Pipes, Time-Speed-Distance, Boats/Trains, Mixtures, Mensuration, P&C & Probability",
+      "text": "Official Section: Quantitative Aptitude & Data Interpretation. Triangulated Unit: Time & work/efficiency/pipes, TSD/trains/boats & streams, mixture & alligation, 2D/3D mensuration formulas, permutation & combination, and probability.",
+      "priority": "medium"
+    }
+  ]
+}

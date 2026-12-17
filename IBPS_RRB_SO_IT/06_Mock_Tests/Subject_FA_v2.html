@@ -1,0 +1,338 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Financial Awareness — Sectional CBT Mock v2 (40 Qs)</title>
+<!-- Built by examkit.py build-mock from assets/mock_template.html. Single file, fully offline: no CDN, fonts or external assets. -->
+<style>
+:root{--bg:#fafaf8;--surface:#fff;--text:#1d1d20;--muted:#66666e;--line:#e2e2de;--accent:#3a5bd9;--on-accent:#fff;--ok:#2b7a4b;--bad:#b0352d;--warn:#855f00;--r:10px;
+--font:system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans","Noto Sans Kannada","Helvetica Neue",Arial,sans-serif;--mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+@media (prefers-color-scheme:dark){:root{--bg:#131316;--surface:#1c1c20;--text:#ececf0;--muted:#a0a0aa;--line:#2f2f36;--accent:#8ea6ff;--on-accent:#10131f;--ok:#74d09c;--bad:#ff8f86;--warn:#e3c765}}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.55 var(--font)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.skip{position:absolute;left:-999px}.skip:focus{left:8px;top:8px;background:var(--surface);padding:8px 12px;z-index:9}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+[hidden]{display:none!important}
+h1,h2,h3{line-height:1.25;margin:0 0 .5em}h1{font-size:1.6rem}h2{font-size:1.2rem}h3{font-size:1rem}
+.wrap{max-width:1100px;margin:0 auto;padding:24px 20px 60px}
+.muted{color:var(--muted)}.small{font-size:.875rem}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:20px}
+.btn{font:inherit;color:var(--text);background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:8px 16px;cursor:pointer;min-height:40px}
+.btn:hover{border-color:var(--accent)}.btn[disabled]{opacity:.45;cursor:not-allowed}
+.btn.primary{background:var(--accent);color:var(--on-accent);border-color:var(--accent);font-weight:600}
+.btn.on{border-color:var(--accent);box-shadow:inset 0 0 0 1px var(--accent)}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.bar{position:sticky;top:0;z-index:5;display:flex;gap:16px;align-items:center;justify-content:space-between;background:var(--bg);border-bottom:1px solid var(--line);padding:10px 20px}
+.bar .t{font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.timer{font:600 1.25rem var(--mono);padding:4px 12px;border:1px solid var(--line);border-radius:8px;background:var(--surface);min-width:96px;text-align:center}
+.timer.low{border-color:var(--bad);color:var(--bad)}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:16px 0}
+.tabs .btn[aria-current=true]{background:var(--accent);color:var(--on-accent);border-color:var(--accent)}
+.exam-main{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:24px;align-items:start}
+.qhead{display:flex;justify-content:space-between;gap:12px;color:var(--muted);font-size:.9rem;margin-bottom:12px}
+.qtext{white-space:pre-wrap;font-size:1.08rem}.alt{white-space:pre-wrap;margin-top:10px;padding-top:10px;border-top:1px dashed var(--line);color:var(--muted)}
+.fig{max-width:100%;height:auto;margin:12px 0;border:1px solid var(--line);border-radius:8px;background:#fff}
+.opts{display:grid;gap:10px;margin:18px 0}
+.opt{display:flex;gap:12px;align-items:flex-start;text-align:left;width:100%;font:inherit;color:var(--text);background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:12px 14px;cursor:pointer}
+.opt:hover{border-color:var(--accent)}.opt[aria-checked=true]{border-color:var(--accent);box-shadow:inset 0 0 0 2px var(--accent)}
+.opt .l{flex:none;width:28px;height:28px;border-radius:50%;border:1.5px solid var(--muted);display:grid;place-items:center;font-weight:600;font-size:.85rem}
+.opt[aria-checked=true] .l{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
+.opt span.tx{white-space:pre-wrap}.opt .al{display:block;color:var(--muted)}
+.ctrl{display:flex;gap:10px;flex-wrap:wrap;justify-content:space-between;margin-top:8px}
+.side{position:sticky;top:76px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(46px,1fr));gap:8px;margin:12px 0}
+.pb{position:relative;font:inherit;font-weight:600;height:44px;border:1.5px solid var(--muted);background:var(--surface);color:var(--text);border-radius:6px;cursor:pointer}
+.pb.nv{border-style:dashed}.pb.mk{border-radius:50%}
+.pb.an{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
+.pb[aria-current=true]{outline:3px solid var(--text);outline-offset:2px}
+.pb i{position:absolute;right:-5px;top:-8px;font:normal .75rem/1 var(--font);background:var(--surface);color:var(--text);border:1px solid var(--line);border-radius:9px;padding:2px 4px}
+.legend{display:grid;gap:4px;font-size:.85rem;color:var(--muted)}.legend b{display:inline-block;min-width:36px;color:var(--text)}
+.sheet .r{display:flex;gap:8px;align-items:center;padding:4px 0;border-bottom:1px solid var(--line)}
+.sheet .n{width:34px;text-align:right;font:600 .85rem var(--mono);color:var(--muted);background:none;border:0;cursor:pointer}
+.bub{width:30px;height:30px;border-radius:50%;border:2px solid var(--muted);background:transparent;color:var(--muted);font:600 .75rem var(--font);cursor:pointer;padding:0}
+.bub[aria-checked=true]{background:var(--text);border-color:var(--text);color:var(--bg)}
+.oq{padding:16px 0;border-bottom:1px solid var(--line)}.oq ol{list-style:none;padding:0;margin:10px 0 0;display:grid;gap:4px}
+.oq li b{display:inline-block;width:26px}
+.paneltabs{display:none}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:12px;margin:16px 0}
+.stat{border:1px solid var(--line);border-radius:var(--r);padding:12px;background:var(--surface)}.stat b{display:block;font-size:1.5rem}
+table{border-collapse:collapse;width:100%}th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);font-size:.92rem}
+.meter{display:inline-block;width:90px;height:8px;background:var(--line);border-radius:4px;vertical-align:middle;margin-right:8px}.meter i{display:block;height:100%;background:var(--accent);border-radius:4px}
+.tag{display:inline-block;font-size:.75rem;border:1px solid var(--line);border-radius:999px;padding:1px 9px;color:var(--muted)}
+.rv{margin:14px 0}.rv .opt{cursor:default}.rv .opt:hover{border-color:var(--line)}
+.rv .opt.cor{border-color:var(--ok);box-shadow:inset 0 0 0 1px var(--ok)}.rv .opt.mine.wr{border-color:var(--bad);box-shadow:inset 0 0 0 1px var(--bad)}
+.mark{margin-left:auto;font-size:.8rem;font-weight:600;white-space:nowrap}.mark.cor{color:var(--ok)}.mark.wr{color:var(--bad)}
+.expl{border-left:3px solid var(--accent);padding:6px 12px;margin-top:10px;color:var(--text);background:var(--bg)}
+dialog{border:1px solid var(--line);border-radius:var(--r);padding:22px;background:var(--surface);color:var(--text);max-width:460px;width:calc(100% - 32px)}
+dialog::backdrop{background:rgba(0,0,0,.45)}kbd{font:600 .8rem var(--mono);border:1px solid var(--line);border-bottom-width:2px;border-radius:4px;padding:0 6px;background:var(--bg)}
+@media (max-width:860px){.exam-main{grid-template-columns:1fr}.side{position:static}.paneltabs{display:flex;gap:8px;margin-bottom:12px}
+body[data-pane=sheet] #qpane{display:none}body[data-pane=paper] #palette{display:none}.bar{padding:8px 12px}.wrap{padding:16px 12px 48px}}
+@media (prefers-reduced-motion:no-preference){.btn,.opt,.pb{transition:border-color .12s,box-shadow .12s}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div id="live" class="sr" aria-live="polite"></div>
+
+<section id="intro" class="wrap" hidden>
+  <p class="muted small" id="iExam"></p>
+  <h1 id="iTitle" tabindex="-1"></h1>
+  <div class="card">
+    <div class="stats" id="iStats"></div>
+    <h2>Instructions</h2>
+    <ul id="iList"></ul>
+    <p class="small muted">Keyboard (on-screen test): <kbd>A</kbd>-<kbd>E</kbd> or <kbd>1</kbd>-<kbd>5</kbd> choose &middot; <kbd>N</kbd>/<kbd>&rarr;</kbd> next &middot; <kbd>P</kbd>/<kbd>&larr;</kbd> previous &middot; <kbd>M</kbd> mark for review &middot; <kbd>C</kbd> clear &middot; <kbd>?</kbd> help. Your progress is saved in this browser; the timer keeps running if you refresh.</p>
+    <div class="row"><button class="btn primary" id="btnBegin">Begin test</button><button class="btn" id="btnViewResult" hidden>View last result</button></div>
+  </div>
+</section>
+
+<section id="exam" hidden>
+  <header class="bar"><div class="t" id="eTitle"></div>
+    <div class="row"><div class="timer" id="timer" role="timer" aria-label="Time remaining">--:--</div><button class="btn" id="btnHelp" aria-label="Keyboard shortcuts">?</button><button class="btn primary" id="btnSubmit">Submit</button></div></header>
+  <div class="wrap" style="padding-top:0">
+    <nav class="tabs" id="tabs" aria-label="Sections"></nav>
+    <div class="paneltabs" id="paneltabs"><button class="btn on" data-pane="paper">Question paper</button><button class="btn" data-pane="sheet">Answer sheet</button></div>
+    <main id="main" class="exam-main">
+      <div id="qpane" class="card" tabindex="-1"></div>
+      <aside id="palette" class="side card" aria-label="Question palette"></aside>
+    </main>
+  </div>
+</section>
+
+<section id="result" class="wrap" hidden>
+  <p class="muted small" id="rExam"></p>
+  <h1 tabindex="-1" id="rTitle">Result</h1>
+  <div id="rBody"></div>
+</section>
+
+<section id="review" class="wrap" hidden>
+  <div class="row" style="justify-content:space-between"><h1 tabindex="-1" id="vTitle">Answer review</h1><button class="btn" id="btnBack">Back to result</button></div>
+  <div class="row" id="vFilters" role="group" aria-label="Filter questions"></div>
+  <div id="vBody"></div>
+</section>
+
+<dialog id="dlgSubmit" aria-labelledby="dsT"><h2 id="dsT">Submit the test?</h2><div id="dsBody"></div>
+  <div class="row" style="justify-content:flex-end;margin-top:16px"><button class="btn" id="dsNo">Go back</button><button class="btn primary" id="dsYes">Submit test</button></div></dialog>
+<dialog id="dlgHelp" aria-labelledby="dhT"><h2 id="dhT">Keyboard shortcuts</h2>
+  <p><kbd>A</kbd>-<kbd>E</kbd> / <kbd>1</kbd>-<kbd>5</kbd> choose option<br><kbd>N</kbd> or <kbd>&rarr;</kbd> next question<br><kbd>P</kbd> or <kbd>&larr;</kbd> previous<br><kbd>M</kbd> mark for review<br><kbd>C</kbd> clear response<br><kbd>?</kbd> this help &middot; <kbd>Esc</kbd> close</p>
+  <div class="row" style="justify-content:flex-end"><button class="btn primary" id="dhOk">Close</button></div></dialog>
+
+<script>
+(function(){
+'use strict';
+var DATA={"meta": {"id": "40564a18cadc", "title": "Financial Awareness — Sectional CBT Mock v2 (40 Qs)", "exam": "IBPS RRB Officer Scale-II (Specialist Cadre - Information Technology Officer) [CRP-RRBs-XV]", "kind": "subject", "paper": "P1", "subject": "Financial Awareness", "version": 2, "mode": "cbt", "duration_min": 25, "generated": "2026-12-17", "instructions": ["Duration: 25 minutes. Questions: 40.", "Financial Awareness: 40 question(s) - +1 per correct answer; -1/4 per wrong answer; multiple marks: wrong", "Pattern, marking and duration follow the official notification recorded in the exam config.", "Whether a question is a previous-year question or an expected question is shown only in the review after submission."], "alt_lang": null}, "sections": [{"id": "S1", "name": "Financial Awareness", "subject": "Financial Awareness", "marks_correct": "1", "negative": "1/4", "blank": "0", "multiple": "wrong", "qids": ["2025-FA-P075", "2025-FA-P015", "2024-FA-P024", "2023-FA-P031", "2024-FA-P006", "2025-FA-P072", "2026-FA-E004", "2025-FA-P021", "2026-FA-E026", "2024-FA-P031", "2026-FA-E015", "2026-FA-E017", "2024-FA-P079", "2025-FA-P034", "2025-FA-P074", "2025-FA-P005", "2026-FA-E019", "2026-FA-E051", "2024-FA-P037", "2025-FA-P001", "2026-FA-E052", "2026-FA-E045", "2025-FA-P017", "2026-FA-E056", "2023-FA-P001", "2024-FA-P054", "2025-FA-P043", "2026-FA-E010", "2025-FA-P037", "2025-FA-P048", "2025-FA-P029", "2025-FA-P065", "2023-FA-P010", "2023-FA-P028", "2025-FA-P030", "2025-FA-P003", "2026-FA-E016", "2025-FA-P028", "2023-FA-P002", "2026-FA-E049"]}], "questions": [{"id": "2025-FA-P075", "subject": "Financial Awareness", "text": "The 11th World Green Economy Summit (WGES) was held at which of the following places?", "options": [{"label": "A", "text": "New York"}, {"label": "B", "text": "Geneva"}, {"label": "C", "text": "New Delhi"}, {"label": "D", "text": "Dubai"}, {"label": "E", "text": "None of the above"}], "answer": "D", "explanation": "Verified answer (D) per IBPS RRB PO Mains 2025 GA (Adda247).", "label": "PYQ", "year": 2025, "paper": "P1", "qno": 38, "syllabus_id": "P1-3.6", "source": {"url": "https://www.adda247.com/jobs/wp-content/uploads/2026/09/03140122/RRB-PO-Mains-2025-GA-Section-Memory-Based-Paper.pdf", "tier": 2}, "n": 1, "section": "S1"}, {"id": "2025-FA-P015", "subject": "Financial Awareness", "text": "The multinational military exercise Bright Star is held in which country?", "options": [{"label": "A", "text": "United States"}, {"label": "B", "text": "Israel"}, {"label": "C", "text": "Egypt"}, {"label": "D", "text": "Saudi Arabia"}, {"label": "E", "text": "Greece"}], "answer": "C", "explanation": "Verified answer (C) per IBPS RRB PO Mains 2025 GA (Adda247).", "label": "PYQ", "year": 2025, "paper": "P1", "qno": 8, "syllabus_id": "P1-3.1", "source": {"url": "https://www.adda247.com/jobs/wp-content/uploads/2026/09/03140122/RRB-PO-Mains-2025-GA-Section-Memory-Based-Paper.pdf", "tier": 2}, "n": 2, "section": "S1"}, {"id": "2024-FA-P024", "subject": "Financial Awareness", "text": "Under the Trade Related Entrepreneurship Development Assistance Scheme (TREAD), what\npercentage of the loan or credit sanctioned is provided as a grant by the Government of India to NGOs\nfor capacity-building activities aimed at economic empowerment of women?\n(TREAD)  ,", "options": [{"label": "A", "text": "10%"}, {"label": "B", "text": "20%"}, {"label": "C", "text": "30%"}, {"label": "D", "text": "40%"}, {"label": "E", "text": "50%"}], "answer": "C", "explanation": "Verified answer (C) per IBPS RRB Clerk Mains 2024 (Adda247).", "label": "PYQ", "year": 2024, "paper": "P1", "qno": 92, "syllabus_id": "P1-3.1", "source": {"url": "https://www.adda247.com/jobs/wp-content/uploads/2026/09/16154743/RRB-Clerk-Mains-2024-Memory-Based-Paper.pdf", "tier": 2}, "n": 3, "section": "S1"}, {"id": "2023-FA-P031", "subject": "Financial Awareness", "text": "To which category an Urban Co-operative Bank \n(UCBs) would belong to if it has deposit of Rs. 12,000 \ncrores?", "options": [{"label": "A", "text": "Tier 1"}, {"label": "B", "text": "Tier 2"}, {"label": "C", "text": "Tier 3"}, {"label": "D", "text": "Tier 4"}, {"label": "E", "text": "None of these"}], "answer": "D", "explanation": "Categorization of Urban Co-operative Banks (UCBs) Please refer to the Reserve Bank’s Press Release dated July 19, 2022 on Revised Regulatory Framework for Urban Co-operative Banks (UCBs) in terms of which UCBs have been categorised into following four tiers for regulatory purposes: Tier 1 - All unit UCBs and salary earner’s UCBs (irrespective of deposit size), and all other UCBs having deposits up to Rs 100 crore; Tier 2 - UCBs with deposits more than Rs 100 crore and up to Rs 1000 crore; Tier 3 - UCBs with deposits more than Rs 1000 crore and up to Rs 10,000 crore; Tier 4 - UCBs with deposits more than Rs 10,000 crore.", "label": "PYQ", "year": 2023, "paper": "P1", "qno": 31, "syllabus_id": "P1-3.1", "source": {"url": "https://pdf.bankexamstoday.com/raman_files/IBPS%20RRB%20Scale%20II%20previous%20paperr%202023.pdf", "tier": 2}, "n": 4, "section": "S1"}, {"id": "2024-FA-P006", "subject": "Financial Awareness", "text": "As per the recent update by the Insurance Regulatory and Development Authority of India (IRDAI),\neffective from April 1, 2024, what was the previous maximum age limit for purchasing new health\ninsurance policies before it was removed?\n(IRDAI)     , 1 , 2024  ,", "options": [{"label": "A", "text": "50 years"}, {"label": "B", "text": "55 years"}, {"label": "C", "text": "60 years"}, {"label": "D", "text": "65 years"}, {"label": "E", "text": "70 years"}], "answer": "D", "explanation": "Verified answer (D) per IBPS RRB Clerk Mains 2024 (Adda247).", "label": "PYQ", "year": 2024, "paper": "P1", "qno": 83, "syllabus_id": "P1-3.1", "source": {"url": "https://www.adda247.com/jobs/wp-content/uploads/2026/09/16154743/RRB-Clerk-Mains-2024-Memory-Based-Paper.pdf", "tier": 2}, "n": 5, "section": "S1"}, {"id": "2025-FA-P072", "subject": "Financial Awareness", "text": "Who administers the oath of office to the President of India?", "options": [{"label": "A", "text": "Prime Minister of India"}, {"label": "B", "text": "Vice-President of India"}, {"label": "C", "text": "Chief Justice of India"}, {"label": "D", "text": "Speaker of Lok Sabha"}, {"label": "E", "text": "Attorney General of India"}], "answer": "C", "explanation": "Verified answer (C) per IBPS RRB Clerk Mains 2025 GA (Adda247).", "label": "PYQ", "year": 2025, "paper": "P1", "qno": 36, "syllabus_id": "P1-3.1", "source": {"url": "https://www.adda247.com/jobs/wp-content/uploads/2026/09/16154447/RRB-Clerk-Mains-2025-GA-Section-Memory-Based-Paper.pdf", "tier": 2}, "n": 6, "section": "S1"}, {"id": "2026-FA-E004", "subject": "Financial Awareness", "text": "What real GDP growth projection for FY 2026-27 was stated by the RBI MPC in December 2026 alongside its CPI inflation projection?", "options": [{"label": "A", "text": "6.8% GDP and 4.5% CPI"}, {"label": "B", "text": "7.0% GDP and 4.8% CPI"}, {"label": "C", "text": "7.5% GDP and 5.3% CPI"}, {"label": "D", "text": "7.2% GDP and 4.9% CPI"}, {"label": "E", "text": "6.5% GDP and 5.0% CPI"}], "answer": "C", "explanation": "RBI's December 4, 2026 MPC resolution projected FY27 real GDP growth at 7.5% and CPI inflation at 5.3%.", "label": "expected", "year": 2026, "paper": "P1", "qno": 4, "syllabus_id": "P1-3.2", "source": {"url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64116", "tier": 2}, "n": 7, "section": "S1"}, {"id": "2025-FA-P021", "subject": "Financial Awareness", "text": "Kanchenjunga, the highest mountain peak in India, is located in which Indian State?", "options": [{"label": "A", "text": "Uttarakhand"}, {"label": "B", "text": "Himachal Pradesh"}, {"label": "C", "text": "Arunachal Pradesh"}, {"label": "D", "text": "Sikkim"}, {"label": "E", "text": "West Bengal"}], "answer": "D", "explanation": "Verified answer (D) per IBPS RRB PO Mains 2025 GA (Adda247).", "label": "PYQ", "year": 2025, "paper": "P1", "qno": 11, "syllabus_id": "P1-3.1", "source": {"url": "https://www.adda247.com/jobs/wp-content/uploads/2026/09/03140122/RRB-PO-Mains-2025-GA-Section-Memory-Based-Paper.pdf", "tier": 2}, "n": 8, "section": "S1"}, {"id": "2026-FA-E026", "subject": "Financial Awareness", "text": "Under the Prime Minister's Employment Generation Programme (PMEGP), what margin-money subsidy percentage applies to Special Category (SC/ST/Women/OBC/NER) units in Rural vs Urban areas respectively?", "options": [{"label": "A", "text": "25% Rural and 15% Urban"}, {"label": "B", "text": "35% Rural and 25% Urban"}, {"label": "C", "text": "30% Rural and 20% Urban"}, {"label": "D", "text": "40% Rural and 25% Urban"}, {"label": "E", "text": "15% Rural and 10% Urban"}], "answer": "B", "explanation": "General category: 25% Rural / 15% Urban (10% own contribution). Special category (incl. SC/ST): 35% Rural / 25% Urban (5% own contribution).", "label": "expected", "year": 2026, "paper": "P1", "qno": 26, "syllabus_id": "P1-3.5", "source": {"url": "https://www.pib.gov.in/", "tier": 2}, "n": 9, "section": "S1"}, {"id": "2024-FA-P031", "subject": "Financial Awareness", "text": "Entrepreneur and pilot Gopi Thotakura is set to become the first Indian to venture into space as a\ntourist on the NS-25 mission of Blue Origin. Blue Origin is a private aerospace company focused on\ndeveloping reusable rocket technology and expanding access to space. Who is the founder of Blue\nOrigin?\nNS-25", "options": [{"label": "A", "text": "Richard Branson"}, {"label": "B", "text": "Elon Musk"}, {"label": "C", "text": "Jeff Bezos"}, {"label": "D", "text": "Larry Page"}, {"label": "E", "text": "Bill Gates"}], "answer": "C", "explanation": "Verified answer (C) per IBPS RRB PO Mains 2024 (Adda247).", "label": "PYQ", "year": 2024, "paper": "P1", "qno": 96, "syllabus_id": "P1-3.1", "source": {"url": "https://www.bankersadda.com/ibps-rrb-po-previous-year-paper/", "tier": 2}, "n": 10, "section": "S1"}, {"id": "2026-FA-E015", "subject": "Financial Awareness", "text": "Effective 1 October 2026, which statute replaced the 1891 law to legally recognize electronic, cloud, and digital banking records as admissible evidence?", "options": [{"label": "A", "text": "Digital Banking Evidence Act, 2026"}, {"label": "B", "text": "Bankers' Books Evidence Act, 2026"}, {"label": "C", "text": "Banking Laws (Electronic) Act, 2025"}, {"label": "D", "text": "Information Technology (Banking) Amendment Act, 2026"}, {"label": "E", "text": "Negotiable Instruments (Digital) Act, 2026"}], "answer": "B", "explanation": "The Bankers' Books Evidence Act, 2026 came into effect on 1 October 2026 replacing the 1891 Act.", "label": "expected", "year": 2026, "paper": "P1", "qno": 15, "syllabus_id": "P1-3.6", "source": {"url": "https://prepmatic.in/current-affairs/banking/", "tier": 2}, "n": 11, "section": "S1"}, {"id": "2026-FA-E017", "subject": "Financial Awareness", "text": "Under the RBI's 24 June 2026 circular (RBI/2026-27/171) on compensation for small-value fraudulent digital transactions, what is the compensation formula and does it cover RRBs?", "options": [{"label": "A", "text": "100% up to Rs 10,000; excludes RRBs"}, {"label": "B", "text": "85% of loss or Rs 25,000 whichever is lower; covers RRBs too"}, {"label": "C", "text": "75% up to Rs 50,000; only PSBs"}, {"label": "D", "text": "50% up to Rs 20,000; excludes UCBs and RRBs"}, {"label": "E", "text": "80% up to Rs 1 lakh; only Private Banks"}], "answer": "B", "explanation": "RBI/2026-27/171 provides once-in-a-lifetime small-fraud compensation of 85% or Rs 25,000 (whichever is lower) and explicitly covers RRBs alongside SCBs, SFBs, PBs and UCBs.", "label": "expected", "year": 2026, "paper": "P1", "qno": 17, "syllabus_id": "P1-3.4", "source": {"url": "https://www.rbi.org.in/scripts/FS_PressRelease.aspx?fn=2", "tier": 2}, "n": 12, "section": "S1"}, {"id": "2024-FA-P079", "subject": "Financial Awareness", "text": "Under the RB-IOS 2021, what is the maximum compensation amount that the RBI Ombudsman\ncan provide for mental agony or harassment suffered by the complainant?\nRB-IOS 2021  ,", "options": [{"label": "A", "text": "₹50,000"}, {"label": "B", "text": "₹75,000"}, {"label": "C", "text": "₹1 lakh"}, {"label": "D", "text": "₹1.5 lakh"}, {"label": "E", "text": "₹2 lakh"}], "answer": "C", "explanation": "Verified answer (C) per IBPS RRB PO Mains 2024 (Adda247).", "label": "PYQ", "year": 2024, "paper": "P1", "qno": 120, "syllabus_id": "P1-3.1", "source": {"url": "https://www.bankersadda.com/ibps-rrb-po-previous-year-paper/", "tier": 2}, "n": 13, "section": "S1"}, {"id": "2025-FA-P034", "subject": "Financial Awareness", "text": "What is the full form of DRDA in the context of rural development administration in India?", "options": [{"label": "A", "text": "District Resource Development Authority"}, {"label": "B", "text": "Department of Rural Development Administration"}, {"label": "C", "text": "District Rural Development Agency"}, {"label": "D", "text": "Developmental Rural District Authority"}, {"label": "E", "text": "Directorate of Rural Development Affairs"}], "answer": "C", "explanation": "Verified answer (C) per IBPS RRB Clerk Mains 2025 GA (Adda247).", "label": "PYQ", "year": 2025, "paper": "P1", "qno": 17, "syllabus_id": "P1-3.1", "source": {"url": "https://www.adda247.com/jobs/wp-content/uploads/2026/09/16154447/RRB-Clerk-Mains-2025-GA-Section-Memory-Based-Paper.pdf", "tier": 2}, "n": 14, "section": "S1"}, {"id": "2025-FA-P074", "subject": "Financial Awareness", "text": "Gangtok is the capital of which Indian state?", "options": [{"label": "A", "text": "Arunachal Pradesh"}, {"label": "B", "text": "Assam"}, {"label": "C", "text": "Sikkim"}, {"label": "D", "text": "Manipur"}, {"label": "E", "text": "Meghalaya"}], "answer": "C", "explanation": "Verified answer (C) per IBPS RRB Clerk Mains 2025 GA (Adda247).", "label": "PYQ", "year": 2025, "paper": "P1", "qno": 37, "syllabus_id": "P1-3.1", "source": {"url": "https://www.adda247.com/jobs/wp-content/uploads/2026/09/16154447/RRB-Clerk-Mains-2025-GA-Section-Memory-Based-Paper.pdf", "tier": 2}, "n": 15, "section": "S1"}, {"id": "2025-FA-P005", "subject": "Financial Awareness", "text": "The e-Upahaar portal is best described as which of the following initiatives?", "options": [{"label": "A", "text": "An online marketplace launched by the Ministry of Culture to sell handicrafts made by tribal communities"}, {"label": "B", "text": "A digital platform of Rashtrapati Bhavan for auctioning gifts received by the President and former Presidents, with proceeds used for social welfare causes"}, {"label": "C", "text": "A government portal developed by the Reserve Bank of India for auctioning commemorative coins and currency"}, {"label": "D", "text": "An e-commerce website operated by the Ministry of Women and Child Development for fundraising"}, {"label": "E", "text": "None of the above"}], "answer": "B", "explanation": "Verified answer (B) per IBPS RRB PO Mains 2025 GA (Adda247).", "label": "PYQ", "year": 2025, "paper": "P1", "qno": 3, "syllabus_id": "P1-3.1", "source": {"url": "https://www.adda247.com/jobs/wp-content/uploads/2026/09/03140122/RRB-PO-Mains-2025-GA-Section-Memory-Based-Paper.pdf", "tier": 2}, "n": 16, "section": "S1"}, {"id": "2026-FA-E019", "subject": "Financial Awareness", "text": "Following Phase IV consolidation ('One State-One RRB'), how many Regional Rural Banks operate in India across states/UTs and participate in CRP-RRBs-XV?", "options": [{"label": "A", "text": "43 RRBs"}, {"label": "B", "text": "36 RRBs"}, {"label": "C", "text": "28 RRBs"}, {"label": "D", "text": "56 RRBs"}, {"label": "E", "text": "196 RRBs"}], "answer": "C", "explanation": "Consolidation merged 43 RRBs into 28 RRBs effective 1 May 2025 under 'One State-One RRB' (all 28 listed in IBPS CRP-RRBs-XV Annexure I).", "label": "expected", "year": 2026, "paper": "P1", "qno": 19, "syllabus_id": "P1-3.1", "source": {"url": "https://www.ibps.in/wp-content/uploads/CRP-RRBs-XV-notification_Revised.pdf", "tier": 2}, "n": 17, "section": "S1"}, {"id": "2026-FA-E051", "subject": "Financial Awareness", "text": "Under the Bank for International Settlements (BIS) leadership since July 2025, who replaced Agustin Carstens as BIS General Manager?", "options": [{"label": "A", "text": "Andrew Bailey"}, {"label": "B", "text": "Pablo Hernandez de Cos"}, {"label": "C", "text": "Dan Katz"}, {"label": "D", "text": "Francois Villeroy de Galhau"}, {"label": "E", "text": "Christine Lagarde"}], "answer": "B", "explanation": "Former Bank of Spain Governor Pablo Hernandez de Cos became BIS General Manager for a 5-year term starting 1 July 2025.", "label": "expected", "year": 2026, "paper": "P1", "qno": 51, "syllabus_id": "P1-3.6", "source": {"url": "https://www.rbi.org.in/scripts/FS_PressRelease.aspx?fn=2", "tier": 2}, "n": 18, "section": "S1"}, {"id": "2024-FA-P037", "subject": "Financial Awareness", "text": "As per the Reserve Bank of India’s (RBI) revised guidelines announced on June 7, 2024, what is\nthe new limit for bulk deposits for scheduled commercial banks and small finance banks (SFBs)?\n7 , 2024      (RBI)     ,\n(SFB)         ?", "options": [{"label": "A", "text": "Rs 3 crore and above"}, {"label": "B", "text": "Rs 2 crore and above"}, {"label": "C", "text": "Rs 1 crore and above"}, {"label": "D", "text": "Rs 4 crore and above"}, {"label": "E", "text": "Rs 5 crore and above"}], "answer": "A", "explanation": "Verified answer (A) per IBPS RRB PO Mains 2024 (Adda247).", "label": "PYQ", "year": 2024, "paper": "P1", "qno": 99, "syllabus_id": "P1-3.1", "source": {"url": "https://www.bankersadda.com/ibps-rrb-po-previous-year-paper/", "tier": 2}, "n": 19, "section": "S1"}, {"id": "2025-FA-P001", "subject": "Financial Awareness", "text": "What is the name of the Indian Railways initiative under which theme-based tourist circuit trains\nare operated to showcase India’s cultural, spiritual, and heritage destinations?", "options": [{"label": "A", "text": "Swadesh Darshan Rail Yojana"}, {"label": "B", "text": "Tejas Tourist Train Scheme"}, {"label": "C", "text": "Incredible India Rail Initiative"}, {"label": "D", "text": "Bharat Gaurav Trains"}, {"label": "E", "text": "Rail Heritage Express"}], "answer": "D", "explanation": "Verified answer (D) per IBPS RRB PO Mains 2025 GA (Adda247).", "label": "PYQ", "year": 2025, "paper": "P1", "qno": 1, "syllabus_id": "P1-3.2", "source": {"url": "https://www.adda247.com/jobs/wp-content/uploads/2026/09/03140122/RRB-PO-Mains-2025-GA-Section-Memory-Based-Paper.pdf", "tier": 2}, "n": 20, "section": "S1"}, {"id": "2026-FA-E052", "subject": "Financial Awareness", "text": "Who serves as Chairman of State Bank of India (SBI) and also took over as Chairman of the Indian Banks' Association (IBA) / senior banking leadership?", "options": [{"label": "A", "text": "Dinesh Kumar Khara"}, {"label": "B", "text": "Challa Sreenivasulu Setty"}, {"label": "C", "text": "Arundhati Bhattacharya"}, {"label": "D", "text": "M. V. Rao"}, {"label": "E", "text": "Ravi Ranjan"}], "answer": "B", "explanation": "C. S. Setty became Chairman of State Bank of India in August 2024 (tenure through August 2027) and heads IBA.", "label": "expected", "year": 2026, "paper": "P1", "qno": 52, "syllabus_id": "P1-3.1", "source": {"url": "https://www.rbi.org.in/scripts/FS_PressRelease.aspx?fn=2", "tier": 2}, "n": 21, "section": "S1"}, {"id": "2026-FA-E045", "subject": "Financial Awareness", "text": "Who took charge in January 2026 as President of the Asian Infrastructure Investment Bank (AIIB) headquartered in Beijing, succeeding Jin Liqun?", "options": [{"label": "A", "text": "Dilma Rousseff"}, {"label": "B", "text": "Zou Jiayi"}, {"label": "C", "text": "Masato Kanda"}, {"label": "D", "text": "Kristalina Georgieva"}, {"label": "E", "text": "Ngozi Okonjo-Iweala"}], "answer": "B", "explanation": "Zou Jiayi began serving as AIIB President in January 2026. Masato Kanda heads ADB (Manila) and Dilma Rousseff heads NDB (Shanghai).", "label": "expected", "year": 2026, "paper": "P1", "qno": 45, "syllabus_id": "P1-3.6", "source": {"url": "https://www.rbi.org.in/scripts/FS_PressRelease.aspx?fn=2", "tier": 2}, "n": 22, "section": "S1"}, {"id": "2025-FA-P017", "subject": "Financial Awareness", "text": "The Srisailam Tiger Reserve, one of the largest tiger reserves in India, is primarily located in which\nState?", "options": [{"label": "A", "text": "Karnataka"}, {"label": "B", "text": "Telangana"}, {"label": "C", "text": "Andhra Pradesh"}, {"label": "D", "text": "Tamil Nadu"}, {"label": "E", "text": "Odisha"}], "answer": "C", "explanation": "Verified answer (C) per IBPS RRB PO Mains 2025 GA (Adda247).", "label": "PYQ", "year": 2025, "paper": "P1", "qno": 9, "syllabus_id": "P1-3.1", "source": {"url": "https://www.adda247.com/jobs/wp-content/uploads/2026/09/03140122/RRB-PO-Mains-2025-GA-Section-Memory-Based-Paper.pdf", "tier": 2}, "n": 23, "section": "S1"}, {"id": "2026-FA-E056", "subject": "Financial Awareness", "text": "Under EASE 8.0 (Enhanced Access and Service Excellence) reforms for Public Sector Banks, what governance body/representation was specifically mandated for customer inclusivity?", "options": [{"label": "A", "text": "Divyangjan representation in Customer Service Committees & a dedicated Accessibility Cell"}, {"label": "B", "text": "Abolishing all rural branches in favour of chatbots"}, {"label": "C", "text": "Mandatory 100% crypto custody desks"}, {"label": "D", "text": "Reducing PSB CAR below 6%"}, {"label": "E", "text": "Eliminating Priority Sector targets for MSMEs"}], "answer": "A", "explanation": "DFS EASE 8.0 reforms emphasize inclusive governance (Divyangjan representation, Accessibility Cell), ESG scorecards, and AI-enabled compliance.", "label": "expected", "year": 2026, "paper": "P1", "qno": 56, "syllabus_id": "P1-3.5", "source": {"url": "https://www.pib.gov.in/", "tier": 2}, "n": 24, "section": "S1"}, {"id": "2023-FA-P001", "subject": "Financial Awareness", "text": "What is the theme of the Union Budget 2023-24?", "options": [{"label": "A", "text": "Sabka Saath, Sabka Vikas"}, {"label": "B", "text": "Vasudhaiva Kutumbakam"}, {"label": "C", "text": "Atmanirbhar Bharat"}, {"label": "D", "text": "Digital India"}, {"label": "E", "text": "None of the above"}], "answer": "B", "explanation": "The theme of the Union Budget 2023-24 is \"Vasudhaiva Kutumbakam\", which means \"The world is one family\". This theme reflects the government's commitment to inclusive development and global cooperation.", "label": "PYQ", "year": 2023, "paper": "P1", "qno": 1, "syllabus_id": "P1-3.6", "source": {"url": "https://pdf.bankexamstoday.com/raman_files/IBPS%20RRB%20Scale%20II%20previous%20paperr%202023.pdf", "tier": 2}, "n": 25, "section": "S1"}, {"id": "2024-FA-P054", "subject": "Financial Awareness", "text": "Microsoft unveiled (April 2024) the latest version of its lightweight AI model. What is the name\nof this small language model that can run locally on devices without an internet connection?\nAI     ( 2024)", "options": [{"label": "A", "text": "GPT-4 Turbo"}, {"label": "B", "text": "Llama 2"}, {"label": "C", "text": "BERT"}, {"label": "D", "text": "Phi-3-Mini"}, {"label": "E", "text": "AlphaFold"}], "answer": "D", "explanation": "Verified answer (D) per IBPS RRB Clerk Mains 2024 (Adda247).", "label": "PYQ", "year": 2024, "paper": "P1", "qno": 107, "syllabus_id": "P1-3.5", "source": {"url": "https://www.adda247.com/jobs/wp-content/uploads/2026/09/16154743/RRB-Clerk-Mains-2024-Memory-Based-Paper.pdf", "tier": 2}, "n": 26, "section": "S1"}, {"id": "2025-FA-P043", "subject": "Financial Awareness", "text": "The term “Secret Mountain” is associated with which global technology company as an internal or\nproject-related reference?", "options": [{"label": "A", "text": "Microsoft"}, {"label": "B", "text": "Apple"}, {"label": "C", "text": "Amazon"}, {"label": "D", "text": "Google"}, {"label": "E", "text": "Meta"}], "answer": "D", "explanation": "Verified answer (D) per IBPS RRB PO Mains 2025 GA (Adda247).", "label": "PYQ", "year": 2025, "paper": "P1", "qno": 22, "syllabus_id": "P1-3.1", "source": {"url": "https://www.adda247.com/jobs/wp-content/uploads/2026/09/03140122/RRB-PO-Mains-2025-GA-Section-Memory-Based-Paper.pdf", "tier": 2}, "n": 27, "section": "S1"}, {"id": "2026-FA-E010", "subject": "Financial Awareness", "text": "RBI issued KYC amendment directions on 27 November 2026 introducing SOPs to detect and prevent suspected 'money mule' accounts. When do these amended KYC directions take effect?", "options": [{"label": "A", "text": "1 January 2027"}, {"label": "B", "text": "1 April 2027"}, {"label": "C", "text": "1 July 2027"}, {"label": "D", "text": "1 October 2027"}, {"label": "E", "text": "Immediately from 27 November 2026"}], "answer": "C", "explanation": "Issued November 27, 2026; banks/REs must comply effective July 1, 2027.", "label": "expected", "year": 2026, "paper": "P1", "qno": 10, "syllabus_id": "P1-3.4", "source": {"url": "https://prepmatic.in/current-affairs/banking/", "tier": 2}, "n": 28, "section": "S1"}, {"id": "2025-FA-P037", "subject": "Financial Awareness", "text": "The Central Bank of India, one of India’s oldest public sector banks established in 1911, has its\nHead Office (HO) located at which place?", "options": [{"label": "A", "text": "New Delhi"}, {"label": "B", "text": "Mumbai"}, {"label": "C", "text": "Kolkata"}, {"label": "D", "text": "Chennai"}, {"label": "E", "text": "Ahmedabad"}], "answer": "B", "explanation": "Verified answer (B) per IBPS RRB PO Mains 2025 GA (Adda247).", "label": "PYQ", "year": 2025, "paper": "P1", "qno": 19, "syllabus_id": "P1-3.1", "source": {"url": "https://www.adda247.com/jobs/wp-content/uploads/2026/09/03140122/RRB-PO-Mains-2025-GA-Section-Memory-Based-Paper.pdf", "tier": 2}, "n": 29, "section": "S1"}, {"id": "2025-FA-P048", "subject": "Financial Awareness", "text": "The headquarters of the Vikram Sarabhai Space Centre (VSSC), a major research centre of ISRO, is\nlocated at which place?", "options": [{"label": "A", "text": "Bengaluru, Karnataka"}, {"label": "B", "text": "Sriharikota, Andhra Pradesh"}, {"label": "C", "text": "Ahmedabad, Gujarat"}, {"label": "D", "text": "Thiruvananthapuram (Trivandrum), Kerala"}, {"label": "E", "text": "Chennai, Tamil Nadu"}], "answer": "D", "explanation": "Verified answer (D) per IBPS RRB Clerk Mains 2025 GA (Adda247).", "label": "PYQ", "year": 2025, "paper": "P1", "qno": 24, "syllabus_id": "P1-3.5", "source": {"url": "https://www.adda247.com/jobs/wp-content/uploads/2026/09/16154447/RRB-Clerk-Mains-2025-GA-Section-Memory-Based-Paper.pdf", "tier": 2}, "n": 30, "section": "S1"}, {"id": "2025-FA-P029", "subject": "Financial Awareness", "text": "According to the Global Forest Resources Assessment (GFRA) 2025 released by the Food and\nAgriculture Organization (FAO), what is India’s global rank in terms of total forest area?", "options": [{"label": "A", "text": "7th"}, {"label": "B", "text": "8th"}, {"label": "C", "text": "9th"}, {"label": "D", "text": "10th"}, {"label": "E", "text": "11th"}], "answer": "C", "explanation": "Verified answer (C) per IBPS RRB PO Mains 2025 GA (Adda247).", "label": "PYQ", "year": 2025, "paper": "P1", "qno": 15, "syllabus_id": "P1-3.6", "source": {"url": "https://www.adda247.com/jobs/wp-content/uploads/2026/09/03140122/RRB-PO-Mains-2025-GA-Section-Memory-Based-Paper.pdf", "tier": 2}, "n": 31, "section": "S1"}, {"id": "2025-FA-P065", "subject": "Financial Awareness", "text": "The government’s flagship initiative PM JUGA-U aims to promote community participation and\nsustainable development. In this context, the letter “U” in PM JUGA-U stands for:", "options": [{"label": "A", "text": "Urbanization"}, {"label": "B", "text": "Unnat"}, {"label": "C", "text": "Universal"}, {"label": "D", "text": "Upliftment"}, {"label": "E", "text": "Urban Livelihoods"}], "answer": "B", "explanation": "Verified answer (B) per IBPS RRB PO Mains 2025 GA (Adda247).", "label": "PYQ", "year": 2025, "paper": "P1", "qno": 33, "syllabus_id": "P1-3.2", "source": {"url": "https://www.adda247.com/jobs/wp-content/uploads/2026/09/03140122/RRB-PO-Mains-2025-GA-Section-Memory-Based-Paper.pdf", "tier": 2}, "n": 32, "section": "S1"}, {"id": "2023-FA-P010", "subject": "Financial Awareness", "text": "When did RBI impose restrictions on Musiri \nUrban Co-operative Bank?", "options": [{"label": "A", "text": "March 1, 2023"}, {"label": "B", "text": "March 2, 2023"}, {"label": "C", "text": "March 3, 2023"}, {"label": "D", "text": "March 4, 2023"}, {"label": "E", "text": "None of these IBPS RRB SCALE II Previous Paper"}], "answer": "C", "explanation": "The restrictions on the lender will remain in force for six months from the close of business on March 3 and are subject to review, the RBI said in a statement. The RBI said that these directions should not be construed as a cancellation of its banking license.", "label": "PYQ", "year": 2023, "paper": "P1", "qno": 10, "syllabus_id": "P1-3.1", "source": {"url": "https://pdf.bankexamstoday.com/raman_files/IBPS%20RRB%20Scale%20II%20previous%20paperr%202023.pdf", "tier": 2}, "n": 33, "section": "S1"}, {"id": "2023-FA-P028", "subject": "Financial Awareness", "text": "Getting More Than ____ of a Bank's Stock Now \nRequires RBI Prior Approval?", "options": [{"label": "A", "text": "5%"}, {"label": "B", "text": "6%`"}, {"label": "C", "text": "3.5%"}, {"label": "D", "text": "7%"}, {"label": "E", "text": "None of these"}], "answer": "A", "explanation": "Anyone who intends to make an acquisition that is likely to result in a major shareholding in a banking company must first obtain the RBI's prior approval by submitting an application, according to the Reserve Bank of India (Acquisition and Holding of Shares or Voting Rights in Banking Companies) Directions, 2023\" published on January 16, 2023. The authority conferred by Sections 12, 12B, and 35A of the Banking Regulation Act of 1949 is used to issue these directives. A person's \"aggregate holding\" of 5% or more of the voting rights or paid-up share capital in a banking business is referred to as a \"major shareholding.\"", "label": "PYQ", "year": 2023, "paper": "P1", "qno": 28, "syllabus_id": "P1-3.1", "source": {"url": "https://pdf.bankexamstoday.com/raman_files/IBPS%20RRB%20Scale%20II%20previous%20paperr%202023.pdf", "tier": 2}, "n": 34, "section": "S1"}, {"id": "2025-FA-P030", "subject": "Financial Awareness", "text": "The Mahamaham Festival, a major Hindu religious event celebrated once every 12 years, is held in\nwhich Indian state?", "options": [{"label": "A", "text": "Kerala"}, {"label": "B", "text": "Karnataka"}, {"label": "C", "text": "Andhra Pradesh"}, {"label": "D", "text": "Odisha"}, {"label": "E", "text": "Tamil Nadu"}], "answer": "E", "explanation": "Verified answer (E) per IBPS RRB Clerk Mains 2025 GA (Adda247).", "label": "PYQ", "year": 2025, "paper": "P1", "qno": 15, "syllabus_id": "P1-3.2", "source": {"url": "https://www.adda247.com/jobs/wp-content/uploads/2026/09/16154447/RRB-Clerk-Mains-2025-GA-Section-Memory-Based-Paper.pdf", "tier": 2}, "n": 35, "section": "S1"}, {"id": "2025-FA-P003", "subject": "Financial Awareness", "text": "Under the Payment and Settlement Systems (PSS) Act, 2007, which authority is primarily\nresponsible for the regulation, supervision, and oversight of payment systems in India?", "options": [{"label": "A", "text": "Ministry of Finance"}, {"label": "B", "text": "Securities and Exchange Board of India (SEBI)"}, {"label": "C", "text": "Reserve Bank of India"}, {"label": "D", "text": "National Payments Corporation of India (NPCI)"}, {"label": "E", "text": "None of the above"}], "answer": "C", "explanation": "Verified answer (C) per IBPS RRB PO Mains 2025 GA (Adda247).", "label": "PYQ", "year": 2025, "paper": "P1", "qno": 2, "syllabus_id": "P1-3.4", "source": {"url": "https://www.adda247.com/jobs/wp-content/uploads/2026/09/03140122/RRB-PO-Mains-2025-GA-Section-Memory-Based-Paper.pdf", "tier": 2}, "n": 36, "section": "S1"}, {"id": "2026-FA-E016", "subject": "Financial Awareness", "text": "Under the revised RBI Integrated Ombudsman Scheme (RB-IOS) 2026 effective 1 July 2026, what are the maximum compensation limits for consequential loss and mental agony/harassment respectively?", "options": [{"label": "A", "text": "Rs 20 lakh and Rs 1 lakh"}, {"label": "B", "text": "Rs 25 lakh and Rs 2 lakh"}, {"label": "C", "text": "Rs 30 lakh and Rs 3 lakh"}, {"label": "D", "text": "Rs 50 lakh and Rs 5 lakh"}, {"label": "E", "text": "Rs 10 lakh and Rs 50,000"}], "answer": "C", "explanation": "RB-IOS 2026 enhanced limits to Rs 30 lakh for consequential loss and Rs 3 lakh for mental agony/harassment/time loss (up from Rs 20L / Rs 1L).", "label": "expected", "year": 2026, "paper": "P1", "qno": 16, "syllabus_id": "P1-3.1", "source": {"url": "https://www.rbi.org.in/scripts/FS_PressRelease.aspx?fn=2", "tier": 2}, "n": 37, "section": "S1"}, {"id": "2025-FA-P028", "subject": "Financial Awareness", "text": "In remote tribal areas of India, what is the minimum number of members required to form a Self-\nHelp Group (SHG)?", "options": [{"label": "A", "text": "Three"}, {"label": "B", "text": "Four"}, {"label": "C", "text": "Five"}, {"label": "D", "text": "Seven"}, {"label": "E", "text": "Ten"}], "answer": "C", "explanation": "Verified answer (C) per IBPS RRB Clerk Mains 2025 GA (Adda247).", "label": "PYQ", "year": 2025, "paper": "P1", "qno": 14, "syllabus_id": "P1-3.1", "source": {"url": "https://www.adda247.com/jobs/wp-content/uploads/2026/09/16154447/RRB-Clerk-Mains-2025-GA-Section-Memory-Based-Paper.pdf", "tier": 2}, "n": 38, "section": "S1"}, {"id": "2023-FA-P002", "subject": "Financial Awareness", "text": "Which sector has been allocated the highest \namount in the Union Budget 2023-24?", "options": [{"label": "A", "text": "Health"}, {"label": "B", "text": "Agriculture"}, {"label": "C", "text": "Education"}, {"label": "D", "text": "Infrastructure"}, {"label": "E", "text": "None of the above"}], "answer": "D", "explanation": "The infrastructure sector has been allocated the highest amount in the Union Budget 2023- 24. The government has allocated Rs. 10 lakh crore for infrastructure projects in the coming financial year.", "label": "PYQ", "year": 2023, "paper": "P1", "qno": 2, "syllabus_id": "P1-3.6", "source": {"url": "https://pdf.bankexamstoday.com/raman_files/IBPS%20RRB%20Scale%20II%20previous%20paperr%202023.pdf", "tier": 2}, "n": 39, "section": "S1"}, {"id": "2026-FA-E049", "subject": "Financial Awareness", "text": "What is the minimum net worth / credit-loss sharing threshold or primary purpose of National Asset Reconstruction Company Limited (NARCL) paired with IDRCL?", "options": [{"label": "A", "text": "To insure retail bank deposits above Rs 5 lakh"}, {"label": "B", "text": "To acquire and aggregate stressed legacy NPAs (typically Rs 500 crore+) using 15% cash + 85% govt-backed Security Receipts"}, {"label": "C", "text": "To refinance Regional Rural Banks for farm loans"}, {"label": "D", "text": "To operate the national UPI dispute portal"}, {"label": "E", "text": "To finance greenfield sovereign expressways"}], "answer": "B", "explanation": "NARCL (\"Bad Bank\") acquires large legacy NPAs under a 15% cash + 85% Government-guaranteed Security Receipt model, while IDRCL acts as the operational debt resolution agent.", "label": "expected", "year": 2026, "paper": "P1", "qno": 49, "syllabus_id": "P1-3.5", "source": {"url": "https://www.rbi.org.in/scripts/FS_PressRelease.aspx?fn=2", "tier": 2}, "n": 40, "section": "S1"}]};
+var $=function(id){return document.getElementById(id)};
+if(!DATA){document.body.textContent='Unpopulated template: build it with examkit.py build-mock.';return;}
+var M=DATA.meta,Q=DATA.questions,SEC=DATA.sections,QBY={},SECOF={},ORDER=[],IDX={};
+Q.forEach(function(q,i){QBY[q.id]=q;ORDER.push(q.id);IDX[q.id]=i});
+SEC.forEach(function(s){s.qids.forEach(function(id){SECOF[id]=s})});
+var OMR=M.mode==='omr-style',KEY='examkit:'+M.id,mem=null;
+
+/* ---------- exact fractions (so 1/3 negatives never drift) ---------- */
+function gcd(a,b){a=Math.abs(a);b=Math.abs(b);while(b){var t=a%b;a=b;b=t}return a||1}
+function red(n,d){var g=gcd(n,d);if(d<0){n=-n;d=-d}return[n/g,d/g]}
+function F(s){s=String(s==null?'0':s).trim();var m=s.match(/^(-?\d+)\s*\/\s*(\d+)$/);if(m)return red(+m[1],+m[2]);
+ m=s.match(/^(-?\d+)(?:\.(\d+))?$/);if(!m)return[0,1];var dec=m[2]||'';return red(+(m[1]+dec),Math.pow(10,dec.length))}
+function add(a,b){return red(a[0]*b[1]+b[0]*a[1],a[1]*b[1])}
+function neg(a){return[-a[0],a[1]]}
+function num(a){return a[0]/a[1]}
+function fmt(a){var n=Math.round(num(a)*100)/100;return String(n)}
+
+/* ---------- state (localStorage wrapped; in-memory fallback) ---------- */
+function blank(){return{startedAt:null,endedAt:null,answers:{},marked:{},visited:{},cur:0,submitted:false}}
+function load(){try{var r=localStorage.getItem(KEY);if(r)return JSON.parse(r)}catch(e){}return mem?JSON.parse(JSON.stringify(mem)):null}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){mem=JSON.parse(JSON.stringify(S))}}
+function wipe(){try{localStorage.removeItem(KEY)}catch(e){}mem=null}
+var S=load()||blank();
+
+/* ---------- helpers ---------- */
+function el(tag,attrs){var e=document.createElement(tag);attrs=attrs||{};for(var k in attrs){if(k==='text')e.textContent=attrs[k];else if(attrs[k]===true)e.setAttribute(k,'');else if(attrs[k]!==false&&attrs[k]!=null)e.setAttribute(k,attrs[k])}
+ for(var i=2;i<arguments.length;i++){var c=arguments[i];if(c==null||c===false)continue;e.appendChild(typeof c==='string'?document.createTextNode(c):c)}return e}
+function clear(n){while(n.firstChild)n.removeChild(n.firstChild);return n}
+function announce(t){var l=$('live');l.textContent='';setTimeout(function(){l.textContent=t},30)}
+function show(id){['intro','exam','result','review'].forEach(function(s){$(s).hidden=s!==id});
+ var h=$(id).querySelector('h1');if(h&&id!=='exam'){h.focus({preventScroll:true})}window.scrollTo(0,0)}
+function mmss(sec){sec=Math.max(0,sec);var h=Math.floor(sec/3600),m=Math.floor(sec%3600/60),s=sec%60;
+ return(h?h+':':'')+(h&&m<10?'0':'')+m+':'+(s<10?'0':'')+s}
+function dlgOpen(d){if(typeof d.showModal==='function'){if(!d.open)d.showModal()}else d.setAttribute('open','')}
+function dlgClose(d){if(typeof d.close==='function'){if(d.open)d.close()}else d.removeAttribute('open')}
+function anyDialog(){return $('dlgSubmit').hasAttribute('open')||$('dlgHelp').hasAttribute('open')}
+var TIER={1:'official source',2:'trusted study source',3:'other source'};
+
+/* ---------- scoring (pure) ---------- */
+function scoreAll(ans){
+ var tot={c:0,w:0,u:0,m:[0,1],x:[0,1]},subj={},secs={},per={};
+ SEC.forEach(function(s){var mc=F(s.marks_correct),ng=F(s.negative),bl=F(s.blank);
+  secs[s.id]=secs[s.id]||{name:s.name,c:0,w:0,u:0,m:[0,1],x:[0,1]};
+  s.qids.forEach(function(id){var q=QBY[id],a=ans[id],st,m,sb=q.subject||s.name;
+   subj[sb]=subj[sb]||{c:0,w:0,u:0,m:[0,1],x:[0,1]};
+   if(!a){st='u';m=bl}else if(a===q.answer){st='c';m=mc}else{st='w';m=neg(ng)}
+   [tot,subj[sb],secs[s.id]].forEach(function(t){t[st]++;t.m=add(t.m,m);t.x=add(t.x,mc)});
+   per[id]={st:st,m:m}})});
+ return{tot:tot,subj:subj,secs:secs,per:per}}
+
+/* ---------- timer: always computed from timestamps ---------- */
+var timerId=null,shown='',said={};
+function dur(){return M.duration_min*60000}
+function remain(){return dur()-(Date.now()-S.startedAt)}
+function tick(){if(!S.startedAt||S.submitted)return;var r=remain();if(r<=0){submit(true);return}
+ var s=Math.ceil(r/1000),t=mmss(s);if(t!==shown){shown=t;$('timer').textContent=t;$('timer').classList.toggle('low',s<=300)}
+ [600,300,60].forEach(function(k){if(s<=k&&!said[k]){said[k]=1;announce(k/60+(k===60?' minute':' minutes')+' remaining')}})}
+function startTimer(){stopTimer();tick();timerId=setInterval(tick,250)}
+function stopTimer(){if(timerId){clearInterval(timerId);timerId=null}}
+document.addEventListener('visibilitychange',tick);window.addEventListener('focus',tick);
+
+/* ---------- intro ---------- */
+function renderIntro(){
+ $('iExam').textContent=M.exam;$('iTitle').textContent=M.title;
+ var st=clear($('iStats'));[['Duration',M.duration_min+' min'],['Questions',Q.length],['Mode',OMR?'Paper + answer sheet':'On-screen test']].forEach(function(p){st.appendChild(el('div',{class:'stat'},el('span',{class:'muted small',text:p[0]}),el('b',{text:String(p[1])})))});
+ var ul=clear($('iList'));M.instructions.forEach(function(t){ul.appendChild(el('li',{text:t}))});
+ $('btnViewResult').hidden=!S.submitted;$('btnBegin').textContent=S.startedAt&&!S.submitted?'Resume test':'Begin test';
+ show('intro')}
+function begin(){if(S.submitted||!S.startedAt){S=blank();S.startedAt=Date.now()}save();enterExam()}
+function enterExam(){$('eTitle').textContent=M.title;show('exam');
+ if(OMR){setPane('paper');$('paneltabs').style.display=''}else{document.body.removeAttribute('data-pane');$('paneltabs').style.display='none'}
+ tabs();OMR?renderOMR():renderQ();startTimer()}
+
+/* ---------- on-screen test (CBT) ---------- */
+function tabs(){var nav=clear($('tabs')),cur=SECOF[ORDER[S.cur]];
+ SEC.forEach(function(s){var b=el('button',{class:'btn',type:'button','aria-current':s===cur?'true':false,text:s.name+' ('+s.qids.length+')'});
+  b.onclick=function(){S.cur=IDX[s.qids[0]];OMR?scrollToQ(s.qids[0]):renderQ()};nav.appendChild(b)});
+ nav.style.display=SEC.length>1?'':'none'}
+function setAns(id,lab){if(S.submitted)return;if(S.answers[id]===lab)delete S.answers[id];else S.answers[id]=lab;save()}
+function renderQ(){
+ var id=ORDER[S.cur],q=QBY[id],sec=SECOF[id];S.visited[id]=true;
+ var group=el('div',{class:'opts',role:'radiogroup','aria-label':'Options for question '+q.n});
+ q.options.forEach(function(o){
+  var b=el('button',{type:'button',class:'opt',role:'radio','aria-checked':S.answers[id]===o.label?'true':'false','data-l':o.label},
+   el('span',{class:'l',text:o.label}),el('span',{class:'tx'},el('span',{text:o.text}),o.alt&&showAlt()?el('span',{class:'al',lang:M.alt_lang||false,text:o.alt}):null));
+  b.onclick=function(){if(!S.submitted){S.answers[id]=o.label;save()}renderQ();var n=$('qpane').querySelector('.opt[aria-checked=true]');if(n)n.focus()};group.appendChild(b)});
+ var pane=clear($('qpane'));
+ pane.appendChild(el('div',{class:'qhead'},el('span',{text:'Question '+q.n+' of '+Q.length}),el('span',{text:sec.name})));
+ pane.appendChild(el('div',{class:'qtext',text:q.text}));
+ if(q.text_alt&&showAlt())pane.appendChild(el('div',{class:'alt',lang:M.alt_lang||false,text:q.text_alt}));
+ if(q.figure)pane.appendChild(el('img',{class:'fig',src:q.figure,alt:'Figure for question '+q.n}));
+ pane.appendChild(group);
+ var mk=!!S.marked[id],prev=el('button',{class:'btn',type:'button',text:'Previous'}),next=el('button',{class:'btn primary',type:'button',text:'Save & next'}),
+  cl=el('button',{class:'btn',type:'button',text:'Clear response'}),mb=el('button',{class:'btn'+(mk?' on':''),type:'button','aria-pressed':mk?'true':'false',text:mk?'Marked for review':'Mark for review'});
+ prev.disabled=S.cur===0;next.disabled=S.cur===Q.length-1;
+ prev.onclick=function(){go(-1)};next.onclick=function(){go(1)};cl.onclick=function(){delete S.answers[id];save();renderQ()};
+ mb.onclick=function(){if(S.marked[id])delete S.marked[id];else S.marked[id]=true;save();renderQ()};
+ pane.appendChild(el('div',{class:'ctrl'},el('div',{class:'row'},prev,cl,mb),next));
+ save();tabs();palette()}
+function showAlt(){return Q.some(function(q){return q.text_alt})}
+function go(d){var n=S.cur+d;if(n<0||n>=Q.length)return;S.cur=n;renderQ()}
+function pstate(id){var a=!!S.answers[id],m=!!S.marked[id],v=!!S.visited[id];
+ var sym=a&&m?'\u2713\u2691':a?'\u2713':m?'\u2691':v?'\u2013':'';
+ var txt=a&&m?'answered, marked for review':a?'answered':m?'not answered, marked for review':v?'not answered':'not visited';
+ return{cls:'pb'+(a?' an':'')+(m?' mk':'')+(!v&&!a&&!m?' nv':''),sym:sym,txt:txt}}
+function counts(){var a=0,m=0,nv=0,na=0;ORDER.forEach(function(id){if(S.answers[id])a++;else if(S.visited[id])na++;else nv++;if(S.marked[id])m++});return{a:a,m:m,nv:nv,na:na}}
+function palette(){
+ var p=clear($('palette')),c=counts(),g=el('div',{class:'grid'});
+ p.appendChild(el('h2',{text:'Question palette'}));
+ var cur=SECOF[ORDER[S.cur]];
+ (cur?cur.qids:ORDER).forEach(function(id){var st=pstate(id),q=QBY[id],
+  b=el('button',{type:'button',class:st.cls,'aria-label':'Question '+q.n+', '+st.txt,'aria-current':IDX[id]===S.cur?'true':false},String(q.n),st.sym?el('i',{text:st.sym,'aria-hidden':'true'}):null);
+  b.onclick=function(){S.cur=IDX[id];renderQ()};g.appendChild(b)});
+ p.appendChild(g);
+ var lg=el('div',{class:'legend'});
+ [['\u2713','Answered ('+c.a+')'],['\u2013','Not answered ('+c.na+')'],['','Not visited ('+c.nv+')'],['\u2691','Marked for review ('+c.m+') - round shape']].forEach(function(r){lg.appendChild(el('div',{},el('b',{text:r[0]||'\u25a1'}),r[1]))});
+ p.appendChild(lg)}
+
+/* ---------- OMR-style: paper + bubble sheet ---------- */
+function scrollToQ(id){var n=$('oq-'+id);if(n){n.scrollIntoView({block:'start'});setPane('paper')}}
+function setPane(p){document.body.setAttribute('data-pane',p);[].forEach.call($('paneltabs').children,function(b){b.classList.toggle('on',b.dataset.pane===p)})}
+function renderOMR(){
+ var pane=clear($('qpane'));
+ SEC.forEach(function(s){pane.appendChild(el('h2',{text:s.name}));
+  s.qids.forEach(function(id){var q=QBY[id];
+   var ol=el('ol');q.options.forEach(function(o){ol.appendChild(el('li',{},el('b',{text:'('+o.label+')'}),el('span',{style:'white-space:pre-wrap',text:o.text+(o.alt&&showAlt()?'  /  '+o.alt:'')})))});
+   pane.appendChild(el('article',{class:'oq',id:'oq-'+id},el('div',{class:'qhead'},el('span',{text:'Question '+q.n})),el('div',{class:'qtext',text:q.text}),
+    q.text_alt&&showAlt()?el('div',{class:'alt',lang:M.alt_lang||false,text:q.text_alt}):null,q.figure?el('img',{class:'fig',src:q.figure,alt:'Figure for question '+q.n}):null,ol))})});
+ var sh=clear($('palette'));sh.classList.add('sheet');
+ sh.appendChild(el('h2',{text:'Answer sheet'}));sh.appendChild(el('p',{class:'small muted',text:'Fill one bubble per question. Select a filled bubble again to erase it.'}));
+ var labels=[];Q.forEach(function(q){q.options.forEach(function(o){if(labels.indexOf(o.label)<0)labels.push(o.label)})});labels.sort();
+ Q.forEach(function(q){var row=el('div',{class:'r'});var nb=el('button',{type:'button',class:'n',text:String(q.n),'aria-label':'Go to question '+q.n});nb.onclick=function(){scrollToQ(q.id)};row.appendChild(nb);
+  var grp=el('div',{class:'row',role:'radiogroup','aria-label':'Answer for question '+q.n,style:'gap:6px'});
+  labels.forEach(function(l){var has=q.options.some(function(o){return o.label===l});if(!has)return;
+   var b=el('button',{type:'button',class:'bub',role:'radio','aria-checked':S.answers[q.id]===l?'true':'false','aria-label':'Question '+q.n+' option '+l,text:l});
+   b.onclick=function(){setAns(q.id,l);S.visited[q.id]=true;[].forEach.call(grp.children,function(x){x.setAttribute('aria-checked',S.answers[q.id]===x.textContent?'true':'false')});omrCount()};grp.appendChild(b)});
+  row.appendChild(grp);sh.appendChild(row)});
+ sh.appendChild(el('p',{class:'small muted',id:'omrCount'}));omrCount()}
+function omrCount(){var n=$('omrCount');if(n)n.textContent=counts().a+' of '+Q.length+' bubbled'}
+
+/* ---------- submit / result ---------- */
+function openSubmit(){var c=counts(),body=clear($('dsBody'));
+ body.appendChild(el('p',{text:'Answered '+c.a+' of '+Q.length+'. Not answered '+(Q.length-c.a)+(OMR?'':'. Marked for review '+c.m)+'.'}));
+ body.appendChild(el('p',{class:'muted',text:'Time left: '+mmss(Math.ceil(remain()/1000))+'. You cannot change answers after submitting.'}));dlgOpen($('dlgSubmit'))}
+function submit(auto){if(S.submitted)return;S.submitted=true;S.endedAt=Math.min(Date.now(),S.startedAt+dur());save();stopTimer();dlgClose($('dlgSubmit'));dlgClose($('dlgHelp'));
+ renderResult();announce(auto?'Time is up. The test was submitted automatically.':'Test submitted.')}
+function pct(c,w){return c+w?Math.round(100*c/(c+w))+'%':'-'}
+function renderResult(){
+ var R=scoreAll(S.answers),t=R.tot,used=Math.round((S.endedAt-S.startedAt)/1000);
+ $('rExam').textContent=M.title;var b=clear($('rBody'));
+ var stats=el('div',{class:'stats'});
+ [['Score',fmt(t.m)+' / '+fmt(t.x)],['Correct',t.c],['Wrong',t.w],['Unattempted',t.u],['Accuracy',pct(t.c,t.w)],['Time used',mmss(used)]].forEach(function(p){stats.appendChild(el('div',{class:'stat'},el('span',{class:'muted small',text:p[0]}),el('b',{text:String(p[1])})))});
+ b.appendChild(stats);
+ var tb=el('table',{},el('thead',{},el('tr',{},el('th',{text:'Subject'}),el('th',{text:'Correct'}),el('th',{text:'Wrong'}),el('th',{text:'Unattempted'}),el('th',{text:'Marks'}),el('th',{text:'Accuracy'}))));
+ var tbd=el('tbody');Object.keys(R.subj).forEach(function(k){var s=R.subj[k],a=s.c+s.w?Math.round(100*s.c/(s.c+s.w)):0;
+  tbd.appendChild(el('tr',{},el('td',{text:k}),el('td',{text:String(s.c)}),el('td',{text:String(s.w)}),el('td',{text:String(s.u)}),el('td',{text:fmt(s.m)+' / '+fmt(s.x)}),
+   el('td',{},el('span',{class:'meter','aria-hidden':'true'},el('i',{style:'width:'+a+'%'})),pct(s.c,s.w))))});
+ tb.appendChild(tbd);b.appendChild(el('div',{style:'overflow-x:auto'},tb));
+ var act=el('div',{class:'row',style:'margin-top:20px'}),rv=el('button',{class:'btn primary',type:'button',text:'Review answers'}),dl=el('button',{class:'btn',type:'button',text:'Download results (JSON)'}),rt=el('button',{class:'btn',type:'button',text:'Retake'});
+ rv.onclick=function(){renderReview('all')};dl.onclick=function(){download(R)};rt.onclick=function(){if(confirm('Start a fresh attempt? This clears the saved attempt in this browser.')){wipe();S=blank();renderIntro()}};
+ act.appendChild(rv);act.appendChild(dl);act.appendChild(rt);b.appendChild(act);show('result')}
+function download(R){try{var out={test:M.title,exam:M.exam,generated:M.generated,score:fmt(R.tot.m),max:fmt(R.tot.x),correct:R.tot.c,wrong:R.tot.w,unattempted:R.tot.u,
+  answers:S.answers,questions:ORDER.map(function(id){return{id:id,n:QBY[id].n,yours:S.answers[id]||null,correct:QBY[id].answer,status:R.per[id].st}})};
+ var a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(out,null,2)],{type:'application/json'}));a.download='mock-result.json';document.body.appendChild(a);a.click();document.body.removeChild(a)}catch(e){announce('Download is not available in this browser')}}
+
+/* ---------- answer review (labels and sources revealed only here) ---------- */
+function renderReview(filter){
+ var R=scoreAll(S.answers),f=clear($('vFilters'));
+ [['all','All'],['c','Correct'],['w','Wrong'],['u','Unattempted']].forEach(function(p){var n=p[0]==='all'?Q.length:R.tot[p[0]];
+  var b=el('button',{class:'btn'+(filter===p[0]?' on':''),type:'button','aria-pressed':filter===p[0]?'true':'false',text:p[1]+' ('+n+')'});b.onclick=function(){renderReview(p[0])};f.appendChild(b)});
+ var body=clear($('vBody'));
+ Q.forEach(function(q){var r=R.per[q.id];if(filter!=='all'&&r.st!==filter)return;var yours=S.answers[q.id];
+  var src=q.source&&q.source.url?el('a',{href:q.source.url,target:'_blank',rel:'noopener noreferrer',text:'source ('+(TIER[q.source.tier]||'source')+')'}):null;
+  var card=el('article',{class:'card rv'},el('div',{class:'qhead'},el('span',{text:'Q'+q.n+' \u00b7 '+(q.subject||SECOF[q.id].name)}),
+   el('span',{},el('span',{class:'tag',text:q.label==='PYQ'?'Previous-year question'+(q.year?' '+q.year:''):'Expected question'}),' ',src)),
+   el('div',{class:'qtext',text:q.text}));
+  if(q.text_alt)card.appendChild(el('div',{class:'alt',lang:M.alt_lang||false,text:q.text_alt}));
+  var g=el('div',{class:'opts'});q.options.forEach(function(o){var cor=o.label===q.answer,mine=o.label===yours;
+   g.appendChild(el('div',{class:'opt'+(cor?' cor':'')+(mine?' mine':'')+(mine&&!cor?' wr':'')},el('span',{class:'l',text:o.label}),el('span',{class:'tx',text:o.text}),
+    cor||mine?el('span',{class:'mark '+(cor?'cor':'wr'),text:(cor?'\u2713 Correct answer':'')+(cor&&mine?' \u00b7 ':'')+(mine?'Your answer':'')}):null))});
+  card.appendChild(g);
+  card.appendChild(el('p',{class:'small muted',text:(r.st==='c'?'Correct':r.st==='w'?'Wrong':'Unattempted')+' \u00b7 marks '+fmt(r.m)}));
+  if(q.explanation)card.appendChild(el('div',{class:'expl',text:q.explanation}));
+  body.appendChild(card)});
+ show('review')}
+
+/* ---------- wiring ---------- */
+$('btnBegin').onclick=begin;$('btnViewResult').onclick=function(){renderResult()};
+$('btnSubmit').onclick=openSubmit;$('dsNo').onclick=function(){dlgClose($('dlgSubmit'))};$('dsYes').onclick=function(){submit(false)};
+$('btnHelp').onclick=function(){dlgOpen($('dlgHelp'))};$('dhOk').onclick=function(){dlgClose($('dlgHelp'))};$('btnBack').onclick=function(){renderResult()};
+[].forEach.call($('paneltabs').children,function(b){b.onclick=function(){setPane(b.dataset.pane)}});
+['dlgSubmit','dlgHelp'].forEach(function(id){$(id).addEventListener('cancel',function(e){e.preventDefault();dlgClose($(id))})});
+document.addEventListener('keydown',function(e){
+ if(e.key==='Escape'){dlgClose($('dlgSubmit'));dlgClose($('dlgHelp'));return}
+ if(e.ctrlKey||e.metaKey||e.altKey||$('exam').hidden||S.submitted||OMR||anyDialog())return;
+ var t=e.target&&e.target.tagName;if(t==='INPUT'||t==='TEXTAREA'||t==='SELECT')return;
+ var k=e.key,id=ORDER[S.cur],q=QBY[id];
+ if(k==='ArrowRight'||k==='n'||k==='N'){e.preventDefault();go(1)}else if(k==='ArrowLeft'||k==='p'||k==='P'){e.preventDefault();go(-1)}
+ else if(k==='m'||k==='M'){if(S.marked[id])delete S.marked[id];else S.marked[id]=true;save();renderQ()}
+ else if(k==='c'||k==='C'){delete S.answers[id];save();renderQ()}
+ else if(k==='?'){dlgOpen($('dlgHelp'))}
+ else{var l=/^[1-5]$/.test(k)?'ABCDE'[+k-1]:/^[a-eA-E]$/.test(k)?k.toUpperCase():null;
+  if(l&&q.options.some(function(o){return o.label===l})){S.answers[id]=l;save();renderQ()}}});
+
+/* ---------- boot ---------- */
+if(S.submitted){renderIntro()}
+else if(S.startedAt){if(remain()<=0){S.submitted=true;S.endedAt=S.startedAt+dur();save();renderResult()}else enterExam()}
+else renderIntro();
+})();
+</script>
+</body>
+</html>
