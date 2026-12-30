@@ -1,0 +1,6 @@
+# Normalize text files to LF across Windows and mobile syncs.
+* text=auto eol=lf
+
+# Keep tracked browser session and binary protobuf files untouched.
+.browser-session/** binary
+*.binarypb binary
