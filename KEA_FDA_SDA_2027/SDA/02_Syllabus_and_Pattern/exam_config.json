@@ -1,0 +1,76 @@
+{
+  "exam": "KEA SDA & Equivalent Group-C Posts 2026-27 (II PUC Level)",
+  "body": "Karnataka Examinations Authority (KEA)",
+  "notification": {
+    "name": "ED/KEA/16/Recruitment/2026 (RPC) & ED/KEA/17/Recruitment/2026 (KK), with 01.12.2026 Addenda & 11.12.2026 Kannada Schedule",
+    "date": "2026-10-29",
+    "url": "https://cetonline.karnataka.gov.in/keawebentry456/gpcfdasdarpc2026/rpc_SDAkannada.pdf"
+  },
+  "format": "omr-style",
+  "languages": [
+    "English",
+    "Kannada"
+  ],
+  "alt_language": "kn",
+  "dropped_policy": "exclude",
+  "multiple": "wrong",
+  "omr_5th_circle_note": "Shading the 5th circle (extra 5 min after final bell) yields 0 marks; leaving all 5 circles unshaded deducts 0.25 mark per question. Notification is silent on double-shading; 'wrong' is set conservatively.",
+  "papers": [
+    {
+      "id": "P1",
+      "name": "Paper 1 - General Knowledge",
+      "duration_min": 120,
+      "qualifying": "Minimum 35% aggregate in competitive exam (70/200 combined across P1 and P2). Non-exempt candidates must also score >=50/150 in the qualifying-only Compulsory Kannada Language Test (100 Q, 1.5 M each, no negative marking, held 02.01.2027).",
+      "sections": [
+        {
+          "id": "S1",
+          "name": "General Knowledge",
+          "subject": "General Knowledge",
+          "questions": 100,
+          "marks_correct": 1,
+          "negative": "0.25",
+          "blank": 0,
+          "multiple": "wrong"
+        }
+      ]
+    },
+    {
+      "id": "P2",
+      "name": "Paper 2 - Communication & Computer Knowledge",
+      "duration_min": 120,
+      "qualifying": "Part of the minimum 35% competitive exam aggregate (70/200 across P1 and P2). Note: official notifications list 100 Q / 100 M / 120 min without fixing section split; 35/35/30 follows observed KEA Group-C papers (2023-2026).",
+      "sections": [
+        {
+          "id": "S1",
+          "name": "General Kannada",
+          "subject": "General Kannada",
+          "questions": 35,
+          "marks_correct": 1,
+          "negative": "0.25",
+          "blank": 0,
+          "multiple": "wrong"
+        },
+        {
+          "id": "S2",
+          "name": "General English",
+          "subject": "General English",
+          "questions": 35,
+          "marks_correct": 1,
+          "negative": "0.25",
+          "blank": 0,
+          "multiple": "wrong"
+        },
+        {
+          "id": "S3",
+          "name": "Computer Knowledge",
+          "subject": "Computer Knowledge",
+          "questions": 30,
+          "marks_correct": 1,
+          "negative": "0.25",
+          "blank": 0,
+          "multiple": "wrong"
+        }
+      ]
+    }
+  ]
+}

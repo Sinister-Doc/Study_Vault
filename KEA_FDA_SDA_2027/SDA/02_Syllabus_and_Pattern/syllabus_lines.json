@@ -1,0 +1,110 @@
+{
+  "exam": "KEA SDA & Equivalent Group-C Posts 2026-27 (II PUC Level)",
+  "source_url": "https://cetonline.karnataka.gov.in/keawebentry456/gpcfdasdarpc2026/rpc_SDAkannada.pdf",
+  "retrieved": "2026-12-30",
+  "notification": {
+    "name": "ED/KEA/16/Recruitment/2026 (RPC) Section 10 & ED/KEA/17/Recruitment/2026 (KK) Section 13",
+    "date": "2026-10-29"
+  },
+  "lines": [
+    {
+      "id": "P1-1.1",
+      "paper": "P1",
+      "subject": "General Knowledge",
+      "unit": "RPC §10 / KK §13 (a)",
+      "topic": "Current events",
+      "text": "(ಎ). ಪ್ರಚಲಿತ ಘಟನೆಗಳಿಗೆ ಸಂಬಂಧಿಸಿದ ಸಾಮಾನ್ಯ ಜ್ಞಾನದ ವಿಷಯಗಳು; [General knowledge topics relating to current events]",
+      "priority": "high"
+    },
+    {
+      "id": "P1-1.2",
+      "paper": "P1",
+      "subject": "General Knowledge",
+      "unit": "RPC §10 / KK §13 (b)",
+      "topic": "Matters of everyday observation and perception",
+      "text": "(ಬಿ). ದೈನಂದಿನ ಗ್ರಹಿಕೆಯ ವಿಷಯಗಳು; [Matters of everyday observation and perception]",
+      "priority": "high"
+    },
+    {
+      "id": "P1-1.3",
+      "paper": "P1",
+      "subject": "General Knowledge",
+      "unit": "RPC §10 / KK §13 (c)",
+      "topic": "Broad overview of the Constitution of India",
+      "text": "(ಸಿ). ಭಾರತದ ಸಂವಿಧಾನದ ಸ್ಥೂಲ ನೋಟದ ವಿಷಯಗಳು; [Broad overview of the Constitution of India]",
+      "priority": "high"
+    },
+    {
+      "id": "P1-1.4",
+      "paper": "P1",
+      "subject": "General Knowledge",
+      "unit": "RPC §10 / KK §13 (d)",
+      "topic": "History of India, especially relating to Karnataka",
+      "text": "(ಡಿ). ವಿಶೇಷವಾಗಿ ಕರ್ನಾಟಕಕ್ಕೆ ಸಂಬಂಧಿಸಿದ ಭಾರತದ ಇತಿಹಾಸ; [History of India, especially as it relates to Karnataka]",
+      "priority": "high"
+    },
+    {
+      "id": "P1-1.5",
+      "paper": "P1",
+      "subject": "General Knowledge",
+      "unit": "RPC §10 / KK §13 (e)",
+      "topic": "Geography of India relating to Karnataka",
+      "text": "(ಇ). ಕರ್ನಾಟಕಕ್ಕೆ ಸಂಬಂಧಿಸಿದಂತೆ ಭಾರತದ ಭೂಗೋಳ ವಿಷಯಗಳು; [Geography of India as it relates to Karnataka]",
+      "priority": "high"
+    },
+    {
+      "id": "P1-1.6",
+      "paper": "P1",
+      "subject": "General Knowledge",
+      "unit": "RPC §10 / KK §13 (f)",
+      "topic": "State and regional administration",
+      "text": "(ಎಫ್) ರಾಜ್ಯ ಮತ್ತು ಪ್ರಾದೇಶಿಕ ಆಡಳಿತ ಕುರಿತ ವಿಷಯಗಳು; [State and regional administration]",
+      "priority": "high"
+    },
+    {
+      "id": "P1-1.7",
+      "paper": "P1",
+      "subject": "General Knowledge",
+      "unit": "RPC §10 / KK §13 (g)",
+      "topic": "Development of Karnataka's economy incl. RDPR and rural cooperatives",
+      "text": "(ಜಿ). ಗ್ರಾಮೀಣಾಭಿವೃದ್ಧಿ, ಪಂಚಾಯತ್ ರಾಜ್ ಸಂಸ್ಥೆಗಳು ಮತ್ತು ಗ್ರಾಮೀಣ ಸಹಕಾರ ಸಂಸ್ಥೆಗಳಿಗೆ ಸಂಬಂಧಿಸಿದ ಉಪ ಕ್ರಮಗಳನ್ನು ಒಳಗೊಂಡಂತೆ ಕರ್ನಾಟಕದ ಆರ್ಥಿಕತೆಯ ಅಭಿವೃದ್ಧಿ ಕುರಿತ ವಿಷಯಗಳು; [Development of Karnataka's economy, including measures relating to rural development, Panchayat Raj institutions and rural cooperative institutions]",
+      "priority": "high"
+    },
+    {
+      "id": "P1-1.8",
+      "paper": "P1",
+      "subject": "General Knowledge",
+      "unit": "RPC §10 / KK §13 (h)",
+      "topic": "Environmental issues and development in Karnataka",
+      "text": "(ಎಚ್). ಕರ್ನಾಟಕದ ಪರಿಸರ ಸಂಬಂಧಿ ಸಮಸ್ಯೆಗಳು ಮತ್ತು ಅಭಿವೃದ್ಧಿ ಕುರಿತ ವಿಷಯಗಳು. [Environmental issues and development in Karnataka]",
+      "priority": "high"
+    },
+    {
+      "id": "P2-1.1",
+      "paper": "P2",
+      "subject": "General Kannada",
+      "unit": "RPC §10 / KK §13 (a)",
+      "topic": "General Kannada",
+      "text": "(ಎ). ಸಾಮಾನ್ಯ ಕನ್ನಡ; [General Kannada]",
+      "priority": "high"
+    },
+    {
+      "id": "P2-2.1",
+      "paper": "P2",
+      "subject": "General English",
+      "unit": "RPC §10 / KK §13 (b)",
+      "topic": "General English",
+      "text": "(ಬಿ). ಸಾಮಾನ್ಯ ಇಂಗ್ಲೀಷ್; [General English]",
+      "priority": "high"
+    },
+    {
+      "id": "P2-3.1",
+      "paper": "P2",
+      "subject": "Computer Knowledge",
+      "unit": "RPC §10 / KK §13 (c)",
+      "topic": "Computer Knowledge",
+      "text": "(ಸಿ). ಕಂಪ್ಯೂಟರ್ ಜ್ಞಾನ. [Computer Knowledge]",
+      "priority": "high"
+    }
+  ]
+}

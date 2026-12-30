@@ -1,0 +1,173 @@
+{
+  "exam": "KEA FDA & Equivalent Group-C Posts 2026-27 (Degree Level)",
+  "source_url": "https://cetonline.karnataka.gov.in/keawebentry456/gpcfdasdarpc2026/RPC_FDAkannada.pdf",
+  "retrieved": "2026-12-30",
+  "notification": {
+    "name": "ED/KEA/14/Recruitment/2026 (RPC) & ED/KEA/15/Recruitment/2026 (KK), Section 11",
+    "date": "2026-10-29"
+  },
+  "lines": [
+    {
+      "id": "P1-1.1",
+      "paper": "P1",
+      "subject": "General Knowledge",
+      "unit": "Section 11 (a)",
+      "topic": "Current events",
+      "text": "(ಎ). ಪ್ರಚಲಿತ ಘಟನೆಗಳಿಗೆ ಸಂಬಂಧಿಸಿದ ವಿಷಯಗಳ ಸಾಮಾನ್ಯ ಜ್ಞಾನ; [General knowledge of matters relating to current events]",
+      "priority": "high"
+    },
+    {
+      "id": "P1-1.2",
+      "paper": "P1",
+      "subject": "General Knowledge",
+      "unit": "Section 11 (b)",
+      "topic": "General science",
+      "text": "(ಬಿ). ಸಾಮಾನ್ಯ ವಿಜ್ಞಾನ ವಿಷಯಗಳು; [Topics in general science]",
+      "priority": "high"
+    },
+    {
+      "id": "P1-1.3",
+      "paper": "P1",
+      "subject": "General Knowledge",
+      "unit": "Section 11 (c)",
+      "topic": "Geography",
+      "text": "(ಸಿ). ಭೂಗೋಳಶಾಸ್ತ್ರ ವಿಷಯಗಳು; [Topics in geography]",
+      "priority": "high"
+    },
+    {
+      "id": "P1-1.4",
+      "paper": "P1",
+      "subject": "General Knowledge",
+      "unit": "Section 11 (d)",
+      "topic": "Social science",
+      "text": "(ಡಿ). ಸಮಾಜ ವಿಜ್ಞಾನ ವಿಷಯಗಳು; [Topics in social science]",
+      "priority": "medium"
+    },
+    {
+      "id": "P1-1.5",
+      "paper": "P1",
+      "subject": "General Knowledge",
+      "unit": "Section 11 (e)",
+      "topic": "History of Indian society and its development",
+      "text": "(ಇ). ಭಾರತೀಯ ಸಮಾಜ ಮತ್ತು ಅದರ ಬೆಳವಣಿಗೆಗಳ ಇತಿಹಾಸದ ವಿಷಯಗಳು; [History of Indian society and its development]",
+      "priority": "medium"
+    },
+    {
+      "id": "P1-1.6",
+      "paper": "P1",
+      "subject": "General Knowledge",
+      "unit": "Section 11 (f)",
+      "topic": "History of India and Karnataka",
+      "text": "(ಎಫ್). ಭಾರತದ ಮತ್ತು ಕರ್ನಾಟಕದ ಇತಿಹಾಸ; [History of India and Karnataka]",
+      "priority": "high"
+    },
+    {
+      "id": "P1-1.7",
+      "paper": "P1",
+      "subject": "General Knowledge",
+      "unit": "Section 11 (g)",
+      "topic": "Constitution of India and public administration",
+      "text": "(ಜಿ). ಭಾರತದ ಸಂವಿಧಾನ ಮತ್ತು ಸಾರ್ವಜನಿಕ ಆಡಳಿತ; [Constitution of India and public administration]",
+      "priority": "high"
+    },
+    {
+      "id": "P1-1.8",
+      "paper": "P1",
+      "subject": "General Knowledge",
+      "unit": "Section 11 (h)",
+      "topic": "Practical knowledge and mental ability (SSLC level)",
+      "text": "(ಎಚ್). ಪ್ರಾಯೋಗಿಕ ಜ್ಞಾನ ಮತ್ತು ಬೌದ್ಧಿಕ ಸಾಮರ್ಥ್ಯದ ವಿಷಯಗಳು (ಎಸ್‌ಎಸ್‌ಎಲ್‌ಸಿ ಮಟ್ಟ); [Practical knowledge and mental ability (SSLC level)]",
+      "priority": "medium"
+    },
+    {
+      "id": "P1-1.9",
+      "paper": "P1",
+      "subject": "General Knowledge",
+      "unit": "Section 11 (i)",
+      "topic": "Social and cultural history of Karnataka",
+      "text": "(ಐ). ಕರ್ನಾಟಕದ ಸಾಮಾಜಿಕ ಮತ್ತು ಸಾಂಸ್ಕೃತಿಕ ಇತಿಹಾಸದ ವಿಷಯಗಳು; [Social and cultural history of Karnataka]",
+      "priority": "high"
+    },
+    {
+      "id": "P1-1.10",
+      "paper": "P1",
+      "subject": "General Knowledge",
+      "unit": "Section 11 (j)",
+      "topic": "Land reforms and social changes in Karnataka after Independence",
+      "text": "(ಜೆ). ಸ್ವಾತಂತ್ರ್ಯಾ ನಂತರದಲ್ಲಿ ಕರ್ನಾಟಕದ ಭೂ ಸುಧಾರಣೆಗಳು ಮತ್ತು ಸಾಮಾಜಿಕ ಬದಲಾವಣೆಗಳ ವಿಷಯಗಳು; [Land reforms and social changes in Karnataka after Independence]",
+      "priority": "high"
+    },
+    {
+      "id": "P1-1.11",
+      "paper": "P1",
+      "subject": "General Knowledge",
+      "unit": "Section 11 (k)",
+      "topic": "Economy of Karnataka: strengths, weaknesses, present status",
+      "text": "(ಕೆ). ಕರ್ನಾಟಕದ ಅರ್ಥವ್ಯವಸ್ಥೆ: ಅದರ ಸಾಮರ್ಥ್ಯ ಮತ್ತು ದೌರ್ಬಲ್ಯತೆ: ಪ್ರಸ್ತುತ ಸ್ಥಿತಿಗತಿ ಕುರಿತ ವಿಷಯಗಳು; [Economy of Karnataka: its strengths and weaknesses; present status]",
+      "priority": "high"
+    },
+    {
+      "id": "P1-1.12",
+      "paper": "P1",
+      "subject": "General Knowledge",
+      "unit": "Section 11 (l)",
+      "topic": "Rural development, Panchayat Raj and rural cooperative institutions",
+      "text": "(ಎಲ್). ಗ್ರಾಮೀಣಾಭಿವೃದ್ಧಿ, ಪಂಚಾಯತ್ ರಾಜ್ ಸಂಸ್ಥೆಗಳು ಮತ್ತು ಗ್ರಾಮೀಣ ಸಹಕಾರ ಸಂಸ್ಥೆಗಳ ವಿಷಯಗಳು; [Rural development, Panchayat Raj institutions and rural cooperative institutions]",
+      "priority": "high"
+    },
+    {
+      "id": "P1-1.13",
+      "paper": "P1",
+      "subject": "General Knowledge",
+      "unit": "Section 11 (m)",
+      "topic": "Role of science and technology in effective administration in Karnataka",
+      "text": "(ಎಂ). ಕರ್ನಾಟಕ ಪರಿಣಾಮಕಾರಿ ಆಡಳಿತಕ್ಕಾಗಿ ವಿಜ್ಞಾನ ಮತ್ತು ತಂತ್ರಜ್ಞಾನದ ಪಾತ್ರ ಕುರಿತ ವಿಷಯಗಳು; [Role of science and technology for effective administration in Karnataka]",
+      "priority": "medium"
+    },
+    {
+      "id": "P1-1.14",
+      "paper": "P1",
+      "subject": "General Knowledge",
+      "unit": "Section 11 (n)",
+      "topic": "Environmental issues and development in Karnataka",
+      "text": "(ಎನ್). ಕರ್ನಾಟಕದ ಪರಿಸರ ಸಂಬಂಧಿ ಸಮಸ್ಯೆಗಳು ಮತ್ತು ಅಭಿವೃದ್ಧಿ ಕುರಿತ ವಿಷಯಗಳು; [Environmental issues and development in Karnataka]",
+      "priority": "high"
+    },
+    {
+      "id": "P1-1.15",
+      "paper": "P1",
+      "subject": "General Knowledge",
+      "unit": "Section 11 (o)",
+      "topic": "Mental ability",
+      "text": "(ಓ). ಬೌದ್ಧಿಕ ಸಾಮರ್ಥ್ಯದ ವಿಷಯಗಳು. [Mental ability topics]",
+      "priority": "high"
+    },
+    {
+      "id": "P2-1.1",
+      "paper": "P2",
+      "subject": "General Kannada",
+      "unit": "Section 11 (a)",
+      "topic": "General Kannada",
+      "text": "(ಎ). ಸಾಮಾನ್ಯ ಕನ್ನಡ; [General Kannada]",
+      "priority": "high"
+    },
+    {
+      "id": "P2-2.1",
+      "paper": "P2",
+      "subject": "General English",
+      "unit": "Section 11 (b)",
+      "topic": "General English",
+      "text": "(ಬಿ). ಸಾಮಾನ್ಯ ಇಂಗ್ಲೀಷ್; [General English]",
+      "priority": "high"
+    },
+    {
+      "id": "P2-3.1",
+      "paper": "P2",
+      "subject": "Computer Knowledge",
+      "unit": "Section 11 (c)",
+      "topic": "Computer Knowledge",
+      "text": "(ಸಿ). ಕಂಪ್ಯೂಟರ್ ಜ್ಞಾನ. [Computer Knowledge]",
+      "priority": "high"
+    }
+  ]
+}

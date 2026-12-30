@@ -1,0 +1,338 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>KEA SDA Subject Mock — General English v1</title>
+<!-- Built by examkit.py build-mock from assets/mock_template.html. Single file, fully offline: no CDN, fonts or external assets. -->
+<style>
+:root{--bg:#fafaf8;--surface:#fff;--text:#1d1d20;--muted:#66666e;--line:#e2e2de;--accent:#3a5bd9;--on-accent:#fff;--ok:#2b7a4b;--bad:#b0352d;--warn:#855f00;--r:10px;
+--font:system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans","Noto Sans Kannada","Helvetica Neue",Arial,sans-serif;--mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+@media (prefers-color-scheme:dark){:root{--bg:#131316;--surface:#1c1c20;--text:#ececf0;--muted:#a0a0aa;--line:#2f2f36;--accent:#8ea6ff;--on-accent:#10131f;--ok:#74d09c;--bad:#ff8f86;--warn:#e3c765}}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.55 var(--font)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.skip{position:absolute;left:-999px}.skip:focus{left:8px;top:8px;background:var(--surface);padding:8px 12px;z-index:9}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+[hidden]{display:none!important}
+h1,h2,h3{line-height:1.25;margin:0 0 .5em}h1{font-size:1.6rem}h2{font-size:1.2rem}h3{font-size:1rem}
+.wrap{max-width:1100px;margin:0 auto;padding:24px 20px 60px}
+.muted{color:var(--muted)}.small{font-size:.875rem}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:20px}
+.btn{font:inherit;color:var(--text);background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:8px 16px;cursor:pointer;min-height:40px}
+.btn:hover{border-color:var(--accent)}.btn[disabled]{opacity:.45;cursor:not-allowed}
+.btn.primary{background:var(--accent);color:var(--on-accent);border-color:var(--accent);font-weight:600}
+.btn.on{border-color:var(--accent);box-shadow:inset 0 0 0 1px var(--accent)}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.bar{position:sticky;top:0;z-index:5;display:flex;gap:16px;align-items:center;justify-content:space-between;background:var(--bg);border-bottom:1px solid var(--line);padding:10px 20px}
+.bar .t{font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.timer{font:600 1.25rem var(--mono);padding:4px 12px;border:1px solid var(--line);border-radius:8px;background:var(--surface);min-width:96px;text-align:center}
+.timer.low{border-color:var(--bad);color:var(--bad)}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:16px 0}
+.tabs .btn[aria-current=true]{background:var(--accent);color:var(--on-accent);border-color:var(--accent)}
+.exam-main{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:24px;align-items:start}
+.qhead{display:flex;justify-content:space-between;gap:12px;color:var(--muted);font-size:.9rem;margin-bottom:12px}
+.qtext{white-space:pre-wrap;font-size:1.08rem}.alt{white-space:pre-wrap;margin-top:10px;padding-top:10px;border-top:1px dashed var(--line);color:var(--muted)}
+.fig{max-width:100%;height:auto;margin:12px 0;border:1px solid var(--line);border-radius:8px;background:#fff}
+.opts{display:grid;gap:10px;margin:18px 0}
+.opt{display:flex;gap:12px;align-items:flex-start;text-align:left;width:100%;font:inherit;color:var(--text);background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:12px 14px;cursor:pointer}
+.opt:hover{border-color:var(--accent)}.opt[aria-checked=true]{border-color:var(--accent);box-shadow:inset 0 0 0 2px var(--accent)}
+.opt .l{flex:none;width:28px;height:28px;border-radius:50%;border:1.5px solid var(--muted);display:grid;place-items:center;font-weight:600;font-size:.85rem}
+.opt[aria-checked=true] .l{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
+.opt span.tx{white-space:pre-wrap}.opt .al{display:block;color:var(--muted)}
+.ctrl{display:flex;gap:10px;flex-wrap:wrap;justify-content:space-between;margin-top:8px}
+.side{position:sticky;top:76px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(46px,1fr));gap:8px;margin:12px 0}
+.pb{position:relative;font:inherit;font-weight:600;height:44px;border:1.5px solid var(--muted);background:var(--surface);color:var(--text);border-radius:6px;cursor:pointer}
+.pb.nv{border-style:dashed}.pb.mk{border-radius:50%}
+.pb.an{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
+.pb[aria-current=true]{outline:3px solid var(--text);outline-offset:2px}
+.pb i{position:absolute;right:-5px;top:-8px;font:normal .75rem/1 var(--font);background:var(--surface);color:var(--text);border:1px solid var(--line);border-radius:9px;padding:2px 4px}
+.legend{display:grid;gap:4px;font-size:.85rem;color:var(--muted)}.legend b{display:inline-block;min-width:36px;color:var(--text)}
+.sheet .r{display:flex;gap:8px;align-items:center;padding:4px 0;border-bottom:1px solid var(--line)}
+.sheet .n{width:34px;text-align:right;font:600 .85rem var(--mono);color:var(--muted);background:none;border:0;cursor:pointer}
+.bub{width:30px;height:30px;border-radius:50%;border:2px solid var(--muted);background:transparent;color:var(--muted);font:600 .75rem var(--font);cursor:pointer;padding:0}
+.bub[aria-checked=true]{background:var(--text);border-color:var(--text);color:var(--bg)}
+.oq{padding:16px 0;border-bottom:1px solid var(--line)}.oq ol{list-style:none;padding:0;margin:10px 0 0;display:grid;gap:4px}
+.oq li b{display:inline-block;width:26px}
+.paneltabs{display:none}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:12px;margin:16px 0}
+.stat{border:1px solid var(--line);border-radius:var(--r);padding:12px;background:var(--surface)}.stat b{display:block;font-size:1.5rem}
+table{border-collapse:collapse;width:100%}th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);font-size:.92rem}
+.meter{display:inline-block;width:90px;height:8px;background:var(--line);border-radius:4px;vertical-align:middle;margin-right:8px}.meter i{display:block;height:100%;background:var(--accent);border-radius:4px}
+.tag{display:inline-block;font-size:.75rem;border:1px solid var(--line);border-radius:999px;padding:1px 9px;color:var(--muted)}
+.rv{margin:14px 0}.rv .opt{cursor:default}.rv .opt:hover{border-color:var(--line)}
+.rv .opt.cor{border-color:var(--ok);box-shadow:inset 0 0 0 1px var(--ok)}.rv .opt.mine.wr{border-color:var(--bad);box-shadow:inset 0 0 0 1px var(--bad)}
+.mark{margin-left:auto;font-size:.8rem;font-weight:600;white-space:nowrap}.mark.cor{color:var(--ok)}.mark.wr{color:var(--bad)}
+.expl{border-left:3px solid var(--accent);padding:6px 12px;margin-top:10px;color:var(--text);background:var(--bg)}
+dialog{border:1px solid var(--line);border-radius:var(--r);padding:22px;background:var(--surface);color:var(--text);max-width:460px;width:calc(100% - 32px)}
+dialog::backdrop{background:rgba(0,0,0,.45)}kbd{font:600 .8rem var(--mono);border:1px solid var(--line);border-bottom-width:2px;border-radius:4px;padding:0 6px;background:var(--bg)}
+@media (max-width:860px){.exam-main{grid-template-columns:1fr}.side{position:static}.paneltabs{display:flex;gap:8px;margin-bottom:12px}
+body[data-pane=sheet] #qpane{display:none}body[data-pane=paper] #palette{display:none}.bar{padding:8px 12px}.wrap{padding:16px 12px 48px}}
+@media (prefers-reduced-motion:no-preference){.btn,.opt,.pb{transition:border-color .12s,box-shadow .12s}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div id="live" class="sr" aria-live="polite"></div>
+
+<section id="intro" class="wrap" hidden>
+  <p class="muted small" id="iExam"></p>
+  <h1 id="iTitle" tabindex="-1"></h1>
+  <div class="card">
+    <div class="stats" id="iStats"></div>
+    <h2>Instructions</h2>
+    <ul id="iList"></ul>
+    <p class="small muted">Keyboard (on-screen test): <kbd>A</kbd>-<kbd>E</kbd> or <kbd>1</kbd>-<kbd>5</kbd> choose &middot; <kbd>N</kbd>/<kbd>&rarr;</kbd> next &middot; <kbd>P</kbd>/<kbd>&larr;</kbd> previous &middot; <kbd>M</kbd> mark for review &middot; <kbd>C</kbd> clear &middot; <kbd>?</kbd> help. Your progress is saved in this browser; the timer keeps running if you refresh.</p>
+    <div class="row"><button class="btn primary" id="btnBegin">Begin test</button><button class="btn" id="btnViewResult" hidden>View last result</button></div>
+  </div>
+</section>
+
+<section id="exam" hidden>
+  <header class="bar"><div class="t" id="eTitle"></div>
+    <div class="row"><div class="timer" id="timer" role="timer" aria-label="Time remaining">--:--</div><button class="btn" id="btnHelp" aria-label="Keyboard shortcuts">?</button><button class="btn primary" id="btnSubmit">Submit</button></div></header>
+  <div class="wrap" style="padding-top:0">
+    <nav class="tabs" id="tabs" aria-label="Sections"></nav>
+    <div class="paneltabs" id="paneltabs"><button class="btn on" data-pane="paper">Question paper</button><button class="btn" data-pane="sheet">Answer sheet</button></div>
+    <main id="main" class="exam-main">
+      <div id="qpane" class="card" tabindex="-1"></div>
+      <aside id="palette" class="side card" aria-label="Question palette"></aside>
+    </main>
+  </div>
+</section>
+
+<section id="result" class="wrap" hidden>
+  <p class="muted small" id="rExam"></p>
+  <h1 tabindex="-1" id="rTitle">Result</h1>
+  <div id="rBody"></div>
+</section>
+
+<section id="review" class="wrap" hidden>
+  <div class="row" style="justify-content:space-between"><h1 tabindex="-1" id="vTitle">Answer review</h1><button class="btn" id="btnBack">Back to result</button></div>
+  <div class="row" id="vFilters" role="group" aria-label="Filter questions"></div>
+  <div id="vBody"></div>
+</section>
+
+<dialog id="dlgSubmit" aria-labelledby="dsT"><h2 id="dsT">Submit the test?</h2><div id="dsBody"></div>
+  <div class="row" style="justify-content:flex-end;margin-top:16px"><button class="btn" id="dsNo">Go back</button><button class="btn primary" id="dsYes">Submit test</button></div></dialog>
+<dialog id="dlgHelp" aria-labelledby="dhT"><h2 id="dhT">Keyboard shortcuts</h2>
+  <p><kbd>A</kbd>-<kbd>E</kbd> / <kbd>1</kbd>-<kbd>5</kbd> choose option<br><kbd>N</kbd> or <kbd>&rarr;</kbd> next question<br><kbd>P</kbd> or <kbd>&larr;</kbd> previous<br><kbd>M</kbd> mark for review<br><kbd>C</kbd> clear response<br><kbd>?</kbd> this help &middot; <kbd>Esc</kbd> close</p>
+  <div class="row" style="justify-content:flex-end"><button class="btn primary" id="dhOk">Close</button></div></dialog>
+
+<script>
+(function(){
+'use strict';
+var DATA={"meta": {"id": "0565deed398d", "title": "KEA SDA Subject Mock — General English v1", "exam": "KEA SDA & Equivalent Group-C Posts 2026-27 (II PUC Level)", "kind": "subject", "paper": null, "subject": "General English", "version": 1, "mode": "omr-style", "duration_min": 40, "generated": "2026-12-30", "instructions": ["Duration: 40 minutes. Questions: 35.", "General English: 35 question(s) - +1 per correct answer; -1/4 per wrong answer; multiple marks: wrong", "Pattern, marking and duration follow the official notification recorded in the exam config.", "Whether a question is a previous-year question or an expected question is shown only in the review after submission."], "alt_lang": "kn"}, "sections": [{"id": "S1", "name": "General English", "subject": "General English", "marks_correct": "1", "negative": "1/4", "blank": "0", "multiple": "wrong", "qids": ["2026_KEA_SDA_Oct_P2-Q047", "2026_KEA_VAO_Oct_P2-Q057", "2026_KEA_SDA_KK_Feb_P2-Q057", "2026_KEA_SDA_Jan_P2-Q040", "2026_KEA_SDA_Oct_P2-Q048", "2026_KEA_VAO_LS_KK_Oct_P2-Q066", "2026_KEA_SDA_Oct_P2-Q055", "2023_KEA_SDA_JrAsst_Oct_P2-Q048", "2026_KEA_VAO_LS_KK_Oct_P2-Q070", "2026_KEA_SDA_KK_Feb_P2-Q044", "2026_KEA_VAO_LS_KK_Oct_P2-Q067", "2023_KEA_SDA_JrAsst_Oct_P2-Q053", "2023_KEA_SDA_JrAsst_Oct_P2-Q041", "2023_KEA_SDA_JrAsst_Oct_P2-Q061", "2026_KEA_VAO_Oct_P2-Q046", "2026_KEA_VAO_LS_KK_Oct_P2-Q041", "2026_KEA_VAO_LS_KK_Oct_P2-Q052", "2026_KEA_SDA_Oct_P2-Q043", "2026_KEA_SDA_Oct_P2-Q066", "2026_KEA_VAO_LS_KK_Oct_P2-Q062", "2026_KEA_SDA_Oct_P2-Q068", "2026_KEA_VAO_Oct_P2-Q059", "2026_KEA_VAO_Oct_P2-Q067", "2026_KEA_VAO_LS_KK_Oct_P2-Q065", "2026_KEA_VAO_LS_KK_Oct_P2-Q050", "2026_KEA_SDA_Jan_P2-Q049", "2026_KEA_SDA_Oct_P2-Q062", "2026_KEA_SDA_KK_Feb_P2-Q045", "2026_KEA_SDA_Jan_P2-Q039", "2026_KEA_SDA_Oct_P2-Q049", "2026_KEA_SDA_Jan_P2-Q054", "2026_KEA_SDA_KK_Feb_P2-Q043", "2026_KEA_SDA_Oct_P2-Q057", "2023_KEA_SDA_JrAsst_Oct_P2-Q047", "2026_KEA_SDA_Oct_P2-Q053"]}], "questions": [{"id": "2026_KEA_SDA_Oct_P2-Q047", "subject": "General English", "text": "Fill in the blank: The Australian cricket team __________ all the prizes of the series.", "options": [{"label": "A", "text": "tear away"}, {"label": "B", "text": "bore away"}, {"label": "C", "text": "bore off"}, {"label": "D", "text": "to bear with"}], "answer": "B", "explanation": "Official KEA final-key answer: B ((2) bore away). Verbatim question archived from https://learnwithanil.in/karnataka-fda-sda/papers/kea-sda-october-2026-kannada-english-computer-question-paper-with-answers.html (Paper: KEA SDA Oct 2026 (27 Oct 2026, KEA office posts), Q47).", "label": "PYQ", "year": 2026, "paper": "P2", "qno": 47, "syllabus_id": "P2-2.1", "source": {"url": "https://learnwithanil.in/karnataka-fda-sda/papers/kea-sda-october-2026-kannada-english-computer-question-paper-with-answers.html", "tier": 2}, "n": 1, "section": "S1"}, {"id": "2026_KEA_VAO_Oct_P2-Q057", "subject": "General English", "text": "Choose the alternative which best expresses the meaning of the idiom/phrase given below: To break the ice", "options": [{"label": "A", "text": "To end a conversation"}, {"label": "B", "text": "To begin a conversation"}, {"label": "C", "text": "To work hard"}, {"label": "D", "text": "To be cool"}], "answer": "B", "explanation": "Official KEA final-key answer: B ((2) To begin a conversation). Verbatim question archived from https://learnwithanil.in/karnataka-fda-sda/papers/kea-vao-2026-kannada-english-computer-question-paper-with-answers.html (Paper: KEA VAO 2026 (4 Oct 2026, NHK), Q57).", "label": "PYQ", "year": 2026, "paper": "P2", "qno": 57, "syllabus_id": "P2-2.1", "source": {"url": "https://learnwithanil.in/karnataka-fda-sda/papers/kea-vao-2026-kannada-english-computer-question-paper-with-answers.html", "tier": 2}, "n": 2, "section": "S1"}, {"id": "2026_KEA_SDA_KK_Feb_P2-Q057", "subject": "General English", "text": "Identify the tense used in the following sentence: 'When we were kids, we used to swim in the village lake every summer.'", "options": [{"label": "A", "text": "Past perfect continuous tense"}, {"label": "B", "text": "Past continuous tense"}, {"label": "C", "text": "Simple past tense"}, {"label": "D", "text": "Past perfect tense"}], "answer": "C", "explanation": "Official KEA final-key answer: C ((3) Simple past tense). Verbatim question archived from https://learnwithanil.in/karnataka-fda-sda/papers/kea-sda-kalyana-karnataka-2026-kannada-english-computer-question-paper-with-answers.html (Paper: KEA SDA 2026 KK (22 Feb 2026), Q57).", "label": "PYQ", "year": 2026, "paper": "P2", "qno": 57, "syllabus_id": "P2-2.1", "source": {"url": "https://learnwithanil.in/karnataka-fda-sda/papers/kea-sda-kalyana-karnataka-2026-kannada-english-computer-question-paper-with-answers.html", "tier": 2}, "n": 3, "section": "S1"}, {"id": "2026_KEA_SDA_Jan_P2-Q040", "subject": "General English", "text": "Change the Speech of following sentence. He said, “Hurrah! We have won the match!”", "options": [{"label": "A", "text": "He said that they have won the match."}, {"label": "B", "text": "He exclaimed with delight that they had won the match."}, {"label": "C", "text": "He exclaimed that we had won the match."}, {"label": "D", "text": "He is delighted that they had won the match."}], "answer": "B", "explanation": "Official KEA final-key answer: B ((2) He exclaimed with delight that they had won the match.). Verbatim question archived from https://learnwithanil.in/karnataka-fda-sda/papers/kea-sda-2026-kannada-english-computer-question-paper-with-answers.html (Paper: KEA SDA 2026 (25 Jan 2026, NHK), Q40).", "label": "PYQ", "year": 2026, "paper": "P2", "qno": 40, "syllabus_id": "P2-2.1", "source": {"url": "https://learnwithanil.in/karnataka-fda-sda/papers/kea-sda-2026-kannada-english-computer-question-paper-with-answers.html", "tier": 2}, "n": 4, "section": "S1"}, {"id": "2026_KEA_SDA_Oct_P2-Q048", "subject": "General English", "text": "Choose the correct alternative in the given sentence. I sent her a letter of __________.", "options": [{"label": "A", "text": "Condalences"}, {"label": "B", "text": "Condolense"}, {"label": "C", "text": "Condolence"}, {"label": "D", "text": "Condelense"}], "answer": "C", "explanation": "Official KEA final-key answer: C ((3) Condolence). Verbatim question archived from https://learnwithanil.in/karnataka-fda-sda/papers/kea-sda-october-2026-kannada-english-computer-question-paper-with-answers.html (Paper: KEA SDA Oct 2026 (27 Oct 2026, KEA office posts), Q48).", "label": "PYQ", "year": 2026, "paper": "P2", "qno": 48, "syllabus_id": "P2-2.1", "source": {"url": "https://learnwithanil.in/karnataka-fda-sda/papers/kea-sda-october-2026-kannada-english-computer-question-paper-with-answers.html", "tier": 2}, "n": 5, "section": "S1"}, {"id": "2026_KEA_VAO_LS_KK_Oct_P2-Q066", "subject": "General English", "text": "Fill the correct sentence that agrees to the first sentence : It was so dark that _____.", "options": [{"label": "A", "text": "he will not see anything"}, {"label": "B", "text": "he could not see anything"}, {"label": "C", "text": "he cannot see anything"}, {"label": "D", "text": "he does not see anything"}], "answer": "B", "explanation": "Official KEA final-key answer: B ((2) he could not see anything). Verbatim question archived from https://learnwithanil.in/karnataka-fda-sda/papers/kea-vao-land-surveyor-kalyana-karnataka-2026-kannada-english-computer-question-paper-with-answers.html (Paper: KEA VAO / Land Surveyor 2026 KK (25 Oct 2026), Q66).", "label": "PYQ", "year": 2026, "paper": "P2", "qno": 66, "syllabus_id": "P2-2.1", "source": {"url": "https://learnwithanil.in/karnataka-fda-sda/papers/kea-vao-land-surveyor-kalyana-karnataka-2026-kannada-english-computer-question-paper-with-answers.html", "tier": 2}, "n": 6, "section": "S1"}, {"id": "2026_KEA_SDA_Oct_P2-Q055", "subject": "General English", "text": "Identify the correct preposition in the given sentence: Birds fly above the trees.", "options": [{"label": "A", "text": "Birds"}, {"label": "B", "text": "Fly"}, {"label": "C", "text": "Above"}, {"label": "D", "text": "Trees"}], "answer": "C", "explanation": "Official KEA final-key answer: C ((3) Above). Verbatim question archived from https://learnwithanil.in/karnataka-fda-sda/papers/kea-sda-october-2026-kannada-english-computer-question-paper-with-answers.html (Paper: KEA SDA Oct 2026 (27 Oct 2026, KEA office posts), Q55).", "label": "PYQ", "year": 2026, "paper": "P2", "qno": 55, "syllabus_id": "P2-2.1", "source": {"url": "https://learnwithanil.in/karnataka-fda-sda/papers/kea-sda-october-2026-kannada-english-computer-question-paper-with-answers.html", "tier": 2}, "n": 7, "section": "S1"}, {"id": "2023_KEA_SDA_JrAsst_Oct_P2-Q048", "subject": "General English", "text": "There is a cut-throat competition in the Job-market. The underlined word can be replaced with ______. (Underlined: cut-throat)", "options": [{"label": "A", "text": "smooth"}, {"label": "B", "text": "tough"}, {"label": "C", "text": "easy"}, {"label": "D", "text": "negligible"}], "answer": "B", "explanation": "Official KEA final-key answer: B ((2) tough). Verbatim question archived from https://learnwithanil.in/karnataka-fda-sda/papers/kea-sda-junior-assistant-2023-kannada-english-computer-question-paper-with-answers.html (Paper: KEA SDA / Jr Asst 2023 (29 Oct 2023), Q48).", "label": "PYQ", "year": 2023, "paper": "P2", "qno": 48, "syllabus_id": "P2-2.1", "source": {"url": "https://learnwithanil.in/karnataka-fda-sda/papers/kea-sda-junior-assistant-2023-kannada-english-computer-question-paper-with-answers.html", "tier": 2}, "n": 8, "section": "S1"}, {"id": "2026_KEA_VAO_LS_KK_Oct_P2-Q070", "subject": "General English", "text": "Fill the correct Articles in the following sentence : All human beings have _____ right to _____ basic material requirements for a life of dignity.", "options": [{"label": "A", "text": "a, the"}, {"label": "B", "text": "a, a"}, {"label": "C", "text": "the, a"}, {"label": "D", "text": "the, the"}], "answer": "A", "explanation": "Official KEA final-key answer: A ((1) a, the). Verbatim question archived from https://learnwithanil.in/karnataka-fda-sda/papers/kea-vao-land-surveyor-kalyana-karnataka-2026-kannada-english-computer-question-paper-with-answers.html (Paper: KEA VAO / Land Surveyor 2026 KK (25 Oct 2026), Q70).", "label": "PYQ", "year": 2026, "paper": "P2", "qno": 70, "syllabus_id": "P2-2.1", "source": {"url": "https://learnwithanil.in/karnataka-fda-sda/papers/kea-vao-land-surveyor-kalyana-karnataka-2026-kannada-english-computer-question-paper-with-answers.html", "tier": 2}, "n": 9, "section": "S1"}, {"id": "2026_KEA_SDA_KK_Feb_P2-Q044", "subject": "General English", "text": "In the following question, choose the word opposite in meaning to the given word: SACRED", "options": [{"label": "A", "text": "Profound"}, {"label": "B", "text": "Profane"}, {"label": "C", "text": "Profuse"}, {"label": "D", "text": "Prolific"}], "answer": "B", "explanation": "Official KEA final-key answer: B ((2) Profane). Verbatim question archived from https://learnwithanil.in/karnataka-fda-sda/papers/kea-sda-kalyana-karnataka-2026-kannada-english-computer-question-paper-with-answers.html (Paper: KEA SDA 2026 KK (22 Feb 2026), Q44).", "label": "PYQ", "year": 2026, "paper": "P2", "qno": 44, "syllabus_id": "P2-2.1", "source": {"url": "https://learnwithanil.in/karnataka-fda-sda/papers/kea-sda-kalyana-karnataka-2026-kannada-english-computer-question-paper-with-answers.html", "tier": 2}, "n": 10, "section": "S1"}, {"id": "2026_KEA_VAO_LS_KK_Oct_P2-Q067", "subject": "General English", "text": "In the following sentence, find out which part of it has an error. If there is no mistake, then the answer is 'No error'. The Prime Minister / offered me coffee / but, I declined it. / No error", "options": [{"label": "A", "text": "offered me coffee"}, {"label": "B", "text": "No error"}, {"label": "C", "text": "but, I declined it."}, {"label": "D", "text": "The Prime Minister"}], "answer": "C", "explanation": "Official KEA final-key answer: C ((3) but, I declined it.). Verbatim question archived from https://learnwithanil.in/karnataka-fda-sda/papers/kea-vao-land-surveyor-kalyana-karnataka-2026-kannada-english-computer-question-paper-with-answers.html (Paper: KEA VAO / Land Surveyor 2026 KK (25 Oct 2026), Q67).", "label": "PYQ", "year": 2026, "paper": "P2", "qno": 67, "syllabus_id": "P2-2.1", "source": {"url": "https://learnwithanil.in/karnataka-fda-sda/papers/kea-vao-land-surveyor-kalyana-karnataka-2026-kannada-english-computer-question-paper-with-answers.html", "tier": 2}, "n": 11, "section": "S1"}, {"id": "2023_KEA_SDA_JrAsst_Oct_P2-Q053", "subject": "General English", "text": "John booked one ______ in the Tippu Express. Fill in the blank with the correct option.", "options": [{"label": "A", "text": "berths"}, {"label": "B", "text": "berth"}, {"label": "C", "text": "birth"}, {"label": "D", "text": "broth"}], "answer": "B", "explanation": "Official KEA final-key answer: B ((2) berth). Verbatim question archived from https://learnwithanil.in/karnataka-fda-sda/papers/kea-sda-junior-assistant-2023-kannada-english-computer-question-paper-with-answers.html (Paper: KEA SDA / Jr Asst 2023 (29 Oct 2023), Q53).", "label": "PYQ", "year": 2023, "paper": "P2", "qno": 53, "syllabus_id": "P2-2.1", "source": {"url": "https://learnwithanil.in/karnataka-fda-sda/papers/kea-sda-junior-assistant-2023-kannada-english-computer-question-paper-with-answers.html", "tier": 2}, "n": 12, "section": "S1"}, {"id": "2023_KEA_SDA_JrAsst_Oct_P2-Q041", "subject": "General English", "text": "One of the students ______ absent. Fill in the blank with the correct option.", "options": [{"label": "A", "text": "is"}, {"label": "B", "text": "were"}, {"label": "C", "text": "are"}, {"label": "D", "text": "am"}], "answer": "A", "explanation": "Official KEA final-key answer: A ((1) is). Verbatim question archived from https://learnwithanil.in/karnataka-fda-sda/papers/kea-sda-junior-assistant-2023-kannada-english-computer-question-paper-with-answers.html (Paper: KEA SDA / Jr Asst 2023 (29 Oct 2023), Q41).", "label": "PYQ", "year": 2023, "paper": "P2", "qno": 41, "syllabus_id": "P2-2.1", "source": {"url": "https://learnwithanil.in/karnataka-fda-sda/papers/kea-sda-junior-assistant-2023-kannada-english-computer-question-paper-with-answers.html", "tier": 2}, "n": 13, "section": "S1"}, {"id": "2023_KEA_SDA_JrAsst_Oct_P2-Q061", "subject": "General English", "text": "One must ______ bad habits to lead a healthy life. Fill in the blank with correct choice.", "options": [{"label": "A", "text": "give-up"}, {"label": "B", "text": "give-in"}, {"label": "C", "text": "give-away"}, {"label": "D", "text": "give-out"}], "answer": "A", "explanation": "Official KEA final-key answer: A ((1) give-up). Verbatim question archived from https://learnwithanil.in/karnataka-fda-sda/papers/kea-sda-junior-assistant-2023-kannada-english-computer-question-paper-with-answers.html (Paper: KEA SDA / Jr Asst 2023 (29 Oct 2023), Q61).", "label": "PYQ", "year": 2023, "paper": "P2", "qno": 61, "syllabus_id": "P2-2.1", "source": {"url": "https://learnwithanil.in/karnataka-fda-sda/papers/kea-sda-junior-assistant-2023-kannada-english-computer-question-paper-with-answers.html", "tier": 2}, "n": 14, "section": "S1"}, {"id": "2026_KEA_VAO_Oct_P2-Q046", "subject": "General English", "text": "Fill in the blank with appropriate conjunction: The boxer trained rigorously everyday, ______ he was determined to retain his championship.", "options": [{"label": "A", "text": "although"}, {"label": "B", "text": "whereas"}, {"label": "C", "text": "for"}, {"label": "D", "text": "unless"}], "answer": "C", "explanation": "Official KEA final-key answer: C ((3) for). Verbatim question archived from https://learnwithanil.in/karnataka-fda-sda/papers/kea-vao-2026-kannada-english-computer-question-paper-with-answers.html (Paper: KEA VAO 2026 (4 Oct 2026, NHK), Q46).", "label": "PYQ", "year": 2026, "paper": "P2", "qno": 46, "syllabus_id": "P2-2.1", "source": {"url": "https://learnwithanil.in/karnataka-fda-sda/papers/kea-vao-2026-kannada-english-computer-question-paper-with-answers.html", "tier": 2}, "n": 15, "section": "S1"}, {"id": "2026_KEA_VAO_LS_KK_Oct_P2-Q041", "subject": "General English", "text": "Name the Degree of comparison in the underlined word in the given sentence : Sachin Tendulkar is a better batsman than Ajith Agarkar. (Underlined: better)", "options": [{"label": "A", "text": "Positive Degree"}, {"label": "B", "text": "Distributive Degree"}, {"label": "C", "text": "Comparative Degree"}, {"label": "D", "text": "Superlative Degree"}], "answer": "C", "explanation": "Official KEA final-key answer: C ((3) Comparative Degree). Verbatim question archived from https://learnwithanil.in/karnataka-fda-sda/papers/kea-vao-land-surveyor-kalyana-karnataka-2026-kannada-english-computer-question-paper-with-answers.html (Paper: KEA VAO / Land Surveyor 2026 KK (25 Oct 2026), Q41).", "label": "PYQ", "year": 2026, "paper": "P2", "qno": 41, "syllabus_id": "P2-2.1", "source": {"url": "https://learnwithanil.in/karnataka-fda-sda/papers/kea-vao-land-surveyor-kalyana-karnataka-2026-kannada-english-computer-question-paper-with-answers.html", "tier": 2}, "n": 16, "section": "S1"}, {"id": "2026_KEA_VAO_LS_KK_Oct_P2-Q052", "subject": "General English", "text": "What is 'nomophobia' ?", "options": [{"label": "A", "text": "Fear of names"}, {"label": "B", "text": "Fear of being without access to a mobile phone"}, {"label": "C", "text": "Fear of dead bodies"}, {"label": "D", "text": "Fear of closed spaces"}], "answer": "B", "explanation": "Official KEA final-key answer: B ((2) Fear of being without access to a mobile phone). Verbatim question archived from https://learnwithanil.in/karnataka-fda-sda/papers/kea-vao-land-surveyor-kalyana-karnataka-2026-kannada-english-computer-question-paper-with-answers.html (Paper: KEA VAO / Land Surveyor 2026 KK (25 Oct 2026), Q52).", "label": "PYQ", "year": 2026, "paper": "P2", "qno": 52, "syllabus_id": "P2-2.1", "source": {"url": "https://learnwithanil.in/karnataka-fda-sda/papers/kea-vao-land-surveyor-kalyana-karnataka-2026-kannada-english-computer-question-paper-with-answers.html", "tier": 2}, "n": 17, "section": "S1"}, {"id": "2026_KEA_SDA_Oct_P2-Q043", "subject": "General English", "text": "Rearrange the following parts of the sentence which are labelled as P, Q, R and S to produce the meaningful sentence. P: Toward a potential shift Q: Into a stronger R: Recent indicators point S: Economic phase for India", "options": [{"label": "A", "text": "RQSP"}, {"label": "B", "text": "RPQS"}, {"label": "C", "text": "SRQP"}, {"label": "D", "text": "QSPR"}], "answer": "B", "explanation": "Official KEA final-key answer: B ((2) RPQS). Verbatim question archived from https://learnwithanil.in/karnataka-fda-sda/papers/kea-sda-october-2026-kannada-english-computer-question-paper-with-answers.html (Paper: KEA SDA Oct 2026 (27 Oct 2026, KEA office posts), Q43).", "label": "PYQ", "year": 2026, "paper": "P2", "qno": 43, "syllabus_id": "P2-2.1", "source": {"url": "https://learnwithanil.in/karnataka-fda-sda/papers/kea-sda-october-2026-kannada-english-computer-question-paper-with-answers.html", "tier": 2}, "n": 18, "section": "S1"}, {"id": "2026_KEA_SDA_Oct_P2-Q066", "subject": "General English", "text": "Choose the correct negative interrogative/s from the sentence given below. \"Does she live in England?\" (a) Does she live not in England? (b) Doesn't she live in England? (c) Does she not live in England? (d) Does she live in not England?", "options": [{"label": "A", "text": "Only (a)"}, {"label": "B", "text": "Only (d)"}, {"label": "C", "text": "Only (a) and (d)"}, {"label": "D", "text": "Only (b) and (c)"}], "answer": "D", "explanation": "Official KEA final-key answer: D ((4) Only (b) and (c)). Verbatim question archived from https://learnwithanil.in/karnataka-fda-sda/papers/kea-sda-october-2026-kannada-english-computer-question-paper-with-answers.html (Paper: KEA SDA Oct 2026 (27 Oct 2026, KEA office posts), Q66).", "label": "PYQ", "year": 2026, "paper": "P2", "qno": 66, "syllabus_id": "P2-2.1", "source": {"url": "https://learnwithanil.in/karnataka-fda-sda/papers/kea-sda-october-2026-kannada-english-computer-question-paper-with-answers.html", "tier": 2}, "n": 19, "section": "S1"}, {"id": "2026_KEA_VAO_LS_KK_Oct_P2-Q062", "subject": "General English", "text": "Choose the appropriate option which best expresses the meaning of the given idiom that is underlined : I readily closed with his offer. (Underlined: closed with)", "options": [{"label": "A", "text": "accepted"}, {"label": "B", "text": "demanded"}, {"label": "C", "text": "keep on hold"}, {"label": "D", "text": "rejected"}], "answer": "A", "explanation": "Official KEA final-key answer: A ((1) accepted). Verbatim question archived from https://learnwithanil.in/karnataka-fda-sda/papers/kea-vao-land-surveyor-kalyana-karnataka-2026-kannada-english-computer-question-paper-with-answers.html (Paper: KEA VAO / Land Surveyor 2026 KK (25 Oct 2026), Q62).", "label": "PYQ", "year": 2026, "paper": "P2", "qno": 62, "syllabus_id": "P2-2.1", "source": {"url": "https://learnwithanil.in/karnataka-fda-sda/papers/kea-vao-land-surveyor-kalyana-karnataka-2026-kannada-english-computer-question-paper-with-answers.html", "tier": 2}, "n": 20, "section": "S1"}, {"id": "2026_KEA_SDA_Oct_P2-Q068", "subject": "General English", "text": "A word which qualifies a noun and indicates the quality, kind, quantity, number etc, of the person or thing, represented by the noun is called a/an ______.", "options": [{"label": "A", "text": "Preposition"}, {"label": "B", "text": "Conjunction"}, {"label": "C", "text": "Interjection"}, {"label": "D", "text": "Adjective"}], "answer": "D", "explanation": "Official KEA final-key answer: D ((4) Adjective). Verbatim question archived from https://learnwithanil.in/karnataka-fda-sda/papers/kea-sda-october-2026-kannada-english-computer-question-paper-with-answers.html (Paper: KEA SDA Oct 2026 (27 Oct 2026, KEA office posts), Q68).", "label": "PYQ", "year": 2026, "paper": "P2", "qno": 68, "syllabus_id": "P2-2.1", "source": {"url": "https://learnwithanil.in/karnataka-fda-sda/papers/kea-sda-october-2026-kannada-english-computer-question-paper-with-answers.html", "tier": 2}, "n": 21, "section": "S1"}, {"id": "2026_KEA_VAO_Oct_P2-Q059", "subject": "General English", "text": "Read the following passage and choose the correct option (58 - 60). Recent studies indicate that students who read for pleasure perform better academically than those who read only for assessments. Pleasure reading exposes students to diverse vocabulary, complex ideas and emotional experiences that textbooks rarely provide. However, modern students are often discouraged from leisure reading due to the prevalence of digital distractions, such as social media and gaming. Some academicians believe that incorporating popular fiction into curricula may reignite interest in reading, though others argue that school time should be reserved strictly for academic texts. The author implies that modern students", "options": [{"label": "A", "text": "dislike fiction"}, {"label": "B", "text": "bogged down by connectivity"}, {"label": "C", "text": "have more free time"}, {"label": "D", "text": "read more than previous generations"}], "answer": "B", "explanation": "Official KEA final-key answer: B ((2) bogged down by connectivity). Verbatim question archived from https://learnwithanil.in/karnataka-fda-sda/papers/kea-vao-2026-kannada-english-computer-question-paper-with-answers.html (Paper: KEA VAO 2026 (4 Oct 2026, NHK), Q59).", "label": "PYQ", "year": 2026, "paper": "P2", "qno": 59, "syllabus_id": "P2-2.1", "source": {"url": "https://learnwithanil.in/karnataka-fda-sda/papers/kea-vao-2026-kannada-english-computer-question-paper-with-answers.html", "tier": 2}, "n": 22, "section": "S1"}, {"id": "2026_KEA_VAO_Oct_P2-Q067", "subject": "General English", "text": "Identify the correct form of \"wh\" question in the given sentences.", "options": [{"label": "A", "text": "What is your favourite author?"}, {"label": "B", "text": "Whom is your favourite author?"}, {"label": "C", "text": "Which is your favourite author?"}, {"label": "D", "text": "Who is your favourite author?"}], "answer": "D", "explanation": "Official KEA final-key answer: D ((4) Who is your favourite author?). Verbatim question archived from https://learnwithanil.in/karnataka-fda-sda/papers/kea-vao-2026-kannada-english-computer-question-paper-with-answers.html (Paper: KEA VAO 2026 (4 Oct 2026, NHK), Q67).", "label": "PYQ", "year": 2026, "paper": "P2", "qno": 67, "syllabus_id": "P2-2.1", "source": {"url": "https://learnwithanil.in/karnataka-fda-sda/papers/kea-vao-2026-kannada-english-computer-question-paper-with-answers.html", "tier": 2}, "n": 23, "section": "S1"}, {"id": "2026_KEA_VAO_LS_KK_Oct_P2-Q065", "subject": "General English", "text": "Punctuate the following sentence : Gandhiji the Father of the Nation led a simple life", "options": [{"label": "A", "text": "Gandhiji \"the Father of the Nation\", led a simple life."}, {"label": "B", "text": "Gandhiji \"the Father of the Nation\" led a simple life."}, {"label": "C", "text": "Gandhiji, \"the Father of the Nation\", led a simple life."}, {"label": "D", "text": "Gandhiji \"the Father, of the Nation\", led a simple life."}], "answer": "C", "explanation": "Official KEA final-key answer: C ((3) Gandhiji, \"the Father of the Nation\", led a simple life.). Verbatim question archived from https://learnwithanil.in/karnataka-fda-sda/papers/kea-vao-land-surveyor-kalyana-karnataka-2026-kannada-english-computer-question-paper-with-answers.html (Paper: KEA VAO / Land Surveyor 2026 KK (25 Oct 2026), Q65).", "label": "PYQ", "year": 2026, "paper": "P2", "qno": 65, "syllabus_id": "P2-2.1", "source": {"url": "https://learnwithanil.in/karnataka-fda-sda/papers/kea-vao-land-surveyor-kalyana-karnataka-2026-kannada-english-computer-question-paper-with-answers.html", "tier": 2}, "n": 24, "section": "S1"}, {"id": "2026_KEA_VAO_LS_KK_Oct_P2-Q050", "subject": "General English", "text": "Read the following passage and fill in the blanks against each number, considering the options given below to choose the right answer for the questions 48-50 : Post colonial writers expose how domination persists not only through armies but through (48) making language an instrument of cultural regulation. Characters inhabit identities shaped by both memory and erasure, navigating the (49) tension between belonging and alienation. By re-imagining history, these texts attempt to recover what empires suppressed; not just facts, but emotional (50) enabling communities to speak beyond the limits imposed upon them.", "options": [{"label": "A", "text": "resonance"}, {"label": "B", "text": "complacency"}, {"label": "C", "text": "efficiency"}, {"label": "D", "text": "validity"}], "answer": "A", "explanation": "Official KEA final-key answer: A ((1) resonance). Verbatim question archived from https://learnwithanil.in/karnataka-fda-sda/papers/kea-vao-land-surveyor-kalyana-karnataka-2026-kannada-english-computer-question-paper-with-answers.html (Paper: KEA VAO / Land Surveyor 2026 KK (25 Oct 2026), Q50).", "label": "PYQ", "year": 2026, "paper": "P2", "qno": 50, "syllabus_id": "P2-2.1", "source": {"url": "https://learnwithanil.in/karnataka-fda-sda/papers/kea-vao-land-surveyor-kalyana-karnataka-2026-kannada-english-computer-question-paper-with-answers.html", "tier": 2}, "n": 25, "section": "S1"}, {"id": "2026_KEA_SDA_Jan_P2-Q049", "subject": "General English", "text": "Choose the correct meaning/synonym of the word given below. DECIMATED", "options": [{"label": "A", "text": "Adorned"}, {"label": "B", "text": "Damaged"}, {"label": "C", "text": "Disclosed"}, {"label": "D", "text": "Destroyed"}], "answer": "D", "explanation": "Official KEA final-key answer: D ((4) Destroyed). Verbatim question archived from https://learnwithanil.in/karnataka-fda-sda/papers/kea-sda-2026-kannada-english-computer-question-paper-with-answers.html (Paper: KEA SDA 2026 (25 Jan 2026, NHK), Q49).", "label": "PYQ", "year": 2026, "paper": "P2", "qno": 49, "syllabus_id": "P2-2.1", "source": {"url": "https://learnwithanil.in/karnataka-fda-sda/papers/kea-sda-2026-kannada-english-computer-question-paper-with-answers.html", "tier": 2}, "n": 26, "section": "S1"}, {"id": "2026_KEA_SDA_Oct_P2-Q062", "subject": "General English", "text": "Choose the option which is not the meaning of the underlined word. After a bitter quarrel, the couple decided to make up by having dinner in their favourite restaurant. (Underlined: make up)", "options": [{"label": "A", "text": "settle"}, {"label": "B", "text": "abstain"}, {"label": "C", "text": "resolve"}, {"label": "D", "text": "patch up"}], "answer": "B", "explanation": "Official KEA final-key answer: B ((2) abstain). Verbatim question archived from https://learnwithanil.in/karnataka-fda-sda/papers/kea-sda-october-2026-kannada-english-computer-question-paper-with-answers.html (Paper: KEA SDA Oct 2026 (27 Oct 2026, KEA office posts), Q62).", "label": "PYQ", "year": 2026, "paper": "P2", "qno": 62, "syllabus_id": "P2-2.1", "source": {"url": "https://learnwithanil.in/karnataka-fda-sda/papers/kea-sda-october-2026-kannada-english-computer-question-paper-with-answers.html", "tier": 2}, "n": 27, "section": "S1"}, {"id": "2026_KEA_SDA_KK_Feb_P2-Q045", "subject": "General English", "text": "Choose the appropriate forms of tenses to make a meaningful sentence: By the time the auditors discovered the discrepancy, the funds ______ through several offshore accounts.", "options": [{"label": "A", "text": "Were already routed"}, {"label": "B", "text": "Have already been routed"}, {"label": "C", "text": "Had already been routed"}, {"label": "D", "text": "Had already routed"}], "answer": "C", "explanation": "Official KEA final-key answer: C ((3) Had already been routed). Verbatim question archived from https://learnwithanil.in/karnataka-fda-sda/papers/kea-sda-kalyana-karnataka-2026-kannada-english-computer-question-paper-with-answers.html (Paper: KEA SDA 2026 KK (22 Feb 2026), Q45).", "label": "PYQ", "year": 2026, "paper": "P2", "qno": 45, "syllabus_id": "P2-2.1", "source": {"url": "https://learnwithanil.in/karnataka-fda-sda/papers/kea-sda-kalyana-karnataka-2026-kannada-english-computer-question-paper-with-answers.html", "tier": 2}, "n": 28, "section": "S1"}, {"id": "2026_KEA_SDA_Jan_P2-Q039", "subject": "General English", "text": "The underlined word in the sentence given below is a/an ______ . Rama sat slowly on the desk. (Underlined: slowly)", "options": [{"label": "A", "text": "Noun"}, {"label": "B", "text": "Adverb"}, {"label": "C", "text": "Adjective"}, {"label": "D", "text": "Verb"}], "answer": "B", "explanation": "Official KEA final-key answer: B ((2) Adverb). Verbatim question archived from https://learnwithanil.in/karnataka-fda-sda/papers/kea-sda-2026-kannada-english-computer-question-paper-with-answers.html (Paper: KEA SDA 2026 (25 Jan 2026, NHK), Q39).", "label": "PYQ", "year": 2026, "paper": "P2", "qno": 39, "syllabus_id": "P2-2.1", "source": {"url": "https://learnwithanil.in/karnataka-fda-sda/papers/kea-sda-2026-kannada-english-computer-question-paper-with-answers.html", "tier": 2}, "n": 29, "section": "S1"}, {"id": "2026_KEA_SDA_Oct_P2-Q049", "subject": "General English", "text": "Direction: Read the sentence given below to find out whether there is any error in any part. If there is no error, mark 'No error'. The king (1) / divided his kingdom (2) / between his three daughters (3) / No error (4)", "options": [{"label": "A", "text": "The king"}, {"label": "B", "text": "divided his kingdom"}, {"label": "C", "text": "between his three daughters"}, {"label": "D", "text": "No error"}], "answer": "C", "explanation": "Official KEA final-key answer: C ((3) between his three daughters). Verbatim question archived from https://learnwithanil.in/karnataka-fda-sda/papers/kea-sda-october-2026-kannada-english-computer-question-paper-with-answers.html (Paper: KEA SDA Oct 2026 (27 Oct 2026, KEA office posts), Q49).", "label": "PYQ", "year": 2026, "paper": "P2", "qno": 49, "syllabus_id": "P2-2.1", "source": {"url": "https://learnwithanil.in/karnataka-fda-sda/papers/kea-sda-october-2026-kannada-english-computer-question-paper-with-answers.html", "tier": 2}, "n": 30, "section": "S1"}, {"id": "2026_KEA_SDA_Jan_P2-Q054", "subject": "General English", "text": "In this question, you are provided with the first and last parts of a sentence. The remaining sentence is broken into four parts labelled P, Q, R and S. You are required to arrange these parts so as to form a complete meaningful sentence and then choose the correct combination. On being asked by the teacher P. and then picking up the bag Q. why he always came late R. to the class S. the student first kept quiet left the class red with shame and anger.", "options": [{"label": "A", "text": "RSPQ"}, {"label": "B", "text": "QRSP"}, {"label": "C", "text": "SPQR"}, {"label": "D", "text": "PQRS"}], "answer": "B", "explanation": "Official KEA final-key answer: B ((2) QRSP). Verbatim question archived from https://learnwithanil.in/karnataka-fda-sda/papers/kea-sda-2026-kannada-english-computer-question-paper-with-answers.html (Paper: KEA SDA 2026 (25 Jan 2026, NHK), Q54).", "label": "PYQ", "year": 2026, "paper": "P2", "qno": 54, "syllabus_id": "P2-2.1", "source": {"url": "https://learnwithanil.in/karnataka-fda-sda/papers/kea-sda-2026-kannada-english-computer-question-paper-with-answers.html", "tier": 2}, "n": 31, "section": "S1"}, {"id": "2026_KEA_SDA_KK_Feb_P2-Q043", "subject": "General English", "text": "I am right, ______?", "options": [{"label": "A", "text": "am I?"}, {"label": "B", "text": "am not I?"}, {"label": "C", "text": "aren't I?"}, {"label": "D", "text": "don't I?"}], "answer": "C", "explanation": "Official KEA final-key answer: C ((3) aren't I?). Verbatim question archived from https://learnwithanil.in/karnataka-fda-sda/papers/kea-sda-kalyana-karnataka-2026-kannada-english-computer-question-paper-with-answers.html (Paper: KEA SDA 2026 KK (22 Feb 2026), Q43).", "label": "PYQ", "year": 2026, "paper": "P2", "qno": 43, "syllabus_id": "P2-2.1", "source": {"url": "https://learnwithanil.in/karnataka-fda-sda/papers/kea-sda-kalyana-karnataka-2026-kannada-english-computer-question-paper-with-answers.html", "tier": 2}, "n": 32, "section": "S1"}, {"id": "2026_KEA_SDA_Oct_P2-Q057", "subject": "General English", "text": "The citizens of the country longed for peace after a civil war. The underlined word in the sentence is an example of (Underlined: peace)", "options": [{"label": "A", "text": "Common noun"}, {"label": "B", "text": "Proper noun"}, {"label": "C", "text": "Abstract noun"}, {"label": "D", "text": "Countable noun"}], "answer": "C", "explanation": "Official KEA final-key answer: C ((3) Abstract noun). Verbatim question archived from https://learnwithanil.in/karnataka-fda-sda/papers/kea-sda-october-2026-kannada-english-computer-question-paper-with-answers.html (Paper: KEA SDA Oct 2026 (27 Oct 2026, KEA office posts), Q57).", "label": "PYQ", "year": 2026, "paper": "P2", "qno": 57, "syllabus_id": "P2-2.1", "source": {"url": "https://learnwithanil.in/karnataka-fda-sda/papers/kea-sda-october-2026-kannada-english-computer-question-paper-with-answers.html", "tier": 2}, "n": 33, "section": "S1"}, {"id": "2023_KEA_SDA_JrAsst_Oct_P2-Q047", "subject": "General English", "text": "Rahim sat ______ his father. Choose the right option to fill in the blank.", "options": [{"label": "A", "text": "away"}, {"label": "B", "text": "to"}, {"label": "C", "text": "besides"}, {"label": "D", "text": "beside"}], "answer": "D", "explanation": "Official KEA final-key answer: D ((4) beside). Verbatim question archived from https://learnwithanil.in/karnataka-fda-sda/papers/kea-sda-junior-assistant-2023-kannada-english-computer-question-paper-with-answers.html (Paper: KEA SDA / Jr Asst 2023 (29 Oct 2023), Q47).", "label": "PYQ", "year": 2023, "paper": "P2", "qno": 47, "syllabus_id": "P2-2.1", "source": {"url": "https://learnwithanil.in/karnataka-fda-sda/papers/kea-sda-junior-assistant-2023-kannada-english-computer-question-paper-with-answers.html", "tier": 2}, "n": 34, "section": "S1"}, {"id": "2026_KEA_SDA_Oct_P2-Q053", "subject": "General English", "text": "In the following question, there are five sentences marked as S1, P, Q, R, S. The position S1 is fixed. You are required to choose one of the four alternatives which would be the most logical sequence of the following sentences. S1 : I shall go P : My work here Q : To Bombay R : I have finished S : After Codes:", "options": [{"label": "A", "text": "PQSR"}, {"label": "B", "text": "QRPS"}, {"label": "C", "text": "QSRP"}, {"label": "D", "text": "PRSQ"}], "answer": "C", "explanation": "Official KEA final-key answer: C ((3) QSRP). Verbatim question archived from https://learnwithanil.in/karnataka-fda-sda/papers/kea-sda-october-2026-kannada-english-computer-question-paper-with-answers.html (Paper: KEA SDA Oct 2026 (27 Oct 2026, KEA office posts), Q53).", "label": "PYQ", "year": 2026, "paper": "P2", "qno": 53, "syllabus_id": "P2-2.1", "source": {"url": "https://learnwithanil.in/karnataka-fda-sda/papers/kea-sda-october-2026-kannada-english-computer-question-paper-with-answers.html", "tier": 2}, "n": 35, "section": "S1"}]};
+var $=function(id){return document.getElementById(id)};
+if(!DATA){document.body.textContent='Unpopulated template: build it with examkit.py build-mock.';return;}
+var M=DATA.meta,Q=DATA.questions,SEC=DATA.sections,QBY={},SECOF={},ORDER=[],IDX={};
+Q.forEach(function(q,i){QBY[q.id]=q;ORDER.push(q.id);IDX[q.id]=i});
+SEC.forEach(function(s){s.qids.forEach(function(id){SECOF[id]=s})});
+var OMR=M.mode==='omr-style',KEY='examkit:'+M.id,mem=null;
+
+/* ---------- exact fractions (so 1/3 negatives never drift) ---------- */
+function gcd(a,b){a=Math.abs(a);b=Math.abs(b);while(b){var t=a%b;a=b;b=t}return a||1}
+function red(n,d){var g=gcd(n,d);if(d<0){n=-n;d=-d}return[n/g,d/g]}
+function F(s){s=String(s==null?'0':s).trim();var m=s.match(/^(-?\d+)\s*\/\s*(\d+)$/);if(m)return red(+m[1],+m[2]);
+ m=s.match(/^(-?\d+)(?:\.(\d+))?$/);if(!m)return[0,1];var dec=m[2]||'';return red(+(m[1]+dec),Math.pow(10,dec.length))}
+function add(a,b){return red(a[0]*b[1]+b[0]*a[1],a[1]*b[1])}
+function neg(a){return[-a[0],a[1]]}
+function num(a){return a[0]/a[1]}
+function fmt(a){var n=Math.round(num(a)*100)/100;return String(n)}
+
+/* ---------- state (localStorage wrapped; in-memory fallback) ---------- */
+function blank(){return{startedAt:null,endedAt:null,answers:{},marked:{},visited:{},cur:0,submitted:false}}
+function load(){try{var r=localStorage.getItem(KEY);if(r)return JSON.parse(r)}catch(e){}return mem?JSON.parse(JSON.stringify(mem)):null}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){mem=JSON.parse(JSON.stringify(S))}}
+function wipe(){try{localStorage.removeItem(KEY)}catch(e){}mem=null}
+var S=load()||blank();
+
+/* ---------- helpers ---------- */
+function el(tag,attrs){var e=document.createElement(tag);attrs=attrs||{};for(var k in attrs){if(k==='text')e.textContent=attrs[k];else if(attrs[k]===true)e.setAttribute(k,'');else if(attrs[k]!==false&&attrs[k]!=null)e.setAttribute(k,attrs[k])}
+ for(var i=2;i<arguments.length;i++){var c=arguments[i];if(c==null||c===false)continue;e.appendChild(typeof c==='string'?document.createTextNode(c):c)}return e}
+function clear(n){while(n.firstChild)n.removeChild(n.firstChild);return n}
+function announce(t){var l=$('live');l.textContent='';setTimeout(function(){l.textContent=t},30)}
+function show(id){['intro','exam','result','review'].forEach(function(s){$(s).hidden=s!==id});
+ var h=$(id).querySelector('h1');if(h&&id!=='exam'){h.focus({preventScroll:true})}window.scrollTo(0,0)}
+function mmss(sec){sec=Math.max(0,sec);var h=Math.floor(sec/3600),m=Math.floor(sec%3600/60),s=sec%60;
+ return(h?h+':':'')+(h&&m<10?'0':'')+m+':'+(s<10?'0':'')+s}
+function dlgOpen(d){if(typeof d.showModal==='function'){if(!d.open)d.showModal()}else d.setAttribute('open','')}
+function dlgClose(d){if(typeof d.close==='function'){if(d.open)d.close()}else d.removeAttribute('open')}
+function anyDialog(){return $('dlgSubmit').hasAttribute('open')||$('dlgHelp').hasAttribute('open')}
+var TIER={1:'official source',2:'trusted study source',3:'other source'};
+
+/* ---------- scoring (pure) ---------- */
+function scoreAll(ans){
+ var tot={c:0,w:0,u:0,m:[0,1],x:[0,1]},subj={},secs={},per={};
+ SEC.forEach(function(s){var mc=F(s.marks_correct),ng=F(s.negative),bl=F(s.blank);
+  secs[s.id]=secs[s.id]||{name:s.name,c:0,w:0,u:0,m:[0,1],x:[0,1]};
+  s.qids.forEach(function(id){var q=QBY[id],a=ans[id],st,m,sb=q.subject||s.name;
+   subj[sb]=subj[sb]||{c:0,w:0,u:0,m:[0,1],x:[0,1]};
+   if(!a){st='u';m=bl}else if(a===q.answer){st='c';m=mc}else{st='w';m=neg(ng)}
+   [tot,subj[sb],secs[s.id]].forEach(function(t){t[st]++;t.m=add(t.m,m);t.x=add(t.x,mc)});
+   per[id]={st:st,m:m}})});
+ return{tot:tot,subj:subj,secs:secs,per:per}}
+
+/* ---------- timer: always computed from timestamps ---------- */
+var timerId=null,shown='',said={};
+function dur(){return M.duration_min*60000}
+function remain(){return dur()-(Date.now()-S.startedAt)}
+function tick(){if(!S.startedAt||S.submitted)return;var r=remain();if(r<=0){submit(true);return}
+ var s=Math.ceil(r/1000),t=mmss(s);if(t!==shown){shown=t;$('timer').textContent=t;$('timer').classList.toggle('low',s<=300)}
+ [600,300,60].forEach(function(k){if(s<=k&&!said[k]){said[k]=1;announce(k/60+(k===60?' minute':' minutes')+' remaining')}})}
+function startTimer(){stopTimer();tick();timerId=setInterval(tick,250)}
+function stopTimer(){if(timerId){clearInterval(timerId);timerId=null}}
+document.addEventListener('visibilitychange',tick);window.addEventListener('focus',tick);
+
+/* ---------- intro ---------- */
+function renderIntro(){
+ $('iExam').textContent=M.exam;$('iTitle').textContent=M.title;
+ var st=clear($('iStats'));[['Duration',M.duration_min+' min'],['Questions',Q.length],['Mode',OMR?'Paper + answer sheet':'On-screen test']].forEach(function(p){st.appendChild(el('div',{class:'stat'},el('span',{class:'muted small',text:p[0]}),el('b',{text:String(p[1])})))});
+ var ul=clear($('iList'));M.instructions.forEach(function(t){ul.appendChild(el('li',{text:t}))});
+ $('btnViewResult').hidden=!S.submitted;$('btnBegin').textContent=S.startedAt&&!S.submitted?'Resume test':'Begin test';
+ show('intro')}
+function begin(){if(S.submitted||!S.startedAt){S=blank();S.startedAt=Date.now()}save();enterExam()}
+function enterExam(){$('eTitle').textContent=M.title;show('exam');
+ if(OMR){setPane('paper');$('paneltabs').style.display=''}else{document.body.removeAttribute('data-pane');$('paneltabs').style.display='none'}
+ tabs();OMR?renderOMR():renderQ();startTimer()}
+
+/* ---------- on-screen test (CBT) ---------- */
+function tabs(){var nav=clear($('tabs')),cur=SECOF[ORDER[S.cur]];
+ SEC.forEach(function(s){var b=el('button',{class:'btn',type:'button','aria-current':s===cur?'true':false,text:s.name+' ('+s.qids.length+')'});
+  b.onclick=function(){S.cur=IDX[s.qids[0]];OMR?scrollToQ(s.qids[0]):renderQ()};nav.appendChild(b)});
+ nav.style.display=SEC.length>1?'':'none'}
+function setAns(id,lab){if(S.submitted)return;if(S.answers[id]===lab)delete S.answers[id];else S.answers[id]=lab;save()}
+function renderQ(){
+ var id=ORDER[S.cur],q=QBY[id],sec=SECOF[id];S.visited[id]=true;
+ var group=el('div',{class:'opts',role:'radiogroup','aria-label':'Options for question '+q.n});
+ q.options.forEach(function(o){
+  var b=el('button',{type:'button',class:'opt',role:'radio','aria-checked':S.answers[id]===o.label?'true':'false','data-l':o.label},
+   el('span',{class:'l',text:o.label}),el('span',{class:'tx'},el('span',{text:o.text}),o.alt&&showAlt()?el('span',{class:'al',lang:M.alt_lang||false,text:o.alt}):null));
+  b.onclick=function(){if(!S.submitted){S.answers[id]=o.label;save()}renderQ();var n=$('qpane').querySelector('.opt[aria-checked=true]');if(n)n.focus()};group.appendChild(b)});
+ var pane=clear($('qpane'));
+ pane.appendChild(el('div',{class:'qhead'},el('span',{text:'Question '+q.n+' of '+Q.length}),el('span',{text:sec.name})));
+ pane.appendChild(el('div',{class:'qtext',text:q.text}));
+ if(q.text_alt&&showAlt())pane.appendChild(el('div',{class:'alt',lang:M.alt_lang||false,text:q.text_alt}));
+ if(q.figure)pane.appendChild(el('img',{class:'fig',src:q.figure,alt:'Figure for question '+q.n}));
+ pane.appendChild(group);
+ var mk=!!S.marked[id],prev=el('button',{class:'btn',type:'button',text:'Previous'}),next=el('button',{class:'btn primary',type:'button',text:'Save & next'}),
+  cl=el('button',{class:'btn',type:'button',text:'Clear response'}),mb=el('button',{class:'btn'+(mk?' on':''),type:'button','aria-pressed':mk?'true':'false',text:mk?'Marked for review':'Mark for review'});
+ prev.disabled=S.cur===0;next.disabled=S.cur===Q.length-1;
+ prev.onclick=function(){go(-1)};next.onclick=function(){go(1)};cl.onclick=function(){delete S.answers[id];save();renderQ()};
+ mb.onclick=function(){if(S.marked[id])delete S.marked[id];else S.marked[id]=true;save();renderQ()};
+ pane.appendChild(el('div',{class:'ctrl'},el('div',{class:'row'},prev,cl,mb),next));
+ save();tabs();palette()}
+function showAlt(){return Q.some(function(q){return q.text_alt})}
+function go(d){var n=S.cur+d;if(n<0||n>=Q.length)return;S.cur=n;renderQ()}
+function pstate(id){var a=!!S.answers[id],m=!!S.marked[id],v=!!S.visited[id];
+ var sym=a&&m?'\u2713\u2691':a?'\u2713':m?'\u2691':v?'\u2013':'';
+ var txt=a&&m?'answered, marked for review':a?'answered':m?'not answered, marked for review':v?'not answered':'not visited';
+ return{cls:'pb'+(a?' an':'')+(m?' mk':'')+(!v&&!a&&!m?' nv':''),sym:sym,txt:txt}}
+function counts(){var a=0,m=0,nv=0,na=0;ORDER.forEach(function(id){if(S.answers[id])a++;else if(S.visited[id])na++;else nv++;if(S.marked[id])m++});return{a:a,m:m,nv:nv,na:na}}
+function palette(){
+ var p=clear($('palette')),c=counts(),g=el('div',{class:'grid'});
+ p.appendChild(el('h2',{text:'Question palette'}));
+ var cur=SECOF[ORDER[S.cur]];
+ (cur?cur.qids:ORDER).forEach(function(id){var st=pstate(id),q=QBY[id],
+  b=el('button',{type:'button',class:st.cls,'aria-label':'Question '+q.n+', '+st.txt,'aria-current':IDX[id]===S.cur?'true':false},String(q.n),st.sym?el('i',{text:st.sym,'aria-hidden':'true'}):null);
+  b.onclick=function(){S.cur=IDX[id];renderQ()};g.appendChild(b)});
+ p.appendChild(g);
+ var lg=el('div',{class:'legend'});
+ [['\u2713','Answered ('+c.a+')'],['\u2013','Not answered ('+c.na+')'],['','Not visited ('+c.nv+')'],['\u2691','Marked for review ('+c.m+') - round shape']].forEach(function(r){lg.appendChild(el('div',{},el('b',{text:r[0]||'\u25a1'}),r[1]))});
+ p.appendChild(lg)}
+
+/* ---------- OMR-style: paper + bubble sheet ---------- */
+function scrollToQ(id){var n=$('oq-'+id);if(n){n.scrollIntoView({block:'start'});setPane('paper')}}
+function setPane(p){document.body.setAttribute('data-pane',p);[].forEach.call($('paneltabs').children,function(b){b.classList.toggle('on',b.dataset.pane===p)})}
+function renderOMR(){
+ var pane=clear($('qpane'));
+ SEC.forEach(function(s){pane.appendChild(el('h2',{text:s.name}));
+  s.qids.forEach(function(id){var q=QBY[id];
+   var ol=el('ol');q.options.forEach(function(o){ol.appendChild(el('li',{},el('b',{text:'('+o.label+')'}),el('span',{style:'white-space:pre-wrap',text:o.text+(o.alt&&showAlt()?'  /  '+o.alt:'')})))});
+   pane.appendChild(el('article',{class:'oq',id:'oq-'+id},el('div',{class:'qhead'},el('span',{text:'Question '+q.n})),el('div',{class:'qtext',text:q.text}),
+    q.text_alt&&showAlt()?el('div',{class:'alt',lang:M.alt_lang||false,text:q.text_alt}):null,q.figure?el('img',{class:'fig',src:q.figure,alt:'Figure for question '+q.n}):null,ol))})});
+ var sh=clear($('palette'));sh.classList.add('sheet');
+ sh.appendChild(el('h2',{text:'Answer sheet'}));sh.appendChild(el('p',{class:'small muted',text:'Fill one bubble per question. Select a filled bubble again to erase it.'}));
+ var labels=[];Q.forEach(function(q){q.options.forEach(function(o){if(labels.indexOf(o.label)<0)labels.push(o.label)})});labels.sort();
+ Q.forEach(function(q){var row=el('div',{class:'r'});var nb=el('button',{type:'button',class:'n',text:String(q.n),'aria-label':'Go to question '+q.n});nb.onclick=function(){scrollToQ(q.id)};row.appendChild(nb);
+  var grp=el('div',{class:'row',role:'radiogroup','aria-label':'Answer for question '+q.n,style:'gap:6px'});
+  labels.forEach(function(l){var has=q.options.some(function(o){return o.label===l});if(!has)return;
+   var b=el('button',{type:'button',class:'bub',role:'radio','aria-checked':S.answers[q.id]===l?'true':'false','aria-label':'Question '+q.n+' option '+l,text:l});
+   b.onclick=function(){setAns(q.id,l);S.visited[q.id]=true;[].forEach.call(grp.children,function(x){x.setAttribute('aria-checked',S.answers[q.id]===x.textContent?'true':'false')});omrCount()};grp.appendChild(b)});
+  row.appendChild(grp);sh.appendChild(row)});
+ sh.appendChild(el('p',{class:'small muted',id:'omrCount'}));omrCount()}
+function omrCount(){var n=$('omrCount');if(n)n.textContent=counts().a+' of '+Q.length+' bubbled'}
+
+/* ---------- submit / result ---------- */
+function openSubmit(){var c=counts(),body=clear($('dsBody'));
+ body.appendChild(el('p',{text:'Answered '+c.a+' of '+Q.length+'. Not answered '+(Q.length-c.a)+(OMR?'':'. Marked for review '+c.m)+'.'}));
+ body.appendChild(el('p',{class:'muted',text:'Time left: '+mmss(Math.ceil(remain()/1000))+'. You cannot change answers after submitting.'}));dlgOpen($('dlgSubmit'))}
+function submit(auto){if(S.submitted)return;S.submitted=true;S.endedAt=Math.min(Date.now(),S.startedAt+dur());save();stopTimer();dlgClose($('dlgSubmit'));dlgClose($('dlgHelp'));
+ renderResult();announce(auto?'Time is up. The test was submitted automatically.':'Test submitted.')}
+function pct(c,w){return c+w?Math.round(100*c/(c+w))+'%':'-'}
+function renderResult(){
+ var R=scoreAll(S.answers),t=R.tot,used=Math.round((S.endedAt-S.startedAt)/1000);
+ $('rExam').textContent=M.title;var b=clear($('rBody'));
+ var stats=el('div',{class:'stats'});
+ [['Score',fmt(t.m)+' / '+fmt(t.x)],['Correct',t.c],['Wrong',t.w],['Unattempted',t.u],['Accuracy',pct(t.c,t.w)],['Time used',mmss(used)]].forEach(function(p){stats.appendChild(el('div',{class:'stat'},el('span',{class:'muted small',text:p[0]}),el('b',{text:String(p[1])})))});
+ b.appendChild(stats);
+ var tb=el('table',{},el('thead',{},el('tr',{},el('th',{text:'Subject'}),el('th',{text:'Correct'}),el('th',{text:'Wrong'}),el('th',{text:'Unattempted'}),el('th',{text:'Marks'}),el('th',{text:'Accuracy'}))));
+ var tbd=el('tbody');Object.keys(R.subj).forEach(function(k){var s=R.subj[k],a=s.c+s.w?Math.round(100*s.c/(s.c+s.w)):0;
+  tbd.appendChild(el('tr',{},el('td',{text:k}),el('td',{text:String(s.c)}),el('td',{text:String(s.w)}),el('td',{text:String(s.u)}),el('td',{text:fmt(s.m)+' / '+fmt(s.x)}),
+   el('td',{},el('span',{class:'meter','aria-hidden':'true'},el('i',{style:'width:'+a+'%'})),pct(s.c,s.w))))});
+ tb.appendChild(tbd);b.appendChild(el('div',{style:'overflow-x:auto'},tb));
+ var act=el('div',{class:'row',style:'margin-top:20px'}),rv=el('button',{class:'btn primary',type:'button',text:'Review answers'}),dl=el('button',{class:'btn',type:'button',text:'Download results (JSON)'}),rt=el('button',{class:'btn',type:'button',text:'Retake'});
+ rv.onclick=function(){renderReview('all')};dl.onclick=function(){download(R)};rt.onclick=function(){if(confirm('Start a fresh attempt? This clears the saved attempt in this browser.')){wipe();S=blank();renderIntro()}};
+ act.appendChild(rv);act.appendChild(dl);act.appendChild(rt);b.appendChild(act);show('result')}
+function download(R){try{var out={test:M.title,exam:M.exam,generated:M.generated,score:fmt(R.tot.m),max:fmt(R.tot.x),correct:R.tot.c,wrong:R.tot.w,unattempted:R.tot.u,
+  answers:S.answers,questions:ORDER.map(function(id){return{id:id,n:QBY[id].n,yours:S.answers[id]||null,correct:QBY[id].answer,status:R.per[id].st}})};
+ var a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(out,null,2)],{type:'application/json'}));a.download='mock-result.json';document.body.appendChild(a);a.click();document.body.removeChild(a)}catch(e){announce('Download is not available in this browser')}}
+
+/* ---------- answer review (labels and sources revealed only here) ---------- */
+function renderReview(filter){
+ var R=scoreAll(S.answers),f=clear($('vFilters'));
+ [['all','All'],['c','Correct'],['w','Wrong'],['u','Unattempted']].forEach(function(p){var n=p[0]==='all'?Q.length:R.tot[p[0]];
+  var b=el('button',{class:'btn'+(filter===p[0]?' on':''),type:'button','aria-pressed':filter===p[0]?'true':'false',text:p[1]+' ('+n+')'});b.onclick=function(){renderReview(p[0])};f.appendChild(b)});
+ var body=clear($('vBody'));
+ Q.forEach(function(q){var r=R.per[q.id];if(filter!=='all'&&r.st!==filter)return;var yours=S.answers[q.id];
+  var src=q.source&&q.source.url?el('a',{href:q.source.url,target:'_blank',rel:'noopener noreferrer',text:'source ('+(TIER[q.source.tier]||'source')+')'}):null;
+  var card=el('article',{class:'card rv'},el('div',{class:'qhead'},el('span',{text:'Q'+q.n+' \u00b7 '+(q.subject||SECOF[q.id].name)}),
+   el('span',{},el('span',{class:'tag',text:q.label==='PYQ'?'Previous-year question'+(q.year?' '+q.year:''):'Expected question'}),' ',src)),
+   el('div',{class:'qtext',text:q.text}));
+  if(q.text_alt)card.appendChild(el('div',{class:'alt',lang:M.alt_lang||false,text:q.text_alt}));
+  var g=el('div',{class:'opts'});q.options.forEach(function(o){var cor=o.label===q.answer,mine=o.label===yours;
+   g.appendChild(el('div',{class:'opt'+(cor?' cor':'')+(mine?' mine':'')+(mine&&!cor?' wr':'')},el('span',{class:'l',text:o.label}),el('span',{class:'tx',text:o.text}),
+    cor||mine?el('span',{class:'mark '+(cor?'cor':'wr'),text:(cor?'\u2713 Correct answer':'')+(cor&&mine?' \u00b7 ':'')+(mine?'Your answer':'')}):null))});
+  card.appendChild(g);
+  card.appendChild(el('p',{class:'small muted',text:(r.st==='c'?'Correct':r.st==='w'?'Wrong':'Unattempted')+' \u00b7 marks '+fmt(r.m)}));
+  if(q.explanation)card.appendChild(el('div',{class:'expl',text:q.explanation}));
+  body.appendChild(card)});
+ show('review')}
+
+/* ---------- wiring ---------- */
+$('btnBegin').onclick=begin;$('btnViewResult').onclick=function(){renderResult()};
+$('btnSubmit').onclick=openSubmit;$('dsNo').onclick=function(){dlgClose($('dlgSubmit'))};$('dsYes').onclick=function(){submit(false)};
+$('btnHelp').onclick=function(){dlgOpen($('dlgHelp'))};$('dhOk').onclick=function(){dlgClose($('dlgHelp'))};$('btnBack').onclick=function(){renderResult()};
+[].forEach.call($('paneltabs').children,function(b){b.onclick=function(){setPane(b.dataset.pane)}});
+['dlgSubmit','dlgHelp'].forEach(function(id){$(id).addEventListener('cancel',function(e){e.preventDefault();dlgClose($(id))})});
+document.addEventListener('keydown',function(e){
+ if(e.key==='Escape'){dlgClose($('dlgSubmit'));dlgClose($('dlgHelp'));return}
+ if(e.ctrlKey||e.metaKey||e.altKey||$('exam').hidden||S.submitted||OMR||anyDialog())return;
+ var t=e.target&&e.target.tagName;if(t==='INPUT'||t==='TEXTAREA'||t==='SELECT')return;
+ var k=e.key,id=ORDER[S.cur],q=QBY[id];
+ if(k==='ArrowRight'||k==='n'||k==='N'){e.preventDefault();go(1)}else if(k==='ArrowLeft'||k==='p'||k==='P'){e.preventDefault();go(-1)}
+ else if(k==='m'||k==='M'){if(S.marked[id])delete S.marked[id];else S.marked[id]=true;save();renderQ()}
+ else if(k==='c'||k==='C'){delete S.answers[id];save();renderQ()}
+ else if(k==='?'){dlgOpen($('dlgHelp'))}
+ else{var l=/^[1-5]$/.test(k)?'ABCDE'[+k-1]:/^[a-eA-E]$/.test(k)?k.toUpperCase():null;
+  if(l&&q.options.some(function(o){return o.label===l})){S.answers[id]=l;save();renderQ()}}});
+
+/* ---------- boot ---------- */
+if(S.submitted){renderIntro()}
+else if(S.startedAt){if(remain()<=0){S.submitted=true;S.endedAt=S.startedAt+dur();save();renderResult()}else enterExam()}
+else renderIntro();
+})();
+</script>
+</body>
+</html>
