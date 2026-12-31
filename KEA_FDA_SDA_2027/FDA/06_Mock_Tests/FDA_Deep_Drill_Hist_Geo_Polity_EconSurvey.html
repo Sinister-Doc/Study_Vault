@@ -1,0 +1,338 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>KEA FDA — Deep Textbook Drill (KA/IN History, World Geo, Polity &amp; Econ Survey)</title>
+<!-- Built by examkit.py build-mock from assets/mock_template.html. Single file, fully offline: no CDN, fonts or external assets. -->
+<style>
+:root{--bg:#fafaf8;--surface:#fff;--text:#1d1d20;--muted:#66666e;--line:#e2e2de;--accent:#3a5bd9;--on-accent:#fff;--ok:#2b7a4b;--bad:#b0352d;--warn:#855f00;--r:10px;
+--font:system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans","Noto Sans Kannada","Helvetica Neue",Arial,sans-serif;--mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+@media (prefers-color-scheme:dark){:root{--bg:#131316;--surface:#1c1c20;--text:#ececf0;--muted:#a0a0aa;--line:#2f2f36;--accent:#8ea6ff;--on-accent:#10131f;--ok:#74d09c;--bad:#ff8f86;--warn:#e3c765}}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.55 var(--font)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.skip{position:absolute;left:-999px}.skip:focus{left:8px;top:8px;background:var(--surface);padding:8px 12px;z-index:9}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+[hidden]{display:none!important}
+h1,h2,h3{line-height:1.25;margin:0 0 .5em}h1{font-size:1.6rem}h2{font-size:1.2rem}h3{font-size:1rem}
+.wrap{max-width:1100px;margin:0 auto;padding:24px 20px 60px}
+.muted{color:var(--muted)}.small{font-size:.875rem}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:20px}
+.btn{font:inherit;color:var(--text);background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:8px 16px;cursor:pointer;min-height:40px}
+.btn:hover{border-color:var(--accent)}.btn[disabled]{opacity:.45;cursor:not-allowed}
+.btn.primary{background:var(--accent);color:var(--on-accent);border-color:var(--accent);font-weight:600}
+.btn.on{border-color:var(--accent);box-shadow:inset 0 0 0 1px var(--accent)}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.bar{position:sticky;top:0;z-index:5;display:flex;gap:16px;align-items:center;justify-content:space-between;background:var(--bg);border-bottom:1px solid var(--line);padding:10px 20px}
+.bar .t{font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.timer{font:600 1.25rem var(--mono);padding:4px 12px;border:1px solid var(--line);border-radius:8px;background:var(--surface);min-width:96px;text-align:center}
+.timer.low{border-color:var(--bad);color:var(--bad)}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:16px 0}
+.tabs .btn[aria-current=true]{background:var(--accent);color:var(--on-accent);border-color:var(--accent)}
+.exam-main{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:24px;align-items:start}
+.qhead{display:flex;justify-content:space-between;gap:12px;color:var(--muted);font-size:.9rem;margin-bottom:12px}
+.qtext{white-space:pre-wrap;font-size:1.08rem}.alt{white-space:pre-wrap;margin-top:10px;padding-top:10px;border-top:1px dashed var(--line);color:var(--muted)}
+.fig{max-width:100%;height:auto;margin:12px 0;border:1px solid var(--line);border-radius:8px;background:#fff}
+.opts{display:grid;gap:10px;margin:18px 0}
+.opt{display:flex;gap:12px;align-items:flex-start;text-align:left;width:100%;font:inherit;color:var(--text);background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:12px 14px;cursor:pointer}
+.opt:hover{border-color:var(--accent)}.opt[aria-checked=true]{border-color:var(--accent);box-shadow:inset 0 0 0 2px var(--accent)}
+.opt .l{flex:none;width:28px;height:28px;border-radius:50%;border:1.5px solid var(--muted);display:grid;place-items:center;font-weight:600;font-size:.85rem}
+.opt[aria-checked=true] .l{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
+.opt span.tx{white-space:pre-wrap}.opt .al{display:block;color:var(--muted)}
+.ctrl{display:flex;gap:10px;flex-wrap:wrap;justify-content:space-between;margin-top:8px}
+.side{position:sticky;top:76px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(46px,1fr));gap:8px;margin:12px 0}
+.pb{position:relative;font:inherit;font-weight:600;height:44px;border:1.5px solid var(--muted);background:var(--surface);color:var(--text);border-radius:6px;cursor:pointer}
+.pb.nv{border-style:dashed}.pb.mk{border-radius:50%}
+.pb.an{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
+.pb[aria-current=true]{outline:3px solid var(--text);outline-offset:2px}
+.pb i{position:absolute;right:-5px;top:-8px;font:normal .75rem/1 var(--font);background:var(--surface);color:var(--text);border:1px solid var(--line);border-radius:9px;padding:2px 4px}
+.legend{display:grid;gap:4px;font-size:.85rem;color:var(--muted)}.legend b{display:inline-block;min-width:36px;color:var(--text)}
+.sheet .r{display:flex;gap:8px;align-items:center;padding:4px 0;border-bottom:1px solid var(--line)}
+.sheet .n{width:34px;text-align:right;font:600 .85rem var(--mono);color:var(--muted);background:none;border:0;cursor:pointer}
+.bub{width:30px;height:30px;border-radius:50%;border:2px solid var(--muted);background:transparent;color:var(--muted);font:600 .75rem var(--font);cursor:pointer;padding:0}
+.bub[aria-checked=true]{background:var(--text);border-color:var(--text);color:var(--bg)}
+.oq{padding:16px 0;border-bottom:1px solid var(--line)}.oq ol{list-style:none;padding:0;margin:10px 0 0;display:grid;gap:4px}
+.oq li b{display:inline-block;width:26px}
+.paneltabs{display:none}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:12px;margin:16px 0}
+.stat{border:1px solid var(--line);border-radius:var(--r);padding:12px;background:var(--surface)}.stat b{display:block;font-size:1.5rem}
+table{border-collapse:collapse;width:100%}th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);font-size:.92rem}
+.meter{display:inline-block;width:90px;height:8px;background:var(--line);border-radius:4px;vertical-align:middle;margin-right:8px}.meter i{display:block;height:100%;background:var(--accent);border-radius:4px}
+.tag{display:inline-block;font-size:.75rem;border:1px solid var(--line);border-radius:999px;padding:1px 9px;color:var(--muted)}
+.rv{margin:14px 0}.rv .opt{cursor:default}.rv .opt:hover{border-color:var(--line)}
+.rv .opt.cor{border-color:var(--ok);box-shadow:inset 0 0 0 1px var(--ok)}.rv .opt.mine.wr{border-color:var(--bad);box-shadow:inset 0 0 0 1px var(--bad)}
+.mark{margin-left:auto;font-size:.8rem;font-weight:600;white-space:nowrap}.mark.cor{color:var(--ok)}.mark.wr{color:var(--bad)}
+.expl{border-left:3px solid var(--accent);padding:6px 12px;margin-top:10px;color:var(--text);background:var(--bg)}
+dialog{border:1px solid var(--line);border-radius:var(--r);padding:22px;background:var(--surface);color:var(--text);max-width:460px;width:calc(100% - 32px)}
+dialog::backdrop{background:rgba(0,0,0,.45)}kbd{font:600 .8rem var(--mono);border:1px solid var(--line);border-bottom-width:2px;border-radius:4px;padding:0 6px;background:var(--bg)}
+@media (max-width:860px){.exam-main{grid-template-columns:1fr}.side{position:static}.paneltabs{display:flex;gap:8px;margin-bottom:12px}
+body[data-pane=sheet] #qpane{display:none}body[data-pane=paper] #palette{display:none}.bar{padding:8px 12px}.wrap{padding:16px 12px 48px}}
+@media (prefers-reduced-motion:no-preference){.btn,.opt,.pb{transition:border-color .12s,box-shadow .12s}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div id="live" class="sr" aria-live="polite"></div>
+
+<section id="intro" class="wrap" hidden>
+  <p class="muted small" id="iExam"></p>
+  <h1 id="iTitle" tabindex="-1"></h1>
+  <div class="card">
+    <div class="stats" id="iStats"></div>
+    <h2>Instructions</h2>
+    <ul id="iList"></ul>
+    <p class="small muted">Keyboard (on-screen test): <kbd>A</kbd>-<kbd>E</kbd> or <kbd>1</kbd>-<kbd>5</kbd> choose &middot; <kbd>N</kbd>/<kbd>&rarr;</kbd> next &middot; <kbd>P</kbd>/<kbd>&larr;</kbd> previous &middot; <kbd>M</kbd> mark for review &middot; <kbd>C</kbd> clear &middot; <kbd>?</kbd> help. Your progress is saved in this browser; the timer keeps running if you refresh.</p>
+    <div class="row"><button class="btn primary" id="btnBegin">Begin test</button><button class="btn" id="btnViewResult" hidden>View last result</button></div>
+  </div>
+</section>
+
+<section id="exam" hidden>
+  <header class="bar"><div class="t" id="eTitle"></div>
+    <div class="row"><div class="timer" id="timer" role="timer" aria-label="Time remaining">--:--</div><button class="btn" id="btnHelp" aria-label="Keyboard shortcuts">?</button><button class="btn primary" id="btnSubmit">Submit</button></div></header>
+  <div class="wrap" style="padding-top:0">
+    <nav class="tabs" id="tabs" aria-label="Sections"></nav>
+    <div class="paneltabs" id="paneltabs"><button class="btn on" data-pane="paper">Question paper</button><button class="btn" data-pane="sheet">Answer sheet</button></div>
+    <main id="main" class="exam-main">
+      <div id="qpane" class="card" tabindex="-1"></div>
+      <aside id="palette" class="side card" aria-label="Question palette"></aside>
+    </main>
+  </div>
+</section>
+
+<section id="result" class="wrap" hidden>
+  <p class="muted small" id="rExam"></p>
+  <h1 tabindex="-1" id="rTitle">Result</h1>
+  <div id="rBody"></div>
+</section>
+
+<section id="review" class="wrap" hidden>
+  <div class="row" style="justify-content:space-between"><h1 tabindex="-1" id="vTitle">Answer review</h1><button class="btn" id="btnBack">Back to result</button></div>
+  <div class="row" id="vFilters" role="group" aria-label="Filter questions"></div>
+  <div id="vBody"></div>
+</section>
+
+<dialog id="dlgSubmit" aria-labelledby="dsT"><h2 id="dsT">Submit the test?</h2><div id="dsBody"></div>
+  <div class="row" style="justify-content:flex-end;margin-top:16px"><button class="btn" id="dsNo">Go back</button><button class="btn primary" id="dsYes">Submit test</button></div></dialog>
+<dialog id="dlgHelp" aria-labelledby="dhT"><h2 id="dhT">Keyboard shortcuts</h2>
+  <p><kbd>A</kbd>-<kbd>E</kbd> / <kbd>1</kbd>-<kbd>5</kbd> choose option<br><kbd>N</kbd> or <kbd>&rarr;</kbd> next question<br><kbd>P</kbd> or <kbd>&larr;</kbd> previous<br><kbd>M</kbd> mark for review<br><kbd>C</kbd> clear response<br><kbd>?</kbd> this help &middot; <kbd>Esc</kbd> close</p>
+  <div class="row" style="justify-content:flex-end"><button class="btn primary" id="dhOk">Close</button></div></dialog>
+
+<script>
+(function(){
+'use strict';
+var DATA={"meta": {"id": "01e0fa92bb85", "title": "KEA FDA — Deep Textbook Drill (KA/IN History, World Geo, Polity & Econ Survey)", "exam": "KEA FDA & Equivalent Group-C Posts 2026-27 (Degree Level)", "kind": "subject", "paper": null, "subject": "General Knowledge", "version": 1, "mode": "omr-style", "duration_min": 45, "generated": "2026-12-30", "instructions": ["Duration: 45 minutes. Questions: 40.", "General Knowledge: 40 question(s) - +1 per correct answer; -1/4 per wrong answer; multiple marks: wrong", "Pattern, marking and duration follow the official notification recorded in the exam config.", "Whether a question is a previous-year question or an expected question is shown only in the review after submission."], "alt_lang": "kn"}, "sections": [{"id": "S1", "name": "General Knowledge", "subject": "General Knowledge", "marks_correct": "1", "negative": "1/4", "blank": "0", "multiple": "wrong", "qids": ["DD-FDA-006", "DD-FDA-004", "DD-FDA-029", "DD-FDA-011", "DD-FDA-038", "DD-FDA-005", "DD-FDA-027", "DD-FDA-031", "DD-FDA-014", "DD-FDA-001", "DD-FDA-028", "DD-FDA-030", "DD-FDA-009", "DD-FDA-036", "DD-FDA-024", "DD-FDA-022", "DD-FDA-007", "DD-FDA-034", "DD-FDA-002", "DD-FDA-008", "DD-FDA-023", "DD-FDA-021", "DD-FDA-037", "DD-FDA-018", "DD-FDA-010", "DD-FDA-035", "DD-FDA-020", "DD-FDA-003", "DD-FDA-026", "DD-FDA-025", "DD-FDA-040", "DD-FDA-019", "DD-FDA-015", "DD-FDA-032", "DD-FDA-017", "DD-FDA-039", "DD-FDA-012", "DD-FDA-013", "DD-FDA-033", "DD-FDA-016"]}], "questions": [{"id": "DD-FDA-006", "subject": "General Knowledge", "text": "Consider the following statements regarding the Isuru uprising (September 1942) during the Quit India movement:\n(a) Isuru in Shivamogga district declared itself 'Swatantra Halli'.\n(b) Five villagers including K. Gurappa and Jeenahalli Mallappa were hanged in March 1943.\nWhich of the statements given above is/are correct?", "options": [{"label": "A", "text": "(a) only"}, {"label": "B", "text": "(b) only"}, {"label": "C", "text": "Both (a) and (b)"}, {"label": "D", "text": "Neither (a) nor (b)"}], "answer": "C", "explanation": "Both statements are verified: the 5 Isuru martyrs hanged in March 1943 were K. Gurappa, Jeenahalli Mallappa, Badakalli Halappa, Goudru Shankarappa, and Suryanarayanachari.", "label": "expected", "year": 2026, "paper": "P1", "qno": 6, "syllabus_id": "P1-1.6", "source": {"url": "https://textbooks.karnataka.gov.in/", "tier": 1}, "n": 1, "section": "S1"}, {"id": "DD-FDA-004", "subject": "General Knowledge", "text": "Statement-I: Madara Chennaiah's primary ankita nama (pen name) in Vachana literature is 'Nijaatmaraama Raamana'.\nStatement-II: Onake Obavva, heroine of Chitradurga, was the wife of guard Kahale Mudda Hanuma.\nWhich option is correct?", "options": [{"label": "A", "text": "Both Statement-I and Statement-II are correct"}, {"label": "B", "text": "Both are incorrect"}, {"label": "C", "text": "Only Statement-I is correct"}, {"label": "D", "text": "Only Statement-II is correct"}], "answer": "A", "explanation": "Both statements are verified: Madara Chennaiah's primary ankita is 'Nijaatmaraama Raamana' (variant: Chennarama), and Onake Obavva's husband was Kahale Mudda Hanuma.", "label": "expected", "year": 2026, "paper": "P1", "qno": 4, "syllabus_id": "P1-1.9", "source": {"url": "https://textbooks.karnataka.gov.in/", "tier": 1}, "n": 2, "section": "S1"}, {"id": "DD-FDA-029", "subject": "General Knowledge", "text": "Match the landmark 2026 Supreme Court judgments with their holdings/issues:\n(a) Dr. Jaya Thakur (2026 INSC 97) — (i) Aadhaar not conclusive proof of citizenship (Bihar SIR)\n(b) Harish Rana (2026 INSC 222) — (ii) Menstrual health under Article 21\n(c) ADR v. ECI (2026 INSC 564) — (iii) Passive euthanasia / withdrawal of life support\n(d) Pooja Ramesh Singh (2026 INSC 668) — (iv) AI-generated fake judicial citations", "options": [{"label": "A", "text": "(a)-(ii), (b)-(iii), (c)-(i), (d)-(iv)"}, {"label": "B", "text": "(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)"}, {"label": "C", "text": "(a)-(iii), (b)-(ii), (c)-(i), (d)-(iv)"}, {"label": "D", "text": "(a)-(ii), (b)-(i), (c)-(iii), (d)-(iv)"}], "answer": "A", "explanation": "Exact 2026 SC citations: Jaya Thakur = menstrual health Art. 21; Harish Rana = passive euthanasia; ADR v. ECI = Bihar SIR / Aadhaar; Pooja Ramesh Singh = fake AI citations.", "label": "expected", "year": 2026, "paper": "P1", "qno": 29, "syllabus_id": "P1-1.7", "source": {"url": "https://www.sci.gov.in/", "tier": 1}, "n": 3, "section": "S1"}, {"id": "DD-FDA-011", "subject": "General Knowledge", "text": "Which of the following is NOT correctly paired regarding Deccan / Vijayapura monuments?", "options": [{"label": "A", "text": "Jami Masjid, Vijayapura — Ali Adil Shah I"}, {"label": "B", "text": "Ibrahim Roza — Ibrahim Adil Shah II"}, {"label": "C", "text": "Navarasapura — Ibrahim Adil Shah II"}, {"label": "D", "text": "Barid Shahi Bidar founder — Qasim Barid taking title 'Shah' in 1489"}], "answer": "D", "explanation": "Qasim Barid I held de facto power from 1489/1492, while Ali Barid I was the first ruler of Bidar to assume the royal title 'Shah'.", "label": "expected", "year": 2026, "paper": "P1", "qno": 11, "syllabus_id": "P1-1.6", "source": {"url": "https://vijayapura.nic.in/", "tier": 1}, "n": 4, "section": "S1"}, {"id": "DD-FDA-038", "subject": "General Knowledge", "text": "What are the four GST 2.0 rate slabs active in India as of 2026, and which old slab was abolished?", "options": [{"label": "A", "text": "0%, 5%, 12%, 28% (18% abolished)"}, {"label": "B", "text": "0%, 5%, 18%, 40% (12% abolished)"}, {"label": "C", "text": "0%, 3%, 15%, 30% (28% abolished)"}, {"label": "D", "text": "5%, 12%, 18%, 28% (none abolished)"}], "answer": "B", "explanation": "GST 2.0 consolidated into 0%, 5%, 18%, and 40% (sin/luxury), abolishing the 12% slab and shrinking the old 28% slab.", "label": "expected", "year": 2026, "paper": "P1", "qno": 38, "syllabus_id": "P1-1.11", "source": {"url": "https://www.pib.gov.in/", "tier": 1}, "n": 5, "section": "S1"}, {"id": "DD-FDA-005", "subject": "General Knowledge", "text": "Match the following Karnataka Ashokan Edict / archaeological sites with their district:\n(a) Sannati & Kanaganahalli — (i) Koppal\n(b) Maski — (ii) Chitradurga\n(c) Brahmagiri — (iii) Kalaburagi\n(d) Gavimath & Palkigundu — (iv) Raichur", "options": [{"label": "A", "text": "(a)-(iii), (b)-(iv), (c)-(ii), (d)-(i)"}, {"label": "B", "text": "(a)-(iv), (b)-(iii), (c)-(ii), (d)-(i)"}, {"label": "C", "text": "(a)-(iii), (b)-(ii), (c)-(iv), (d)-(i)"}, {"label": "D", "text": "(a)-(i), (b)-(iv), (c)-(ii), (d)-(iii)"}], "answer": "A", "explanation": "Sannati & Kanaganahalli are in Kalaburagi (Chitapur taluk), Maski in Raichur (1915), Brahmagiri in Chitradurga (Rice, 1891), and Gavimath/Palkigundu in Koppal.", "label": "expected", "year": 2026, "paper": "P1", "qno": 5, "syllabus_id": "P1-1.6", "source": {"url": "https://raichur.nic.in/", "tier": 1}, "n": 6, "section": "S1"}, {"id": "DD-FDA-027", "subject": "General Knowledge", "text": "Consider the following statements about Karnataka's Sakala Services (Amendment) Act, 2026 (passed Aug 2026) and RTI Act 2005:\n(a) Under Sakala's original Sec. 9, baseline delay compensation is ₹20/day up to ₹500.\n(b) The 2026 Sakala Amendment added up to ₹1,500 penalties for officials AND a ₹1,500 deterrent fine for false/malicious complaints.\n(c) Under RTI Act 2005 Sec. 20, penalty is ₹250/day up to ₹25,000.\nHow many statements are correct?", "options": [{"label": "A", "text": "Only one"}, {"label": "B", "text": "Only two"}, {"label": "C", "text": "All three"}, {"label": "D", "text": "None"}], "answer": "C", "explanation": "All three statutory penalty figures are verified as of Dec 2026.", "label": "expected", "year": 2026, "paper": "P1", "qno": 27, "syllabus_id": "P1-1.13", "source": {"url": "https://cic.gov.in/", "tier": 1}, "n": 7, "section": "S1"}, {"id": "DD-FDA-031", "subject": "General Knowledge", "text": "According to the official RBI MPC decision (2–4 December 2026), which set of policy rates is accurate?", "options": [{"label": "A", "text": "Repo 5.50%, SDF 5.25%, CRR 4.00%, Stance: Accommodative"}, {"label": "B", "text": "Repo 6.00%, SDF 5.75%, MSF/Bank Rate 6.25%, CRR 3.00%, SLR 18.00%, Stance: Calibrated Tightening"}, {"label": "C", "text": "Repo 6.50%, SDF 6.25%, CRR 4.50%, Stance: Neutral"}, {"label": "D", "text": "Repo 5.75%, SDF 5.50%, CRR 3.50%, Stance: Withdrawal of Accommodation"}], "answer": "B", "explanation": "Verified directly on rbi.org.in for 2–4 Dec 2026 MPC: Repo raised +50 bps (5.50% -> 6.00%), SDF 5.75%, MSF/Bank Rate 6.25%, CRR 3.00% (90% daily minimum eff. 1 Dec 2026), SLR 18.00%.", "label": "expected", "year": 2026, "paper": "P1", "qno": 31, "syllabus_id": "P1-1.11", "source": {"url": "https://www.rbi.org.in/", "tier": 1}, "n": 8, "section": "S1"}, {"id": "DD-FDA-014", "subject": "General Knowledge", "text": "Which of the following ocean currents shown on the World Geography map are COLD currents?\n(a) Humboldt / Peru Current (Pin C1)\n(b) Benguela Current (Pin C2)\n(c) Kuroshio Current (Pin W2)\n(d) Labrador Current (Pin C3)", "options": [{"label": "A", "text": "(a), (b) and (d) only"}, {"label": "B", "text": "(a) and (c) only"}, {"label": "C", "text": "(b), (c) and (d) only"}, {"label": "D", "text": "(a), (b), (c) and (d)"}], "answer": "A", "explanation": "Humboldt (C1), Benguela (C2), and Labrador (C3) are cold currents (blue pins). Kuroshio (W2) and Gulf Stream (W1) are warm currents (red pins).", "label": "expected", "year": 2026, "paper": "P1", "qno": 14, "syllabus_id": "P1-1.3", "source": {"url": "https://www.noaa.gov/", "tier": 1}, "n": 9, "section": "S1"}, {"id": "DD-FDA-001", "subject": "General Knowledge", "text": "Consider the following statements about the Kadambas and Western Gangas:\n(a) The Halmidi inscription (c. 450 CE) was issued during the reign of Kadamba King Kakusthavarma.\n(b) The Talagunda pillar inscription was composed by poet Kubja.\n(c) The monolithic Gommateshwara statue at Shravanabelagola was consecrated in 981 CE by Chavundaraya under Rachamalla IV.\nHow many of the above statements are correct?", "options": [{"label": "A", "text": "Only one"}, {"label": "B", "text": "Only two"}, {"label": "C", "text": "All three"}, {"label": "D", "text": "None"}], "answer": "C", "explanation": "All three statements are textbook-verified (Suryanath U. Kamath; Epigraphia Carnatica): Halmidi c. 450 CE (Kakusthavarma), Talagunda (Kubja), and Gommateshwara 981 CE (Chavundaraya, Ganga King Rachamalla IV).", "label": "expected", "year": 2026, "paper": "P1", "qno": 1, "syllabus_id": "P1-1.6", "source": {"url": "https://textbooks.karnataka.gov.in/", "tier": 1}, "n": 10, "section": "S1"}, {"id": "DD-FDA-028", "subject": "General Knowledge", "text": "Which report of the 2nd Administrative Reforms Commission (constituted 31 Aug 2005, Veerappa Moily) recommended repealing Articles 310 and 311 in favour of an Article 309 statute?", "options": [{"label": "A", "text": "1st Report — Right to Information"}, {"label": "B", "text": "4th Report — Ethics in Governance"}, {"label": "C", "text": "6th Report — Local Governance"}, {"label": "D", "text": "12th Report — Citizen Centric Administration"}], "answer": "B", "explanation": "The 4th Report (Ethics in Governance, Jan/Feb 2007) recommended repealing Articles 310 & 311 and enacting a comprehensive civil-service law under Art. 309.", "label": "expected", "year": 2026, "paper": "P1", "qno": 28, "syllabus_id": "P1-1.7", "source": {"url": "https://darpg.gov.in/", "tier": 1}, "n": 11, "section": "S1"}, {"id": "DD-FDA-030", "subject": "General Knowledge", "text": "Distinguish correctly between Karnataka Act No. 36 of 2025 and Union Act No. 36 of 2025:", "options": [{"label": "A", "text": "Both refer to the same panchayat law"}, {"label": "B", "text": "Karnataka Act 36/2025 = Greater Bengaluru Governance Act (2024); Union Act 36/2025 = VB–G RAM G Act (2025)"}, {"label": "C", "text": "Karnataka Act 36/2025 = Land Reforms Act; Union Act 36/2025 = DPDP Act"}, {"label": "D", "text": "Karnataka Act 36/2025 = Sakala Amend Act; Union Act 36/2025 = GST 2.0"}], "answer": "B", "explanation": "Clean disambiguation: GBGA 2024 is Karnataka Act No. 36 of 2025 (5 corporations / 369 wards); VB–G RAM G Act 2025 is Parliament's Union Act No. 36 of 2025 (125 days/yr rural wage guarantee).", "label": "expected", "year": 2026, "paper": "P1", "qno": 30, "syllabus_id": "P1-1.12", "source": {"url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2350162&lang=1&reg=1", "tier": 1}, "n": 12, "section": "S1"}, {"id": "DD-FDA-009", "subject": "General Knowledge", "text": "With reference to Karnataka Land Reforms, consider:\n(a) Form 7A occupancy-right applications are governed by Section 77A (inserted w.e.f. 1 Nov 1998).\n(b) The 2020 Amendment (Act 56 of 2020) omitted Sections 79A, 79B, and 79C and doubled Section 63 land ceilings.\n(c) The Madhusudan R. Naik Commission submitted its fresh socio-economic survey report on 27 May 2026 (~1.66 crore households).\nHow many statements are correct?", "options": [{"label": "A", "text": "Only one"}, {"label": "B", "text": "Only two"}, {"label": "C", "text": "All three"}, {"label": "D", "text": "None"}], "answer": "C", "explanation": "All three statements are verified (Indian Kanoon, PRS India, The Hindu): Form 7A = Sec. 77A (not Sec. 77), Act 56 of 2020 repealed 79A/B/C, and Naik Commission reported 27 May 2026.", "label": "expected", "year": 2026, "paper": "P1", "qno": 9, "syllabus_id": "P1-1.10", "source": {"url": "https://prsindia.org/", "tier": 1}, "n": 13, "section": "S1"}, {"id": "DD-FDA-036", "subject": "General Knowledge", "text": "Compare Karnataka's two Regional Imbalance Committees correctly:", "options": [{"label": "A", "text": "Nanjundappa (2002): 114/175 backward taluks; Prof. M. Govinda Rao (submitted 31 Jan 2026): 172/236 backward taluks"}, {"label": "B", "text": "Nanjundappa (2002): 172/236; Govinda Rao (2026): 114/175"}, {"label": "C", "text": "Both recommended 114 backward taluks"}, {"label": "D", "text": "Govinda Rao Committee dealt with Cauvery waters"}], "answer": "A", "explanation": "Dr. D. M. Nanjundappa Committee (2002) classified 114 of 175 taluks as backward (39/40/35); Prof. M. Govinda Rao Committee (31 Jan 2026) classified 172 of 236 taluks as backward (93 Most, 36 More, 43 Backward, 64 Developed).", "label": "expected", "year": 2026, "paper": "P1", "qno": 36, "syllabus_id": "P1-1.11", "source": {"url": "https://www.thehindu.com/news/national/karnataka/", "tier": 1}, "n": 14, "section": "S1"}, {"id": "DD-FDA-024", "subject": "General Knowledge", "text": "Consider the following statements about the Constitution (106th) & (107th) Amendment Acts:\n(a) The 106th Amendment Act (2023, Women's Reservation) was notified in force on 16 April 2026.\n(b) The 107th Amendment Act (2026, assent 12 Dec 2026) sets Lok Sabha ceiling at 850 and freezes delimitation until 2051.\n(c) The Karnataka Legislature passed a resolution on 22 December 2026 backing the 33% women's quota while rejecting the delimitation-linked 107th Amendment framework.\nHow many statements are correct?", "options": [{"label": "A", "text": "Only one"}, {"label": "B", "text": "Only two"}, {"label": "C", "text": "All three"}, {"label": "D", "text": "None"}], "answer": "C", "explanation": "All three statements are verified as of 30 December 2026.", "label": "expected", "year": 2026, "paper": "P1", "qno": 24, "syllabus_id": "P1-1.7", "source": {"url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2350310", "tier": 1}, "n": 15, "section": "S1"}, {"id": "DD-FDA-022", "subject": "General Knowledge", "text": "Statement-I: South Coast Railway (SCoR), headquartered at Visakhapatnam (Pin 12), became operational on 1 June 2026.\nStatement-II: Vadhavan Port (Pin 10, Palghar, Maharashtra) is being developed as India's 13th major port.\nChoose the correct option:", "options": [{"label": "A", "text": "Both Statement-I and Statement-II are correct"}, {"label": "B", "text": "Both are incorrect"}, {"label": "C", "text": "Only Statement-I is correct"}, {"label": "D", "text": "Only Statement-II is correct"}], "answer": "A", "explanation": "Both statements are verified: SCoR (18th operational zone incl. Kolkata Metro) began 1 Jun 2026; Vadhavan Port (JNPA 74% + MMB 26%) is India's 13th major port.", "label": "expected", "year": 2026, "paper": "P1", "qno": 22, "syllabus_id": "P1-1.3", "source": {"url": "https://vadhvanport.in/", "tier": 1}, "n": 16, "section": "S1"}, {"id": "DD-FDA-007", "subject": "General Knowledge", "text": "Which of the following correctly describes Chola local self-government documented in the Uttaramerur inscriptions (919/921 CE, Parantaka I)?\n(a) The village was divided into 30 wards (kudumbu).\n(b) Members were chosen by lottery (Kudavolai) into annual committees (Variyams).\n(c) Candidates had to be aged 35–70 and own taxable land (at least ¼ veli).\nHow many statements are correct?", "options": [{"label": "A", "text": "Only one"}, {"label": "B", "text": "Only two"}, {"label": "C", "text": "All three"}, {"label": "D", "text": "None"}], "answer": "C", "explanation": "All three match the Uttaramerur epigraphs of Parantaka I (919/921 CE).", "label": "expected", "year": 2026, "paper": "P1", "qno": 7, "syllabus_id": "P1-1.6", "source": {"url": "https://ncert.nic.in/", "tier": 1}, "n": 17, "section": "S1"}, {"id": "DD-FDA-034", "subject": "General Knowledge", "text": "According to Table 1.9 of the official DES Economic Survey of Karnataka 2025–26 (2024–25 District PCI), which pair shows the HIGHEST and LOWEST per capita income districts?", "options": [{"label": "A", "text": "Bengaluru Urban (₹8,55,960) and Kalaburagi (₹1,44,449)"}, {"label": "B", "text": "Dakshina Kannada (₹6,26,279) and Yadgir (₹1,64,388)"}, {"label": "C", "text": "Bengaluru Urban (₹8,55,960) and Raichur (₹1,78,888)"}, {"label": "D", "text": "Udupi (₹6,00,683) and Chamarajanagara (₹1,90,000)"}], "answer": "A", "explanation": "DES Economic Survey 2025–26 Table 1.9: Bengaluru Urban #1 (₹8,55,960; 40.4% GSDP) vs Kalaburagi #31 (₹1,44,449) — a 5.93x gap.", "label": "expected", "year": 2026, "paper": "P1", "qno": 34, "syllabus_id": "P1-1.11", "source": {"url": "https://des.karnataka.gov.in/", "tier": 1}, "n": 18, "section": "S1"}, {"id": "DD-FDA-002", "subject": "General Knowledge", "text": "Which of the following correctly pairs Hoysala-era monuments with their master sculptors?", "options": [{"label": "A", "text": "Belur Chennakeshava (1117 CE) — Ruvari Mallitamma"}, {"label": "B", "text": "Belur Chennakeshava (1117 CE) — Dasoja and Chavana"}, {"label": "C", "text": "Somanathapura (1268 CE) — Kubja"}, {"label": "D", "text": "Badami Cave 3 (578 CE) — Ravikirti"}], "answer": "B", "explanation": "Dasoja and Chavana are inscribed sculptors at Belur Chennakeshava (1117 CE); Ruvari Mallitamma worked later (1196–1268 CE, e.g., Amruteshwara and Somanathapura).", "label": "expected", "year": 2026, "paper": "P1", "qno": 2, "syllabus_id": "P1-1.6", "source": {"url": "https://whc.unesco.org/en/list/1670/", "tier": 1}, "n": 19, "section": "S1"}, {"id": "DD-FDA-008", "subject": "General Knowledge", "text": "Consider the following statements about the Mysore Kingdom and Dewans:\n(a) Shivanasamudra hydroelectric project (1902) was planned under Dewan Sir K. Seshadri Iyer.\n(b) Land for IISc Bengaluru (1909) was granted under Nalwadi Krishnaraja Wadiyar prior to Sir M. Visvesvaraya's Dewanship (1912–18).\n(c) The Miller Committee (1918) examined reservation for Backward Classes in government jobs.\nWhich are correct?", "options": [{"label": "A", "text": "(a) and (b) only"}, {"label": "B", "text": "(b) and (c) only"}, {"label": "C", "text": "(a) and (c) only"}, {"label": "D", "text": "(a), (b) and (c)"}], "answer": "D", "explanation": "All three statements are verified: Seshadri Iyer planned Shivanasamudra (commissioned 1902), IISc received 371 acres in 1909, and Sir M.V. served as Dewan 1912–18.", "label": "expected", "year": 2026, "paper": "P1", "qno": 8, "syllabus_id": "P1-1.6", "source": {"url": "https://textbooks.karnataka.gov.in/", "tier": 1}, "n": 20, "section": "S1"}, {"id": "DD-FDA-023", "subject": "General Knowledge", "text": "Which dam in Karnataka is the tallest (101 m) and which has the largest storage capacity (~151.75 TMC) respectively?", "options": [{"label": "A", "text": "Linganamakki and Supa"}, {"label": "B", "text": "Supa and Linganamakki"}, {"label": "C", "text": "Alamatti and KRS"}, {"label": "D", "text": "KRS and Tungabhadra"}], "answer": "B", "explanation": "Supa Dam (Kali River, 101 m) is Karnataka's tallest dam; Linganamakki (Sharavathi, ~151.75 TMC) has the largest storage capacity.", "label": "expected", "year": 2026, "paper": "P1", "qno": 23, "syllabus_id": "P1-1.3", "source": {"url": "https://waterresources.karnataka.gov.in/", "tier": 1}, "n": 21, "section": "S1"}, {"id": "DD-FDA-021", "subject": "General Knowledge", "text": "According to the MoPSW/SoI/NHO revised coastline measurement (29 April 2025), what are India's and Karnataka's revised coastlines?", "options": [{"label": "A", "text": "India 7,516.60 km; Karnataka 320 km"}, {"label": "B", "text": "India 11,098.81 km; Karnataka 343.30 km"}, {"label": "C", "text": "India 11,098.81 km; Karnataka 280 km"}, {"label": "D", "text": "India 15,106.70 km; Karnataka 343.30 km"}], "answer": "B", "explanation": "29 Apr 2025 revision: India coastline = 11,098.81 km (land border = 15,106.7 km per MHA); Karnataka = 343.30 km.", "label": "expected", "year": 2026, "paper": "P1", "qno": 21, "syllabus_id": "P1-1.3", "source": {"url": "https://shipmin.gov.in/", "tier": 1}, "n": 22, "section": "S1"}, {"id": "DD-FDA-037", "subject": "General Knowledge", "text": "Who are the Vice-Chairperson and CEO of NITI Aayog as of December 2026?", "options": [{"label": "A", "text": "Suman Bery and B. V. R. Subrahmanyam"}, {"label": "B", "text": "Dr. Ashok Kumar Lahiri and Anurag Jain"}, {"label": "C", "text": "Dr. Arvind Panagariya and Amitabh Kant"}, {"label": "D", "text": "Rajiv Kumar and Parameswaran Iyer"}], "answer": "B", "explanation": "Updated 2026 leadership: Dr. Ashok Kumar Lahiri (VC, notified 24 Apr 2026) and Anurag Jain (CEO, ACC Jul 2026, assumed charge 17 Aug 2026).", "label": "expected", "year": 2026, "paper": "P1", "qno": 37, "syllabus_id": "P1-1.11", "source": {"url": "https://www.niti.gov.in/", "tier": 1}, "n": 23, "section": "S1"}, {"id": "DD-FDA-018", "subject": "General Knowledge", "text": "How many Agro-Climatic Zones is Karnataka divided into under the NARP classification (UAS Bengaluru)?", "options": [{"label": "A", "text": "6 zones"}, {"label": "B", "text": "8 zones"}, {"label": "C", "text": "10 zones"}, {"label": "D", "text": "12 zones"}], "answer": "C", "explanation": "Karnataka has 10 Agro-Climatic Zones under NARP (North-Eastern Transition to Coastal Zone).", "label": "expected", "year": 2026, "paper": "P1", "qno": 18, "syllabus_id": "P1-1.3", "source": {"url": "https://uasbangalore.edu.in/", "tier": 1}, "n": 24, "section": "S1"}, {"id": "DD-FDA-010", "subject": "General Knowledge", "text": "Arrange the following Modern Indian historical events in chronological order:\n(a) Death of Mir Jafar\n(b) Treaty of Allahabad\n(c) RIN Mutiny\n(d) Royal Assent to the Indian Independence Act", "options": [{"label": "A", "text": "(a), (b), (c), (d)"}, {"label": "B", "text": "(b), (a), (c), (d)"}, {"label": "C", "text": "(a), (b), (d), (c)"}, {"label": "D", "text": "(b), (c), (a), (d)"}], "answer": "A", "explanation": "Exact dates: Mir Jafar died 5 Feb 1765 -> Treaty of Allahabad Aug 1765 -> RIN Mutiny 18 Feb 1946 -> Indian Independence Act assent 18 Jul 1947.", "label": "expected", "year": 2026, "paper": "P1", "qno": 10, "syllabus_id": "P1-1.6", "source": {"url": "https://ncert.nic.in/", "tier": 1}, "n": 25, "section": "S1"}, {"id": "DD-FDA-035", "subject": "General Knowledge", "text": "Consider the following indicators from the official 674-page DES Economic Survey of Karnataka 2025–26:\n(a) IMR = 14 (SRS 2023) and MMR = 68 (2021–23)\n(b) Total Road Length = 2,89,104 km and Rail Route Length = 3,647 km\n(c) Installed Power Capacity (Dec 2025) = 37,072.95 MW (>53% Renewable Energy)\nHow many statements are correct?", "options": [{"label": "A", "text": "Only one"}, {"label": "B", "text": "Only two"}, {"label": "C", "text": "All three"}, {"label": "D", "text": "None"}], "answer": "C", "explanation": "All three sets of indicators come directly from the official DES Economic Survey 2025–26 PDF (correcting noisy secondary estimates like IMR 15 / MMR 44).", "label": "expected", "year": 2026, "paper": "P1", "qno": 35, "syllabus_id": "P1-1.11", "source": {"url": "https://des.karnataka.gov.in/", "tier": 1}, "n": 26, "section": "S1"}, {"id": "DD-FDA-020", "subject": "General Knowledge", "text": "Match Karnataka's 4 Ramsar wetlands (Pins R1–R4) with their approximate areas:\n(a) Ranganathittu BS (R1) — (i) 4,801 ha\n(b) Ankasamudra BCR (R2) — (ii) 518 ha\n(c) Aghanashini Estuary (R3) — (iii) 54.38 ha\n(d) Magadi Kere CR (R4) — (iv) 98.76 ha", "options": [{"label": "A", "text": "(a)-(ii), (b)-(iv), (c)-(i), (d)-(iii)"}, {"label": "B", "text": "(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)"}, {"label": "C", "text": "(a)-(ii), (b)-(i), (c)-(iv), (d)-(iii)"}, {"label": "D", "text": "(a)-(iii), (b)-(iv), (c)-(i), (d)-(ii)"}], "answer": "A", "explanation": "Official Ramsar areas: Ranganathittu = 518 ha, Ankasamudra = 98.76 ha, Aghanashini Estuary = 4,801 ha, Magadi Kere = 54.38 ha.", "label": "expected", "year": 2026, "paper": "P1", "qno": 20, "syllabus_id": "P1-1.14", "source": {"url": "https://indianwetlands.in/", "tier": 1}, "n": 27, "section": "S1"}, {"id": "DD-FDA-003", "subject": "General Knowledge", "text": "Arrange the following Kannada inscriptions / literary works in chronological order:\n(a) Halmidi Inscription\n(b) Aihole Prashasti (Ravikirti)\n(c) Kavirajamarga\n(d) Shabdamanidarpana (Kesiraja)", "options": [{"label": "A", "text": "(a), (b), (c), (d)"}, {"label": "B", "text": "(b), (a), (c), (d)"}, {"label": "C", "text": "(a), (c), (b), (d)"}, {"label": "D", "text": "(a), (b), (d), (c)"}], "answer": "A", "explanation": "Chronology: Halmidi (c. 450 CE) -> Aihole Prashasti (634 CE) -> Kavirajamarga (c. 850 CE) -> Shabdamanidarpana (1260 CE).", "label": "expected", "year": 2026, "paper": "P1", "qno": 3, "syllabus_id": "P1-1.6", "source": {"url": "https://asi.nic.in/", "tier": 1}, "n": 28, "section": "S1"}, {"id": "DD-FDA-026", "subject": "General Knowledge", "text": "What is the reservation percentage under Article 371(J) for Kalyana Karnataka local cadre in Group A (Jr. Scale)/B, Group C, Group D, Education, and Residual Parent Cadre (RPC) respectively?", "options": [{"label": "A", "text": "70% / 75% / 80% / 70% / 8%"}, {"label": "B", "text": "75% / 80% / 85% / 70% / 8%"}, {"label": "C", "text": "80% / 80% / 80% / 70% / 8%"}, {"label": "D", "text": "75% / 75% / 85% / 65% / 8%"}], "answer": "B", "explanation": "Official Art. 371(J) local quota splits: Group A (Jr. Scale) & B = 75%, Group C = 80%, Group D = 85%, Education = 70%, and RPC = 8%.", "label": "expected", "year": 2026, "paper": "P1", "qno": 26, "syllabus_id": "P1-1.7", "source": {"url": "https://kkrdb.karnataka.gov.in/", "tier": 1}, "n": 29, "section": "S1"}, {"id": "DD-FDA-025", "subject": "General Knowledge", "text": "Under the Supreme Court (Number of Judges) Amendment Act, 2026 (Act No. 14 of 2026), which pair of dates is correct?", "options": [{"label": "A", "text": "Assent: 16 May 2026; Deemed in force: 11 Aug 2026"}, {"label": "B", "text": "Deemed in force retrospectively: 16 May 2026; Presidential assent: 11 Aug 2026"}, {"label": "C", "text": "Both on 11 Aug 2026"}, {"label": "D", "text": "Both on 1 Jul 2026"}], "answer": "B", "explanation": "Per Gazette Extraordinary PDF (CG-DL-E-11082026-275379): Act No. 14 of 2026 received assent 11 Aug 2026 and Sec. 1(2) deemed it in force from 16 May 2026 (33->37 puisne judges + CJI = 38).", "label": "expected", "year": 2026, "paper": "P1", "qno": 25, "syllabus_id": "P1-1.7", "source": {"url": "https://prsindia.org/", "tier": 1}, "n": 30, "section": "S1"}, {"id": "DD-FDA-040", "subject": "General Knowledge", "text": "Consider the following statements about India's Union Budget 2026–27 & Karnataka Budget 2026–27:\n(a) Union Budget 2026–27 outlay is ₹53,47,315 crore with fiscal deficit 4.3% of GDP.\n(b) Karnataka Budget 2026–27 outlay is ₹4,48,004 crore with fiscal deficit 2.95% of GSDP and public debt 24.94%.\n(c) Under PLFS Q2 2026, India's unemployment rate stood at 5.1% (rural 4.3%, urban 6.8%).\nHow many statements are correct?", "options": [{"label": "A", "text": "Only one"}, {"label": "B", "text": "Only two"}, {"label": "C", "text": "All three"}, {"label": "D", "text": "None"}], "answer": "C", "explanation": "All three statements are triple-verified against PRS India, PIB, and DES official publications as of 30 Dec 2026.", "label": "expected", "year": 2026, "paper": "P1", "qno": 40, "syllabus_id": "P1-1.11", "source": {"url": "https://prsindia.org/", "tier": 1}, "n": 31, "section": "S1"}, {"id": "DD-FDA-019", "subject": "General Knowledge", "text": "Consider the following statements about Karnataka's wild elephant population:\n(a) In the SAIEE 2021–25 DNA-based Elephant Census (released Oct 2025), Karnataka ranked #1 with 6,013 elephants.\n(b) The earlier 2023 state visual/dung-count estimate was 6,395.\n(c) India's total SAIEE 2021–25 DNA elephant estimate was 22,446.\nHow many statements are correct?", "options": [{"label": "A", "text": "Only one"}, {"label": "B", "text": "Only two"}, {"label": "C", "text": "All three"}, {"label": "D", "text": "None"}], "answer": "C", "explanation": "All three statements are verified: SAIEE 2021–25 (Oct 2025) put Karnataka #1 at 6,013 (range 4,792–7,235) out of 22,446 nationwide; 2023 state estimate was 6,395.", "label": "expected", "year": 2026, "paper": "P1", "qno": 19, "syllabus_id": "P1-1.14", "source": {"url": "https://www.thehindu.com/", "tier": 1}, "n": 32, "section": "S1"}, {"id": "DD-FDA-015", "subject": "General Knowledge", "text": "Match the temperate grasslands (World Geography map) with their continent/country:\n(a) Prairies (Pin L7) — (i) South Africa\n(b) Pampas (Pin L8) — (ii) Australia\n(c) Velds (Pin L9) — (iii) North America\n(d) Downs (Pin L11) — (iv) Argentina", "options": [{"label": "A", "text": "(a)-(iii), (b)-(iv), (c)-(i), (d)-(ii)"}, {"label": "B", "text": "(a)-(iv), (b)-(iii), (c)-(i), (d)-(ii)"}, {"label": "C", "text": "(a)-(iii), (b)-(i), (c)-(iv), (d)-(ii)"}, {"label": "D", "text": "(a)-(ii), (b)-(iv), (c)-(i), (d)-(iii)"}], "answer": "A", "explanation": "Prairies = N. America (L7), Pampas = Argentina (L8), Velds = South Africa (L9), Downs = Australia (L11), Steppes = Eurasia (L10).", "label": "expected", "year": 2026, "paper": "P1", "qno": 15, "syllabus_id": "P1-1.3", "source": {"url": "https://ncert.nic.in/", "tier": 1}, "n": 33, "section": "S1"}, {"id": "DD-FDA-032", "subject": "General Knowledge", "text": "Consider the following statements about MoSPI's 2026 Base-Year Overhaul:\n(a) GDP base year was updated to 2022–23 (released 27 Feb 2026).\n(b) CPI base year was updated to 2024=100 (12 Feb 2026), reducing food weight from 45.86% to 36.75%.\n(c) WPI base year was updated to 2022–23.\nWhich statements are correct?", "options": [{"label": "A", "text": "(a) and (b) only"}, {"label": "B", "text": "(b) and (c) only"}, {"label": "C", "text": "(a) and (c) only"}, {"label": "D", "text": "(a), (b) and (c)"}], "answer": "A", "explanation": "GDP and IIP moved to 2022–23, CPI moved to 2024=100 (food 45.86% -> 36.75%). Statement (c) is wrong because WPI remains on 2011–12 base (697 items).", "label": "expected", "year": 2026, "paper": "P1", "qno": 32, "syllabus_id": "P1-1.11", "source": {"url": "https://www.pib.gov.in/", "tier": 1}, "n": 34, "section": "S1"}, {"id": "DD-FDA-017", "subject": "General Knowledge", "text": "Which of the following correctly lists Karnataka's river-basin area shares in descending order?", "options": [{"label": "A", "text": "Krishna (59.48%) > Kaveri (17.99%) > West-flowing (12.73%) > North Pennar (3.64%)"}, {"label": "B", "text": "Kaveri (59.48%) > Krishna (17.99%) > West-flowing (12.73%)"}, {"label": "C", "text": "Krishna (42%) > West-flowing (30%) > Kaveri (20%)"}, {"label": "D", "text": "Godavari (17.99%) > Krishna (59.48%) > Kaveri (12.73%)"}], "answer": "A", "explanation": "Official Karnataka drainage shares: Krishna 59.48%, Kaveri 17.99%, West-flowing 12.73%, North Pennar 3.64%, Godavari 2.31%, South Pennar 2.29%, Palar 1.56%.", "label": "expected", "year": 2026, "paper": "P1", "qno": 17, "syllabus_id": "P1-1.3", "source": {"url": "https://waterresources.karnataka.gov.in/", "tier": 1}, "n": 35, "section": "S1"}, {"id": "DD-FDA-039", "subject": "General Knowledge", "text": "What are the current total member counts of the International Monetary Fund (IMF) and World Bank's IDA as of December 2026?", "options": [{"label": "A", "text": "IMF 190, IDA 174"}, {"label": "B", "text": "IMF 191, IDA 175"}, {"label": "C", "text": "IMF 193, IDA 174"}, {"label": "D", "text": "IMF 189, IDA 172"}], "answer": "B", "explanation": "Liechtenstein joined the IMF as its 191st member on 21 Oct 2024; World Bank IDA has 175 members.", "label": "expected", "year": 2026, "paper": "P1", "qno": 39, "syllabus_id": "P1-1.11", "source": {"url": "https://www.imf.org/", "tier": 1}, "n": 36, "section": "S1"}, {"id": "DD-FDA-012", "subject": "General Knowledge", "text": "According to the 2011 Census, what are the correct population figures for Karnataka's two Particularly Vulnerable Tribal Groups (PVTGs)?", "options": [{"label": "A", "text": "Jenu Kuruba 36,076 and Koraga 14,794 (in Karnataka)"}, {"label": "B", "text": "Jenu Kuruba 14,794 and Koraga 36,076"}, {"label": "C", "text": "Jenu Kuruba 42,000 and Soliga 16,376"}, {"label": "D", "text": "Koraga 16,376 in Karnataka alone"}], "answer": "A", "explanation": "Census 2011: Jenu Kuruba = 36,076; Koraga = 14,794 in Karnataka (plus 1,582 in Keralam = 16,376 total).", "label": "expected", "year": 2026, "paper": "P1", "qno": 12, "syllabus_id": "P1-1.4", "source": {"url": "https://www.census2011.co.in/census/state/karnataka.html", "tier": 1}, "n": 37, "section": "S1"}, {"id": "DD-FDA-013", "subject": "General Knowledge", "text": "On our World Geography Annotated Pointer Map, match the strait/canal pin code with the water bodies it connects:\n(a) Strait of Hormuz (Pin S1) — (i) Red Sea & Gulf of Aden\n(b) Bab-el-Mandeb (Pin S3) — (ii) Mediterranean & Atlantic\n(c) Strait of Gibraltar (Pin S4) — (iii) Persian Gulf & Gulf of Oman\n(d) Strait of Malacca (Pin S2) — (iv) Indian Ocean & Pacific/South China Sea", "options": [{"label": "A", "text": "(a)-(iii), (b)-(i), (c)-(ii), (d)-(iv)"}, {"label": "B", "text": "(a)-(i), (b)-(iii), (c)-(ii), (d)-(iv)"}, {"label": "C", "text": "(a)-(iii), (b)-(ii), (c)-(i), (d)-(iv)"}, {"label": "D", "text": "(a)-(iv), (b)-(i), (c)-(ii), (d)-(iii)"}], "answer": "A", "explanation": "Hormuz (S1): Persian Gulf–Oman; Bab-el-Mandeb (S3): Red Sea–Gulf of Aden; Gibraltar (S4): Mediterranean–Atlantic; Malacca (S2): Indian–Pacific/South China Sea.", "label": "expected", "year": 2026, "paper": "P1", "qno": 13, "syllabus_id": "P1-1.3", "source": {"url": "https://www.noaa.gov/", "tier": 1}, "n": 38, "section": "S1"}, {"id": "DD-FDA-033", "subject": "General Knowledge", "text": "Under the 16th Finance Commission (2026–31), Karnataka's horizontal tax-devolution share changed from _____ to _____, aided by a new 10% criterion for _____:", "options": [{"label": "A", "text": "3.647% to 4.131%; Contribution to GDP"}, {"label": "B", "text": "4.713% to 3.647%; Forest Cover"}, {"label": "C", "text": "3.647% to 3.900%; Demographic Performance"}, {"label": "D", "text": "4.131% to 3.647%; Tax Effort"}], "answer": "A", "explanation": "16th FC kept 41% vertical devolution, introduced 10% 'Contribution to GDP', and lifted Karnataka's horizontal share from 3.647% (15th FC) to 4.131%.", "label": "expected", "year": 2026, "paper": "P1", "qno": 33, "syllabus_id": "P1-1.11", "source": {"url": "https://www.pib.gov.in/", "tier": 1}, "n": 39, "section": "S1"}, {"id": "DD-FDA-016", "subject": "General Knowledge", "text": "Consider the following statements about Kaiga Generating Station (Pin 8, Uttara Kannada):\n(a) AERB granted clearance for Kaiga Units 5 & 6 (2×700 MW PHWR) on 24 February 2026.\n(b) First Pour of Concrete occurred on 1 March 2026.\n(c) Once completed, total Kaiga capacity will rise from 880 MW to 2,280 MW.\nHow many statements are correct?", "options": [{"label": "A", "text": "Only one"}, {"label": "B", "text": "Only two"}, {"label": "C", "text": "All three"}, {"label": "D", "text": "None"}], "answer": "C", "explanation": "All three statements are confirmed via PIB and NPCIL: 880 MW + 1,400 MW = 2,280 MW.", "label": "expected", "year": 2026, "paper": "P1", "qno": 16, "syllabus_id": "P1-1.3", "source": {"url": "https://www.npcil.nic.in/", "tier": 1}, "n": 40, "section": "S1"}]};
+var $=function(id){return document.getElementById(id)};
+if(!DATA){document.body.textContent='Unpopulated template: build it with examkit.py build-mock.';return;}
+var M=DATA.meta,Q=DATA.questions,SEC=DATA.sections,QBY={},SECOF={},ORDER=[],IDX={};
+Q.forEach(function(q,i){QBY[q.id]=q;ORDER.push(q.id);IDX[q.id]=i});
+SEC.forEach(function(s){s.qids.forEach(function(id){SECOF[id]=s})});
+var OMR=M.mode==='omr-style',KEY='examkit:'+M.id,mem=null;
+
+/* ---------- exact fractions (so 1/3 negatives never drift) ---------- */
+function gcd(a,b){a=Math.abs(a);b=Math.abs(b);while(b){var t=a%b;a=b;b=t}return a||1}
+function red(n,d){var g=gcd(n,d);if(d<0){n=-n;d=-d}return[n/g,d/g]}
+function F(s){s=String(s==null?'0':s).trim();var m=s.match(/^(-?\d+)\s*\/\s*(\d+)$/);if(m)return red(+m[1],+m[2]);
+ m=s.match(/^(-?\d+)(?:\.(\d+))?$/);if(!m)return[0,1];var dec=m[2]||'';return red(+(m[1]+dec),Math.pow(10,dec.length))}
+function add(a,b){return red(a[0]*b[1]+b[0]*a[1],a[1]*b[1])}
+function neg(a){return[-a[0],a[1]]}
+function num(a){return a[0]/a[1]}
+function fmt(a){var n=Math.round(num(a)*100)/100;return String(n)}
+
+/* ---------- state (localStorage wrapped; in-memory fallback) ---------- */
+function blank(){return{startedAt:null,endedAt:null,answers:{},marked:{},visited:{},cur:0,submitted:false}}
+function load(){try{var r=localStorage.getItem(KEY);if(r)return JSON.parse(r)}catch(e){}return mem?JSON.parse(JSON.stringify(mem)):null}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){mem=JSON.parse(JSON.stringify(S))}}
+function wipe(){try{localStorage.removeItem(KEY)}catch(e){}mem=null}
+var S=load()||blank();
+
+/* ---------- helpers ---------- */
+function el(tag,attrs){var e=document.createElement(tag);attrs=attrs||{};for(var k in attrs){if(k==='text')e.textContent=attrs[k];else if(attrs[k]===true)e.setAttribute(k,'');else if(attrs[k]!==false&&attrs[k]!=null)e.setAttribute(k,attrs[k])}
+ for(var i=2;i<arguments.length;i++){var c=arguments[i];if(c==null||c===false)continue;e.appendChild(typeof c==='string'?document.createTextNode(c):c)}return e}
+function clear(n){while(n.firstChild)n.removeChild(n.firstChild);return n}
+function announce(t){var l=$('live');l.textContent='';setTimeout(function(){l.textContent=t},30)}
+function show(id){['intro','exam','result','review'].forEach(function(s){$(s).hidden=s!==id});
+ var h=$(id).querySelector('h1');if(h&&id!=='exam'){h.focus({preventScroll:true})}window.scrollTo(0,0)}
+function mmss(sec){sec=Math.max(0,sec);var h=Math.floor(sec/3600),m=Math.floor(sec%3600/60),s=sec%60;
+ return(h?h+':':'')+(h&&m<10?'0':'')+m+':'+(s<10?'0':'')+s}
+function dlgOpen(d){if(typeof d.showModal==='function'){if(!d.open)d.showModal()}else d.setAttribute('open','')}
+function dlgClose(d){if(typeof d.close==='function'){if(d.open)d.close()}else d.removeAttribute('open')}
+function anyDialog(){return $('dlgSubmit').hasAttribute('open')||$('dlgHelp').hasAttribute('open')}
+var TIER={1:'official source',2:'trusted study source',3:'other source'};
+
+/* ---------- scoring (pure) ---------- */
+function scoreAll(ans){
+ var tot={c:0,w:0,u:0,m:[0,1],x:[0,1]},subj={},secs={},per={};
+ SEC.forEach(function(s){var mc=F(s.marks_correct),ng=F(s.negative),bl=F(s.blank);
+  secs[s.id]=secs[s.id]||{name:s.name,c:0,w:0,u:0,m:[0,1],x:[0,1]};
+  s.qids.forEach(function(id){var q=QBY[id],a=ans[id],st,m,sb=q.subject||s.name;
+   subj[sb]=subj[sb]||{c:0,w:0,u:0,m:[0,1],x:[0,1]};
+   if(!a){st='u';m=bl}else if(a===q.answer){st='c';m=mc}else{st='w';m=neg(ng)}
+   [tot,subj[sb],secs[s.id]].forEach(function(t){t[st]++;t.m=add(t.m,m);t.x=add(t.x,mc)});
+   per[id]={st:st,m:m}})});
+ return{tot:tot,subj:subj,secs:secs,per:per}}
+
+/* ---------- timer: always computed from timestamps ---------- */
+var timerId=null,shown='',said={};
+function dur(){return M.duration_min*60000}
+function remain(){return dur()-(Date.now()-S.startedAt)}
+function tick(){if(!S.startedAt||S.submitted)return;var r=remain();if(r<=0){submit(true);return}
+ var s=Math.ceil(r/1000),t=mmss(s);if(t!==shown){shown=t;$('timer').textContent=t;$('timer').classList.toggle('low',s<=300)}
+ [600,300,60].forEach(function(k){if(s<=k&&!said[k]){said[k]=1;announce(k/60+(k===60?' minute':' minutes')+' remaining')}})}
+function startTimer(){stopTimer();tick();timerId=setInterval(tick,250)}
+function stopTimer(){if(timerId){clearInterval(timerId);timerId=null}}
+document.addEventListener('visibilitychange',tick);window.addEventListener('focus',tick);
+
+/* ---------- intro ---------- */
+function renderIntro(){
+ $('iExam').textContent=M.exam;$('iTitle').textContent=M.title;
+ var st=clear($('iStats'));[['Duration',M.duration_min+' min'],['Questions',Q.length],['Mode',OMR?'Paper + answer sheet':'On-screen test']].forEach(function(p){st.appendChild(el('div',{class:'stat'},el('span',{class:'muted small',text:p[0]}),el('b',{text:String(p[1])})))});
+ var ul=clear($('iList'));M.instructions.forEach(function(t){ul.appendChild(el('li',{text:t}))});
+ $('btnViewResult').hidden=!S.submitted;$('btnBegin').textContent=S.startedAt&&!S.submitted?'Resume test':'Begin test';
+ show('intro')}
+function begin(){if(S.submitted||!S.startedAt){S=blank();S.startedAt=Date.now()}save();enterExam()}
+function enterExam(){$('eTitle').textContent=M.title;show('exam');
+ if(OMR){setPane('paper');$('paneltabs').style.display=''}else{document.body.removeAttribute('data-pane');$('paneltabs').style.display='none'}
+ tabs();OMR?renderOMR():renderQ();startTimer()}
+
+/* ---------- on-screen test (CBT) ---------- */
+function tabs(){var nav=clear($('tabs')),cur=SECOF[ORDER[S.cur]];
+ SEC.forEach(function(s){var b=el('button',{class:'btn',type:'button','aria-current':s===cur?'true':false,text:s.name+' ('+s.qids.length+')'});
+  b.onclick=function(){S.cur=IDX[s.qids[0]];OMR?scrollToQ(s.qids[0]):renderQ()};nav.appendChild(b)});
+ nav.style.display=SEC.length>1?'':'none'}
+function setAns(id,lab){if(S.submitted)return;if(S.answers[id]===lab)delete S.answers[id];else S.answers[id]=lab;save()}
+function renderQ(){
+ var id=ORDER[S.cur],q=QBY[id],sec=SECOF[id];S.visited[id]=true;
+ var group=el('div',{class:'opts',role:'radiogroup','aria-label':'Options for question '+q.n});
+ q.options.forEach(function(o){
+  var b=el('button',{type:'button',class:'opt',role:'radio','aria-checked':S.answers[id]===o.label?'true':'false','data-l':o.label},
+   el('span',{class:'l',text:o.label}),el('span',{class:'tx'},el('span',{text:o.text}),o.alt&&showAlt()?el('span',{class:'al',lang:M.alt_lang||false,text:o.alt}):null));
+  b.onclick=function(){if(!S.submitted){S.answers[id]=o.label;save()}renderQ();var n=$('qpane').querySelector('.opt[aria-checked=true]');if(n)n.focus()};group.appendChild(b)});
+ var pane=clear($('qpane'));
+ pane.appendChild(el('div',{class:'qhead'},el('span',{text:'Question '+q.n+' of '+Q.length}),el('span',{text:sec.name})));
+ pane.appendChild(el('div',{class:'qtext',text:q.text}));
+ if(q.text_alt&&showAlt())pane.appendChild(el('div',{class:'alt',lang:M.alt_lang||false,text:q.text_alt}));
+ if(q.figure)pane.appendChild(el('img',{class:'fig',src:q.figure,alt:'Figure for question '+q.n}));
+ pane.appendChild(group);
+ var mk=!!S.marked[id],prev=el('button',{class:'btn',type:'button',text:'Previous'}),next=el('button',{class:'btn primary',type:'button',text:'Save & next'}),
+  cl=el('button',{class:'btn',type:'button',text:'Clear response'}),mb=el('button',{class:'btn'+(mk?' on':''),type:'button','aria-pressed':mk?'true':'false',text:mk?'Marked for review':'Mark for review'});
+ prev.disabled=S.cur===0;next.disabled=S.cur===Q.length-1;
+ prev.onclick=function(){go(-1)};next.onclick=function(){go(1)};cl.onclick=function(){delete S.answers[id];save();renderQ()};
+ mb.onclick=function(){if(S.marked[id])delete S.marked[id];else S.marked[id]=true;save();renderQ()};
+ pane.appendChild(el('div',{class:'ctrl'},el('div',{class:'row'},prev,cl,mb),next));
+ save();tabs();palette()}
+function showAlt(){return Q.some(function(q){return q.text_alt})}
+function go(d){var n=S.cur+d;if(n<0||n>=Q.length)return;S.cur=n;renderQ()}
+function pstate(id){var a=!!S.answers[id],m=!!S.marked[id],v=!!S.visited[id];
+ var sym=a&&m?'\u2713\u2691':a?'\u2713':m?'\u2691':v?'\u2013':'';
+ var txt=a&&m?'answered, marked for review':a?'answered':m?'not answered, marked for review':v?'not answered':'not visited';
+ return{cls:'pb'+(a?' an':'')+(m?' mk':'')+(!v&&!a&&!m?' nv':''),sym:sym,txt:txt}}
+function counts(){var a=0,m=0,nv=0,na=0;ORDER.forEach(function(id){if(S.answers[id])a++;else if(S.visited[id])na++;else nv++;if(S.marked[id])m++});return{a:a,m:m,nv:nv,na:na}}
+function palette(){
+ var p=clear($('palette')),c=counts(),g=el('div',{class:'grid'});
+ p.appendChild(el('h2',{text:'Question palette'}));
+ var cur=SECOF[ORDER[S.cur]];
+ (cur?cur.qids:ORDER).forEach(function(id){var st=pstate(id),q=QBY[id],
+  b=el('button',{type:'button',class:st.cls,'aria-label':'Question '+q.n+', '+st.txt,'aria-current':IDX[id]===S.cur?'true':false},String(q.n),st.sym?el('i',{text:st.sym,'aria-hidden':'true'}):null);
+  b.onclick=function(){S.cur=IDX[id];renderQ()};g.appendChild(b)});
+ p.appendChild(g);
+ var lg=el('div',{class:'legend'});
+ [['\u2713','Answered ('+c.a+')'],['\u2013','Not answered ('+c.na+')'],['','Not visited ('+c.nv+')'],['\u2691','Marked for review ('+c.m+') - round shape']].forEach(function(r){lg.appendChild(el('div',{},el('b',{text:r[0]||'\u25a1'}),r[1]))});
+ p.appendChild(lg)}
+
+/* ---------- OMR-style: paper + bubble sheet ---------- */
+function scrollToQ(id){var n=$('oq-'+id);if(n){n.scrollIntoView({block:'start'});setPane('paper')}}
+function setPane(p){document.body.setAttribute('data-pane',p);[].forEach.call($('paneltabs').children,function(b){b.classList.toggle('on',b.dataset.pane===p)})}
+function renderOMR(){
+ var pane=clear($('qpane'));
+ SEC.forEach(function(s){pane.appendChild(el('h2',{text:s.name}));
+  s.qids.forEach(function(id){var q=QBY[id];
+   var ol=el('ol');q.options.forEach(function(o){ol.appendChild(el('li',{},el('b',{text:'('+o.label+')'}),el('span',{style:'white-space:pre-wrap',text:o.text+(o.alt&&showAlt()?'  /  '+o.alt:'')})))});
+   pane.appendChild(el('article',{class:'oq',id:'oq-'+id},el('div',{class:'qhead'},el('span',{text:'Question '+q.n})),el('div',{class:'qtext',text:q.text}),
+    q.text_alt&&showAlt()?el('div',{class:'alt',lang:M.alt_lang||false,text:q.text_alt}):null,q.figure?el('img',{class:'fig',src:q.figure,alt:'Figure for question '+q.n}):null,ol))})});
+ var sh=clear($('palette'));sh.classList.add('sheet');
+ sh.appendChild(el('h2',{text:'Answer sheet'}));sh.appendChild(el('p',{class:'small muted',text:'Fill one bubble per question. Select a filled bubble again to erase it.'}));
+ var labels=[];Q.forEach(function(q){q.options.forEach(function(o){if(labels.indexOf(o.label)<0)labels.push(o.label)})});labels.sort();
+ Q.forEach(function(q){var row=el('div',{class:'r'});var nb=el('button',{type:'button',class:'n',text:String(q.n),'aria-label':'Go to question '+q.n});nb.onclick=function(){scrollToQ(q.id)};row.appendChild(nb);
+  var grp=el('div',{class:'row',role:'radiogroup','aria-label':'Answer for question '+q.n,style:'gap:6px'});
+  labels.forEach(function(l){var has=q.options.some(function(o){return o.label===l});if(!has)return;
+   var b=el('button',{type:'button',class:'bub',role:'radio','aria-checked':S.answers[q.id]===l?'true':'false','aria-label':'Question '+q.n+' option '+l,text:l});
+   b.onclick=function(){setAns(q.id,l);S.visited[q.id]=true;[].forEach.call(grp.children,function(x){x.setAttribute('aria-checked',S.answers[q.id]===x.textContent?'true':'false')});omrCount()};grp.appendChild(b)});
+  row.appendChild(grp);sh.appendChild(row)});
+ sh.appendChild(el('p',{class:'small muted',id:'omrCount'}));omrCount()}
+function omrCount(){var n=$('omrCount');if(n)n.textContent=counts().a+' of '+Q.length+' bubbled'}
+
+/* ---------- submit / result ---------- */
+function openSubmit(){var c=counts(),body=clear($('dsBody'));
+ body.appendChild(el('p',{text:'Answered '+c.a+' of '+Q.length+'. Not answered '+(Q.length-c.a)+(OMR?'':'. Marked for review '+c.m)+'.'}));
+ body.appendChild(el('p',{class:'muted',text:'Time left: '+mmss(Math.ceil(remain()/1000))+'. You cannot change answers after submitting.'}));dlgOpen($('dlgSubmit'))}
+function submit(auto){if(S.submitted)return;S.submitted=true;S.endedAt=Math.min(Date.now(),S.startedAt+dur());save();stopTimer();dlgClose($('dlgSubmit'));dlgClose($('dlgHelp'));
+ renderResult();announce(auto?'Time is up. The test was submitted automatically.':'Test submitted.')}
+function pct(c,w){return c+w?Math.round(100*c/(c+w))+'%':'-'}
+function renderResult(){
+ var R=scoreAll(S.answers),t=R.tot,used=Math.round((S.endedAt-S.startedAt)/1000);
+ $('rExam').textContent=M.title;var b=clear($('rBody'));
+ var stats=el('div',{class:'stats'});
+ [['Score',fmt(t.m)+' / '+fmt(t.x)],['Correct',t.c],['Wrong',t.w],['Unattempted',t.u],['Accuracy',pct(t.c,t.w)],['Time used',mmss(used)]].forEach(function(p){stats.appendChild(el('div',{class:'stat'},el('span',{class:'muted small',text:p[0]}),el('b',{text:String(p[1])})))});
+ b.appendChild(stats);
+ var tb=el('table',{},el('thead',{},el('tr',{},el('th',{text:'Subject'}),el('th',{text:'Correct'}),el('th',{text:'Wrong'}),el('th',{text:'Unattempted'}),el('th',{text:'Marks'}),el('th',{text:'Accuracy'}))));
+ var tbd=el('tbody');Object.keys(R.subj).forEach(function(k){var s=R.subj[k],a=s.c+s.w?Math.round(100*s.c/(s.c+s.w)):0;
+  tbd.appendChild(el('tr',{},el('td',{text:k}),el('td',{text:String(s.c)}),el('td',{text:String(s.w)}),el('td',{text:String(s.u)}),el('td',{text:fmt(s.m)+' / '+fmt(s.x)}),
+   el('td',{},el('span',{class:'meter','aria-hidden':'true'},el('i',{style:'width:'+a+'%'})),pct(s.c,s.w))))});
+ tb.appendChild(tbd);b.appendChild(el('div',{style:'overflow-x:auto'},tb));
+ var act=el('div',{class:'row',style:'margin-top:20px'}),rv=el('button',{class:'btn primary',type:'button',text:'Review answers'}),dl=el('button',{class:'btn',type:'button',text:'Download results (JSON)'}),rt=el('button',{class:'btn',type:'button',text:'Retake'});
+ rv.onclick=function(){renderReview('all')};dl.onclick=function(){download(R)};rt.onclick=function(){if(confirm('Start a fresh attempt? This clears the saved attempt in this browser.')){wipe();S=blank();renderIntro()}};
+ act.appendChild(rv);act.appendChild(dl);act.appendChild(rt);b.appendChild(act);show('result')}
+function download(R){try{var out={test:M.title,exam:M.exam,generated:M.generated,score:fmt(R.tot.m),max:fmt(R.tot.x),correct:R.tot.c,wrong:R.tot.w,unattempted:R.tot.u,
+  answers:S.answers,questions:ORDER.map(function(id){return{id:id,n:QBY[id].n,yours:S.answers[id]||null,correct:QBY[id].answer,status:R.per[id].st}})};
+ var a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(out,null,2)],{type:'application/json'}));a.download='mock-result.json';document.body.appendChild(a);a.click();document.body.removeChild(a)}catch(e){announce('Download is not available in this browser')}}
+
+/* ---------- answer review (labels and sources revealed only here) ---------- */
+function renderReview(filter){
+ var R=scoreAll(S.answers),f=clear($('vFilters'));
+ [['all','All'],['c','Correct'],['w','Wrong'],['u','Unattempted']].forEach(function(p){var n=p[0]==='all'?Q.length:R.tot[p[0]];
+  var b=el('button',{class:'btn'+(filter===p[0]?' on':''),type:'button','aria-pressed':filter===p[0]?'true':'false',text:p[1]+' ('+n+')'});b.onclick=function(){renderReview(p[0])};f.appendChild(b)});
+ var body=clear($('vBody'));
+ Q.forEach(function(q){var r=R.per[q.id];if(filter!=='all'&&r.st!==filter)return;var yours=S.answers[q.id];
+  var src=q.source&&q.source.url?el('a',{href:q.source.url,target:'_blank',rel:'noopener noreferrer',text:'source ('+(TIER[q.source.tier]||'source')+')'}):null;
+  var card=el('article',{class:'card rv'},el('div',{class:'qhead'},el('span',{text:'Q'+q.n+' \u00b7 '+(q.subject||SECOF[q.id].name)}),
+   el('span',{},el('span',{class:'tag',text:q.label==='PYQ'?'Previous-year question'+(q.year?' '+q.year:''):'Expected question'}),' ',src)),
+   el('div',{class:'qtext',text:q.text}));
+  if(q.text_alt)card.appendChild(el('div',{class:'alt',lang:M.alt_lang||false,text:q.text_alt}));
+  var g=el('div',{class:'opts'});q.options.forEach(function(o){var cor=o.label===q.answer,mine=o.label===yours;
+   g.appendChild(el('div',{class:'opt'+(cor?' cor':'')+(mine?' mine':'')+(mine&&!cor?' wr':'')},el('span',{class:'l',text:o.label}),el('span',{class:'tx',text:o.text}),
+    cor||mine?el('span',{class:'mark '+(cor?'cor':'wr'),text:(cor?'\u2713 Correct answer':'')+(cor&&mine?' \u00b7 ':'')+(mine?'Your answer':'')}):null))});
+  card.appendChild(g);
+  card.appendChild(el('p',{class:'small muted',text:(r.st==='c'?'Correct':r.st==='w'?'Wrong':'Unattempted')+' \u00b7 marks '+fmt(r.m)}));
+  if(q.explanation)card.appendChild(el('div',{class:'expl',text:q.explanation}));
+  body.appendChild(card)});
+ show('review')}
+
+/* ---------- wiring ---------- */
+$('btnBegin').onclick=begin;$('btnViewResult').onclick=function(){renderResult()};
+$('btnSubmit').onclick=openSubmit;$('dsNo').onclick=function(){dlgClose($('dlgSubmit'))};$('dsYes').onclick=function(){submit(false)};
+$('btnHelp').onclick=function(){dlgOpen($('dlgHelp'))};$('dhOk').onclick=function(){dlgClose($('dlgHelp'))};$('btnBack').onclick=function(){renderResult()};
+[].forEach.call($('paneltabs').children,function(b){b.onclick=function(){setPane(b.dataset.pane)}});
+['dlgSubmit','dlgHelp'].forEach(function(id){$(id).addEventListener('cancel',function(e){e.preventDefault();dlgClose($(id))})});
+document.addEventListener('keydown',function(e){
+ if(e.key==='Escape'){dlgClose($('dlgSubmit'));dlgClose($('dlgHelp'));return}
+ if(e.ctrlKey||e.metaKey||e.altKey||$('exam').hidden||S.submitted||OMR||anyDialog())return;
+ var t=e.target&&e.target.tagName;if(t==='INPUT'||t==='TEXTAREA'||t==='SELECT')return;
+ var k=e.key,id=ORDER[S.cur],q=QBY[id];
+ if(k==='ArrowRight'||k==='n'||k==='N'){e.preventDefault();go(1)}else if(k==='ArrowLeft'||k==='p'||k==='P'){e.preventDefault();go(-1)}
+ else if(k==='m'||k==='M'){if(S.marked[id])delete S.marked[id];else S.marked[id]=true;save();renderQ()}
+ else if(k==='c'||k==='C'){delete S.answers[id];save();renderQ()}
+ else if(k==='?'){dlgOpen($('dlgHelp'))}
+ else{var l=/^[1-5]$/.test(k)?'ABCDE'[+k-1]:/^[a-eA-E]$/.test(k)?k.toUpperCase():null;
+  if(l&&q.options.some(function(o){return o.label===l})){S.answers[id]=l;save();renderQ()}}});
+
+/* ---------- boot ---------- */
+if(S.submitted){renderIntro()}
+else if(S.startedAt){if(remain()<=0){S.submitted=true;S.endedAt=S.startedAt+dur();save();renderResult()}else enterExam()}
+else renderIntro();
+})();
+</script>
+</body>
+</html>

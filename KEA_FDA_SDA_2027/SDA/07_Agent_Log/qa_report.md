@@ -26,3 +26,12 @@
 - **Manual browser mock test:** Not run visually; relied on `examkit.py selftest` (`node --check` JS validation passed).
 - **Double-shading (`multiple`) penalty:** Official KEA PDFs are silent; set conservatively to `"wrong"` (`-0.25`). Check physical OMR booklet instructions on exam day.
 - **Parking lot:** Shared open items tracked in `../FDA/07_Agent_Log/_Unverified_Parking_Lot.md` (none asserted in notes).
+
+
+---
+
+## Round-2 Deep Supplements & Pointer Maps QA (`2026-12-30` evening)
+- **Added 2 PUC-level supplements:** `SDA_World_Geography_Basics.md` (`24/24` inline pins) & `SDA_Karnataka_Economic_Survey_2025_26_Highlights.md` (aligned to DES PDF + Govinda Rao 31 Jan 2026 + Vision 2037 `$390–420B`).
+- **Enhanced 2 existing notes** (`SDA_Geography_India_and_Karnataka.md`, `SDA_Karnataka_Environment_and_Development.md`) with all 4 annotated pointer maps placed inline beside matching `[Pin ...]` tables.
+- **Added 1 new lean topic-drill mock** (`SDA_Deep_Drill_Geo_Hist_EconSurvey.html`, 25 Qs, 30 min, `omr-style`, `deep_drill_bank.json` `bank: OK`); **all 12 original HTML mocks untouched**.
+- **Final Automated Checks:** `traceability`: **11/11 covered, 0 missing** · `lint --profile prep --all`: **40 md files, 14 notes checked → 0 error(s), 0 warning(s)**.

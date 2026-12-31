@@ -39,26 +39,32 @@ priority: high
 
 ## 3. Karnataka's 5 National Parks, 5 Tiger Reserves & 4 Ramsar Sites
 
+![Karnataka Protected Areas & Ramsar Sites Annotated Pointer Map — 5 National Parks, 5 Tiger Reserves & 4 Ramsar Wetlands](../assets/karnataka_env_annotated.png)
+
+*Pin guide matching the map above: **Green = National Parks (`[Pin N1]`–`[Pin N5]`)** · **Orange = Other TRs & Biosphere Reserve (`[Pin T1]`, `[Pin T2]`, `[Pin M]`, `[Pin BR]`)** · **Blue = Ramsar Wetlands (`[Pin R1]`–`[Pin R4]`, 4 of India's 103)**.*
+
 ### 5 National Parks & 5 Tiger Reserves
 
 | Protected Area | District(s) | National Park? | Tiger Reserve? |
 |---|---|---|---|
-| **Bandipur** (1974 / TR 1973–74) | Chamarajanagar | Yes | Yes |
-| **Nagarahole** (*Rajiv Gandhi*, 1988 / TR 1999; independent core 2007) | Kodagu & Mysuru | Yes | Yes |
-| **Kali** *(Anshi NP 1987 / Dandeli-Anshi TR 2007)* | Uttara Kannada | Yes | Yes *(Black Panther!)* |
-| **Kudremukh** (1987) | Chikkamagaluru, Udupi, Dakshina Kannada | Yes | No |
-| **Bannerghatta** (1974) | Bengaluru Urban | Yes | No |
-| **Bhadra** (TR 1998) | Chikkamagaluru & Shivamogga | No (WLS) | Yes |
-| **BRT** (*Biligiriranga Swamy Temple*, TR 2011) | Chamarajanagar | No (WLS) | Yes |
+| **Bandipur `[Pin N1]`** (1974 / TR 1973–74) | Chamarajanagar | Yes | Yes |
+| **Nagarahole `[Pin N2]`** (*Rajiv Gandhi*, 1988 / TR 1999; independent core 2007) | Kodagu & Mysuru | Yes | Yes |
+| **Kali `[Pin N5]`** *(Anshi NP 1987 / Dandeli-Anshi TR 2007)* | Uttara Kannada | Yes | Yes *(Black Panther!)* |
+| **Kudremukh `[Pin N4]`** (1987) | Chikkamagaluru, Udupi, Dakshina Kannada | Yes | No |
+| **Bannerghatta `[Pin N3]`** (1974) | Bengaluru Urban | Yes | No |
+| **Bhadra `[Pin T1]`** (TR 1998) | Chikkamagaluru & Shivamogga | No (WLS) | Yes |
+| **BRT `[Pin T2]`** (*Biligiriranga Swamy Temple*, TR 2011) | Chamarajanagar | No (WLS) | Yes |
+| **MM Hills WLS `[Pin M]`** *(TR proposal pending)* | Chamarajanagara | No (WLS) | Pending |
+| **Nilgiri Biosphere Reserve `[Pin BR]`** *(1986, tri-state)* | Chamarajanagara / Kodagu / Mysuru border *(+ TN & KL)* | Biosphere Reserve | — |
 
 ### 4 Ramsar Sites (Wetlands of International Importance)
 
 | Ramsar Site | District / Type | Designated Date |
 |---|---|---|
-| **Ranganathittu Bird Sanctuary** | Mandya *(riverine islets, Kaveri)* | **15 Feb 2022** *(cert. Aug 2022)* |
-| **Aghanashini Estuary** | Uttara Kannada *(coastal mangrove estuary)* | **14 Feb 2023** *(cert. Jan 2024)* |
-| **Magadi Kere Conservation Reserve** | Gadag *(man-made tank, migratory birds)* | **14 Feb 2023** *(cert. Jan 2024)* |
-| **Ankasamudra Bird Conservation Reserve** | Vijayanagara *(irrigation tank)* | **10 Mar 2023** *(cert. Jan 2024)* |
+| **Ranganathittu Bird Sanctuary `[Pin R1]`** | Mandya *(riverine islets, Kaveri)* | **15 Feb 2022** *(cert. Aug 2022)* |
+| **Aghanashini Estuary `[Pin R3]`** | Uttara Kannada *(coastal mangrove estuary)* | **14 Feb 2023** *(cert. Jan 2024)* |
+| **Magadi Kere Conservation Reserve `[Pin R4]`** | Gadag *(man-made tank, migratory birds)* | **14 Feb 2023** *(cert. Jan 2024)* |
+| **Ankasamudra Bird Conservation Reserve `[Pin R2]`** | Vijayanagara *(irrigation tank)* | **10 Mar 2023** *(cert. Jan 2024)* |
 
 ```mermaid
 flowchart TD
@@ -98,6 +104,7 @@ This flowchart links Karnataka's three major environmental flashpoints to its la
 
 ## Related notes
 - [[SDA_Geography_India_and_Karnataka]]
+- [[SDA_World_Geography_Basics]]
 - [[SDA_Karnataka_Economy_RDPR_Cooperatives]]
 - [[SDA_Everyday_Science_and_Observation]]
 - [[SDA_Current_Affairs_2026_Quick_Pack]]

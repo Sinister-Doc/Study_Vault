@@ -22,15 +22,21 @@ Built & verified **`2026-12-30`** from the official KEA notifications **`ED/KEA/
 
 ## Vault Map
 - **Syllabus & Pattern:** `02_Syllabus_and_Pattern/` → [[Exam_Brief]], [[Discrepancy_Log]], [[Traceability_Matrix]], `Raw_Syllabus/`, `exam_config.json`, `syllabus_lines.json`
-- **Core Notes (19 notes, 100% syllabus covered):** `03_Notes/`
+- **Core Quick Notes (19 notes, 10-day sprint track):** `03_Notes/01–04/`
   - `01_History_and_Society/` (5 notes): [[Ancient_and_Medieval_India]], [[Modern_India_and_Freedom_Struggle]], [[Karnataka_History_and_Culture]], [[Indian_Society_and_Social_Science]], [[Karnataka_Land_Reforms_and_Social_Change]]
   - `02_Geography_Economy_Environment/` (5 notes): [[Indian_Geography]], [[Karnataka_Geography]], [[Karnataka_Environment_and_Development]], [[Karnataka_Economy_Overview]], [[Rural_Development_Panchayat_Raj_Cooperatives]]
   - `03_Polity_Science_Aptitude/` (5 notes): [[Indian_Constitution_and_Public_Admin]], [[General_Science_Physics_and_Chemistry]], [[General_Science_Biology_and_Health]], [[Science_Tech_in_Karnataka_Administration]], [[Practical_Knowledge_and_Mental_Ability]]
   - `04_Paper2_Languages_Computer/` (4 notes): [[General_Kannada_Grammar_and_Usage]], [[General_Kannada_Sahitya_and_Poets]], [[General_English_Grammar_and_Vocab]], [[Computer_Knowledge_Complete]]
-  - `assets/`: **10 real Wikimedia Commons maps + 2 Nano Banana infographics** (all offline PNG/JPG, credited in `SOURCES_AND_CREDITS.md`)
+- **Textbook-Depth Reference Modules (5 Hubs + 23 Deep Chapters — pick & choose where you want mastery!):**
+  - `05_Deep_Karnataka_History/` → [[Karnataka_History_Deep_Hub]] *(7 chapters: Suryanath U. Kamath / Epigraphia Carnatica / KTBS)*
+  - `06_Deep_Indian_History/` → [[Indian_History_Deep_Hub]] *(4 chapters: R. S. Sharma / Satish Chandra / Spectrum / Bipan Chandra)*
+  - `07_Deep_Geography_Karnataka_and_World/` → [[Geography_Deep_Hub]] *(5 chapters: Ranganatha / G. C. Leong / Majid Husain / NCERT — inline `[Pin ...]` pointer maps!)*
+  - `08_Deep_Polity_and_Governance/` → [[Polity_Governance_Deep_Hub]] *(4 chapters: M. Laxmikanth / D. D. Basu / 2nd ARC / KA Acts)*
+  - `09_Deep_Economic_Survey_and_Budget/` → [[Economic_Survey_Deep_Hub]] *(3 chapters: Official 674-page DES Survey 2025–26 PDF / Budget 2026–27 / RBI Dec 2026)*
+- `03_Notes/assets/`: **10 Wikimedia Commons PNG maps + 4 Numbered-Pin Annotated Pointer Maps + 2 Nano Banana JPG infographics** (`SOURCES_AND_CREDITS.md`)
 - **Current Affairs 2026 (`as of 2026-12-30`, 4 packs):** `04_Current_Affairs_GK/` → [[01_Karnataka_Current_Affairs_2026]], [[02_National_and_Polity_CA_2026]], [[03_Awards_Sports_Summits_Indices_2026]], [[04_Science_ISRO_Environment_CA_2026]]
-- **Resources & Verbatim PYQs:** `05_Resources/` → [[Source_Registry]], [[YouTube_Resources]], [[PYQ_Analysis]], `PYQ_Archive/` (8 verbatim papers), `Question_Bank/` (`question_bank.json` = 814 validated Qs)
-- **Offline Mock Tests (13 HTML mocks):** `06_Mock_Tests/` (see `06_Mock_Tests/README.md`)
+- **Resources & Verbatim PYQs:** `05_Resources/` → [[Source_Registry]], [[YouTube_Resources]], [[PYQ_Analysis]], `PYQ_Archive/` (8 verbatim papers), `Question_Bank/` (`question_bank.json` = 814 Qs; `deep_drill_bank.json` = 40 deep-module drill Qs)
+- **Offline Mock Tests (14 HTML mocks):** `06_Mock_Tests/` (13 original mocks untouched + **new** `FDA_Deep_Drill_Hist_Geo_Polity_EconSurvey.html`; see `06_Mock_Tests/README.md`)
 - **Verification & Build Log:** `07_Agent_Log/` → `fact_check_ledger.md` (+ topic audit logs), `_Unverified_Parking_Lot.md`, `decisions.md`, `qa_report.md`
 
 ## Coverage Summary

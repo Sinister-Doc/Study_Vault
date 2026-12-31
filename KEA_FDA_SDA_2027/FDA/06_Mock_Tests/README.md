@@ -31,3 +31,11 @@ Built with `examkit.py build-mock` from `02_Syllabus_and_Pattern/exam_config.jso
 
 > **Note on question counts:** Kannada v1/v2 use 34 (leaving 70 spare for future v3/v4) and Computer v1 uses 29 (119 single-key total; 30 for v2). One genuine KEA dual-key PYQ (`2025_KLC_Asst_JrAsst_Mar_P2-Q072`) is preserved in `pyq_raw_fda.json` and `05_Resources/PYQ_Archive/`.
 > **Note on expected questions:** In `FDA_Full_P1_v1` (20 expected) and `FDA_General_Knowledge_v1` (15 expected, 30%), the expected items cover triple-verified **2026 Current Affairs**, **107th Amendment Act 2026**, **UNDP HDR 2026**, **VB–G RAM G Act, 2025 (in force 1 Jul 2026)**, **Nobel/Padma 2026**, and **Karnataka Budget 2026-27** in the exact 2026 KEA statement/chronological/match-the-following style.
+
+
+## Added Deep Textbook Drill Mock (Original 13 Mocks Untouched)
+| File | Scope | Questions | PYQ | Expected (Triple-Verified Deep Notes) | Duration |
+|---|---|---:|---:|---:|---:|
+| `FDA_Deep_Drill_Hist_Geo_Polity_EconSurvey.html` | KA/IN History, World Geo (Pin maps), Polity (2026 Acts/SC/371J), Econ Survey 2025–26 & Dec 2026 RBI/MoSPI | 40 | 0 | 40 | 45 min |
+
+> Built from `05_Resources/Question_Bank/deep_drill_bank.json` using the exact same lean, offline, single-file `omr-style` template. None of the 13 original HTML mocks were modified.

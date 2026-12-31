@@ -1,0 +1,1446 @@
+{
+  "exam": "KEA FDA 2026-27 Deep Textbook Drill",
+  "generated": "2026-12-30",
+  "questions": [
+    {
+      "id": "DD-FDA-001",
+      "exam": "KEA Deep Textbook Drill 2026-27",
+      "year": 2026,
+      "paper": "P1",
+      "qno": 1,
+      "subject": "General Knowledge",
+      "syllabus_id": "P1-1.6",
+      "label": "expected",
+      "verbatim": false,
+      "source_url": "https://textbooks.karnataka.gov.in/",
+      "source_tier": 1,
+      "key_source": "Triple-verified 2026-12-30 deep textbook drill (expected, NOT PYQ)",
+      "text": "Consider the following statements about the Kadambas and Western Gangas:\n(a) The Halmidi inscription (c. 450 CE) was issued during the reign of Kadamba King Kakusthavarma.\n(b) The Talagunda pillar inscription was composed by poet Kubja.\n(c) The monolithic Gommateshwara statue at Shravanabelagola was consecrated in 981 CE by Chavundaraya under Rachamalla IV.\nHow many of the above statements are correct?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Only one"
+        },
+        {
+          "label": "B",
+          "text": "Only two"
+        },
+        {
+          "label": "C",
+          "text": "All three"
+        },
+        {
+          "label": "D",
+          "text": "None"
+        }
+      ],
+      "answer": "C",
+      "explanation": "All three statements are textbook-verified (Suryanath U. Kamath; Epigraphia Carnatica): Halmidi c. 450 CE (Kakusthavarma), Talagunda (Kubja), and Gommateshwara 981 CE (Chavundaraya, Ganga King Rachamalla IV).",
+      "style": "statement-based"
+    },
+    {
+      "id": "DD-FDA-002",
+      "exam": "KEA Deep Textbook Drill 2026-27",
+      "year": 2026,
+      "paper": "P1",
+      "qno": 2,
+      "subject": "General Knowledge",
+      "syllabus_id": "P1-1.6",
+      "label": "expected",
+      "verbatim": false,
+      "source_url": "https://whc.unesco.org/en/list/1670/",
+      "source_tier": 1,
+      "key_source": "Triple-verified 2026-12-30 deep textbook drill (expected, NOT PYQ)",
+      "text": "Which of the following correctly pairs Hoysala-era monuments with their master sculptors?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Belur Chennakeshava (1117 CE) — Ruvari Mallitamma"
+        },
+        {
+          "label": "B",
+          "text": "Belur Chennakeshava (1117 CE) — Dasoja and Chavana"
+        },
+        {
+          "label": "C",
+          "text": "Somanathapura (1268 CE) — Kubja"
+        },
+        {
+          "label": "D",
+          "text": "Badami Cave 3 (578 CE) — Ravikirti"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Dasoja and Chavana are inscribed sculptors at Belur Chennakeshava (1117 CE); Ruvari Mallitamma worked later (1196–1268 CE, e.g., Amruteshwara and Somanathapura).",
+      "style": "direct-trap"
+    },
+    {
+      "id": "DD-FDA-003",
+      "exam": "KEA Deep Textbook Drill 2026-27",
+      "year": 2026,
+      "paper": "P1",
+      "qno": 3,
+      "subject": "General Knowledge",
+      "syllabus_id": "P1-1.6",
+      "label": "expected",
+      "verbatim": false,
+      "source_url": "https://asi.nic.in/",
+      "source_tier": 1,
+      "key_source": "Triple-verified 2026-12-30 deep textbook drill (expected, NOT PYQ)",
+      "text": "Arrange the following Kannada inscriptions / literary works in chronological order:\n(a) Halmidi Inscription\n(b) Aihole Prashasti (Ravikirti)\n(c) Kavirajamarga\n(d) Shabdamanidarpana (Kesiraja)",
+      "options": [
+        {
+          "label": "A",
+          "text": "(a), (b), (c), (d)"
+        },
+        {
+          "label": "B",
+          "text": "(b), (a), (c), (d)"
+        },
+        {
+          "label": "C",
+          "text": "(a), (c), (b), (d)"
+        },
+        {
+          "label": "D",
+          "text": "(a), (b), (d), (c)"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Chronology: Halmidi (c. 450 CE) -> Aihole Prashasti (634 CE) -> Kavirajamarga (c. 850 CE) -> Shabdamanidarpana (1260 CE).",
+      "style": "chronology"
+    },
+    {
+      "id": "DD-FDA-004",
+      "exam": "KEA Deep Textbook Drill 2026-27",
+      "year": 2026,
+      "paper": "P1",
+      "qno": 4,
+      "subject": "General Knowledge",
+      "syllabus_id": "P1-1.9",
+      "label": "expected",
+      "verbatim": false,
+      "source_url": "https://textbooks.karnataka.gov.in/",
+      "source_tier": 1,
+      "key_source": "Triple-verified 2026-12-30 deep textbook drill (expected, NOT PYQ)",
+      "text": "Statement-I: Madara Chennaiah's primary ankita nama (pen name) in Vachana literature is 'Nijaatmaraama Raamana'.\nStatement-II: Onake Obavva, heroine of Chitradurga, was the wife of guard Kahale Mudda Hanuma.\nWhich option is correct?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Both Statement-I and Statement-II are correct"
+        },
+        {
+          "label": "B",
+          "text": "Both are incorrect"
+        },
+        {
+          "label": "C",
+          "text": "Only Statement-I is correct"
+        },
+        {
+          "label": "D",
+          "text": "Only Statement-II is correct"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Both statements are verified: Madara Chennaiah's primary ankita is 'Nijaatmaraama Raamana' (variant: Chennarama), and Onake Obavva's husband was Kahale Mudda Hanuma.",
+      "style": "statement-based"
+    },
+    {
+      "id": "DD-FDA-005",
+      "exam": "KEA Deep Textbook Drill 2026-27",
+      "year": 2026,
+      "paper": "P1",
+      "qno": 5,
+      "subject": "General Knowledge",
+      "syllabus_id": "P1-1.6",
+      "label": "expected",
+      "verbatim": false,
+      "source_url": "https://raichur.nic.in/",
+      "source_tier": 1,
+      "key_source": "Triple-verified 2026-12-30 deep textbook drill (expected, NOT PYQ)",
+      "text": "Match the following Karnataka Ashokan Edict / archaeological sites with their district:\n(a) Sannati & Kanaganahalli — (i) Koppal\n(b) Maski — (ii) Chitradurga\n(c) Brahmagiri — (iii) Kalaburagi\n(d) Gavimath & Palkigundu — (iv) Raichur",
+      "options": [
+        {
+          "label": "A",
+          "text": "(a)-(iii), (b)-(iv), (c)-(ii), (d)-(i)"
+        },
+        {
+          "label": "B",
+          "text": "(a)-(iv), (b)-(iii), (c)-(ii), (d)-(i)"
+        },
+        {
+          "label": "C",
+          "text": "(a)-(iii), (b)-(ii), (c)-(iv), (d)-(i)"
+        },
+        {
+          "label": "D",
+          "text": "(a)-(i), (b)-(iv), (c)-(ii), (d)-(iii)"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Sannati & Kanaganahalli are in Kalaburagi (Chitapur taluk), Maski in Raichur (1915), Brahmagiri in Chitradurga (Rice, 1891), and Gavimath/Palkigundu in Koppal.",
+      "style": "match"
+    },
+    {
+      "id": "DD-FDA-006",
+      "exam": "KEA Deep Textbook Drill 2026-27",
+      "year": 2026,
+      "paper": "P1",
+      "qno": 6,
+      "subject": "General Knowledge",
+      "syllabus_id": "P1-1.6",
+      "label": "expected",
+      "verbatim": false,
+      "source_url": "https://textbooks.karnataka.gov.in/",
+      "source_tier": 1,
+      "key_source": "Triple-verified 2026-12-30 deep textbook drill (expected, NOT PYQ)",
+      "text": "Consider the following statements regarding the Isuru uprising (September 1942) during the Quit India movement:\n(a) Isuru in Shivamogga district declared itself 'Swatantra Halli'.\n(b) Five villagers including K. Gurappa and Jeenahalli Mallappa were hanged in March 1943.\nWhich of the statements given above is/are correct?",
+      "options": [
+        {
+          "label": "A",
+          "text": "(a) only"
+        },
+        {
+          "label": "B",
+          "text": "(b) only"
+        },
+        {
+          "label": "C",
+          "text": "Both (a) and (b)"
+        },
+        {
+          "label": "D",
+          "text": "Neither (a) nor (b)"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Both statements are verified: the 5 Isuru martyrs hanged in March 1943 were K. Gurappa, Jeenahalli Mallappa, Badakalli Halappa, Goudru Shankarappa, and Suryanarayanachari.",
+      "style": "statement-based"
+    },
+    {
+      "id": "DD-FDA-007",
+      "exam": "KEA Deep Textbook Drill 2026-27",
+      "year": 2026,
+      "paper": "P1",
+      "qno": 7,
+      "subject": "General Knowledge",
+      "syllabus_id": "P1-1.6",
+      "label": "expected",
+      "verbatim": false,
+      "source_url": "https://ncert.nic.in/",
+      "source_tier": 1,
+      "key_source": "Triple-verified 2026-12-30 deep textbook drill (expected, NOT PYQ)",
+      "text": "Which of the following correctly describes Chola local self-government documented in the Uttaramerur inscriptions (919/921 CE, Parantaka I)?\n(a) The village was divided into 30 wards (kudumbu).\n(b) Members were chosen by lottery (Kudavolai) into annual committees (Variyams).\n(c) Candidates had to be aged 35–70 and own taxable land (at least ¼ veli).\nHow many statements are correct?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Only one"
+        },
+        {
+          "label": "B",
+          "text": "Only two"
+        },
+        {
+          "label": "C",
+          "text": "All three"
+        },
+        {
+          "label": "D",
+          "text": "None"
+        }
+      ],
+      "answer": "C",
+      "explanation": "All three match the Uttaramerur epigraphs of Parantaka I (919/921 CE).",
+      "style": "statement-based"
+    },
+    {
+      "id": "DD-FDA-008",
+      "exam": "KEA Deep Textbook Drill 2026-27",
+      "year": 2026,
+      "paper": "P1",
+      "qno": 8,
+      "subject": "General Knowledge",
+      "syllabus_id": "P1-1.6",
+      "label": "expected",
+      "verbatim": false,
+      "source_url": "https://textbooks.karnataka.gov.in/",
+      "source_tier": 1,
+      "key_source": "Triple-verified 2026-12-30 deep textbook drill (expected, NOT PYQ)",
+      "text": "Consider the following statements about the Mysore Kingdom and Dewans:\n(a) Shivanasamudra hydroelectric project (1902) was planned under Dewan Sir K. Seshadri Iyer.\n(b) Land for IISc Bengaluru (1909) was granted under Nalwadi Krishnaraja Wadiyar prior to Sir M. Visvesvaraya's Dewanship (1912–18).\n(c) The Miller Committee (1918) examined reservation for Backward Classes in government jobs.\nWhich are correct?",
+      "options": [
+        {
+          "label": "A",
+          "text": "(a) and (b) only"
+        },
+        {
+          "label": "B",
+          "text": "(b) and (c) only"
+        },
+        {
+          "label": "C",
+          "text": "(a) and (c) only"
+        },
+        {
+          "label": "D",
+          "text": "(a), (b) and (c)"
+        }
+      ],
+      "answer": "D",
+      "explanation": "All three statements are verified: Seshadri Iyer planned Shivanasamudra (commissioned 1902), IISc received 371 acres in 1909, and Sir M.V. served as Dewan 1912–18.",
+      "style": "statement-based"
+    },
+    {
+      "id": "DD-FDA-009",
+      "exam": "KEA Deep Textbook Drill 2026-27",
+      "year": 2026,
+      "paper": "P1",
+      "qno": 9,
+      "subject": "General Knowledge",
+      "syllabus_id": "P1-1.10",
+      "label": "expected",
+      "verbatim": false,
+      "source_url": "https://prsindia.org/",
+      "source_tier": 1,
+      "key_source": "Triple-verified 2026-12-30 deep textbook drill (expected, NOT PYQ)",
+      "text": "With reference to Karnataka Land Reforms, consider:\n(a) Form 7A occupancy-right applications are governed by Section 77A (inserted w.e.f. 1 Nov 1998).\n(b) The 2020 Amendment (Act 56 of 2020) omitted Sections 79A, 79B, and 79C and doubled Section 63 land ceilings.\n(c) The Madhusudan R. Naik Commission submitted its fresh socio-economic survey report on 27 May 2026 (~1.66 crore households).\nHow many statements are correct?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Only one"
+        },
+        {
+          "label": "B",
+          "text": "Only two"
+        },
+        {
+          "label": "C",
+          "text": "All three"
+        },
+        {
+          "label": "D",
+          "text": "None"
+        }
+      ],
+      "answer": "C",
+      "explanation": "All three statements are verified (Indian Kanoon, PRS India, The Hindu): Form 7A = Sec. 77A (not Sec. 77), Act 56 of 2020 repealed 79A/B/C, and Naik Commission reported 27 May 2026.",
+      "style": "statement-based"
+    },
+    {
+      "id": "DD-FDA-010",
+      "exam": "KEA Deep Textbook Drill 2026-27",
+      "year": 2026,
+      "paper": "P1",
+      "qno": 10,
+      "subject": "General Knowledge",
+      "syllabus_id": "P1-1.6",
+      "label": "expected",
+      "verbatim": false,
+      "source_url": "https://ncert.nic.in/",
+      "source_tier": 1,
+      "key_source": "Triple-verified 2026-12-30 deep textbook drill (expected, NOT PYQ)",
+      "text": "Arrange the following Modern Indian historical events in chronological order:\n(a) Death of Mir Jafar\n(b) Treaty of Allahabad\n(c) RIN Mutiny\n(d) Royal Assent to the Indian Independence Act",
+      "options": [
+        {
+          "label": "A",
+          "text": "(a), (b), (c), (d)"
+        },
+        {
+          "label": "B",
+          "text": "(b), (a), (c), (d)"
+        },
+        {
+          "label": "C",
+          "text": "(a), (b), (d), (c)"
+        },
+        {
+          "label": "D",
+          "text": "(b), (c), (a), (d)"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Exact dates: Mir Jafar died 5 Feb 1765 -> Treaty of Allahabad Aug 1765 -> RIN Mutiny 18 Feb 1946 -> Indian Independence Act assent 18 Jul 1947.",
+      "style": "chronology"
+    },
+    {
+      "id": "DD-FDA-011",
+      "exam": "KEA Deep Textbook Drill 2026-27",
+      "year": 2026,
+      "paper": "P1",
+      "qno": 11,
+      "subject": "General Knowledge",
+      "syllabus_id": "P1-1.6",
+      "label": "expected",
+      "verbatim": false,
+      "source_url": "https://vijayapura.nic.in/",
+      "source_tier": 1,
+      "key_source": "Triple-verified 2026-12-30 deep textbook drill (expected, NOT PYQ)",
+      "text": "Which of the following is NOT correctly paired regarding Deccan / Vijayapura monuments?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Jami Masjid, Vijayapura — Ali Adil Shah I"
+        },
+        {
+          "label": "B",
+          "text": "Ibrahim Roza — Ibrahim Adil Shah II"
+        },
+        {
+          "label": "C",
+          "text": "Navarasapura — Ibrahim Adil Shah II"
+        },
+        {
+          "label": "D",
+          "text": "Barid Shahi Bidar founder — Qasim Barid taking title 'Shah' in 1489"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Qasim Barid I held de facto power from 1489/1492, while Ali Barid I was the first ruler of Bidar to assume the royal title 'Shah'.",
+      "style": "negative"
+    },
+    {
+      "id": "DD-FDA-012",
+      "exam": "KEA Deep Textbook Drill 2026-27",
+      "year": 2026,
+      "paper": "P1",
+      "qno": 12,
+      "subject": "General Knowledge",
+      "syllabus_id": "P1-1.4",
+      "label": "expected",
+      "verbatim": false,
+      "source_url": "https://www.census2011.co.in/census/state/karnataka.html",
+      "source_tier": 1,
+      "key_source": "Triple-verified 2026-12-30 deep textbook drill (expected, NOT PYQ)",
+      "text": "According to the 2011 Census, what are the correct population figures for Karnataka's two Particularly Vulnerable Tribal Groups (PVTGs)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Jenu Kuruba 36,076 and Koraga 14,794 (in Karnataka)"
+        },
+        {
+          "label": "B",
+          "text": "Jenu Kuruba 14,794 and Koraga 36,076"
+        },
+        {
+          "label": "C",
+          "text": "Jenu Kuruba 42,000 and Soliga 16,376"
+        },
+        {
+          "label": "D",
+          "text": "Koraga 16,376 in Karnataka alone"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Census 2011: Jenu Kuruba = 36,076; Koraga = 14,794 in Karnataka (plus 1,582 in Keralam = 16,376 total).",
+      "style": "direct"
+    },
+    {
+      "id": "DD-FDA-013",
+      "exam": "KEA Deep Textbook Drill 2026-27",
+      "year": 2026,
+      "paper": "P1",
+      "qno": 13,
+      "subject": "General Knowledge",
+      "syllabus_id": "P1-1.3",
+      "label": "expected",
+      "verbatim": false,
+      "source_url": "https://www.noaa.gov/",
+      "source_tier": 1,
+      "key_source": "Triple-verified 2026-12-30 deep textbook drill (expected, NOT PYQ)",
+      "text": "On our World Geography Annotated Pointer Map, match the strait/canal pin code with the water bodies it connects:\n(a) Strait of Hormuz (Pin S1) — (i) Red Sea & Gulf of Aden\n(b) Bab-el-Mandeb (Pin S3) — (ii) Mediterranean & Atlantic\n(c) Strait of Gibraltar (Pin S4) — (iii) Persian Gulf & Gulf of Oman\n(d) Strait of Malacca (Pin S2) — (iv) Indian Ocean & Pacific/South China Sea",
+      "options": [
+        {
+          "label": "A",
+          "text": "(a)-(iii), (b)-(i), (c)-(ii), (d)-(iv)"
+        },
+        {
+          "label": "B",
+          "text": "(a)-(i), (b)-(iii), (c)-(ii), (d)-(iv)"
+        },
+        {
+          "label": "C",
+          "text": "(a)-(iii), (b)-(ii), (c)-(i), (d)-(iv)"
+        },
+        {
+          "label": "D",
+          "text": "(a)-(iv), (b)-(i), (c)-(ii), (d)-(iii)"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Hormuz (S1): Persian Gulf–Oman; Bab-el-Mandeb (S3): Red Sea–Gulf of Aden; Gibraltar (S4): Mediterranean–Atlantic; Malacca (S2): Indian–Pacific/South China Sea.",
+      "style": "match"
+    },
+    {
+      "id": "DD-FDA-014",
+      "exam": "KEA Deep Textbook Drill 2026-27",
+      "year": 2026,
+      "paper": "P1",
+      "qno": 14,
+      "subject": "General Knowledge",
+      "syllabus_id": "P1-1.3",
+      "label": "expected",
+      "verbatim": false,
+      "source_url": "https://www.noaa.gov/",
+      "source_tier": 1,
+      "key_source": "Triple-verified 2026-12-30 deep textbook drill (expected, NOT PYQ)",
+      "text": "Which of the following ocean currents shown on the World Geography map are COLD currents?\n(a) Humboldt / Peru Current (Pin C1)\n(b) Benguela Current (Pin C2)\n(c) Kuroshio Current (Pin W2)\n(d) Labrador Current (Pin C3)",
+      "options": [
+        {
+          "label": "A",
+          "text": "(a), (b) and (d) only"
+        },
+        {
+          "label": "B",
+          "text": "(a) and (c) only"
+        },
+        {
+          "label": "C",
+          "text": "(b), (c) and (d) only"
+        },
+        {
+          "label": "D",
+          "text": "(a), (b), (c) and (d)"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Humboldt (C1), Benguela (C2), and Labrador (C3) are cold currents (blue pins). Kuroshio (W2) and Gulf Stream (W1) are warm currents (red pins).",
+      "style": "statement-based"
+    },
+    {
+      "id": "DD-FDA-015",
+      "exam": "KEA Deep Textbook Drill 2026-27",
+      "year": 2026,
+      "paper": "P1",
+      "qno": 15,
+      "subject": "General Knowledge",
+      "syllabus_id": "P1-1.3",
+      "label": "expected",
+      "verbatim": false,
+      "source_url": "https://ncert.nic.in/",
+      "source_tier": 1,
+      "key_source": "Triple-verified 2026-12-30 deep textbook drill (expected, NOT PYQ)",
+      "text": "Match the temperate grasslands (World Geography map) with their continent/country:\n(a) Prairies (Pin L7) — (i) South Africa\n(b) Pampas (Pin L8) — (ii) Australia\n(c) Velds (Pin L9) — (iii) North America\n(d) Downs (Pin L11) — (iv) Argentina",
+      "options": [
+        {
+          "label": "A",
+          "text": "(a)-(iii), (b)-(iv), (c)-(i), (d)-(ii)"
+        },
+        {
+          "label": "B",
+          "text": "(a)-(iv), (b)-(iii), (c)-(i), (d)-(ii)"
+        },
+        {
+          "label": "C",
+          "text": "(a)-(iii), (b)-(i), (c)-(iv), (d)-(ii)"
+        },
+        {
+          "label": "D",
+          "text": "(a)-(ii), (b)-(iv), (c)-(i), (d)-(iii)"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Prairies = N. America (L7), Pampas = Argentina (L8), Velds = South Africa (L9), Downs = Australia (L11), Steppes = Eurasia (L10).",
+      "style": "match"
+    },
+    {
+      "id": "DD-FDA-016",
+      "exam": "KEA Deep Textbook Drill 2026-27",
+      "year": 2026,
+      "paper": "P1",
+      "qno": 16,
+      "subject": "General Knowledge",
+      "syllabus_id": "P1-1.3",
+      "label": "expected",
+      "verbatim": false,
+      "source_url": "https://www.npcil.nic.in/",
+      "source_tier": 1,
+      "key_source": "Triple-verified 2026-12-30 deep textbook drill (expected, NOT PYQ)",
+      "text": "Consider the following statements about Kaiga Generating Station (Pin 8, Uttara Kannada):\n(a) AERB granted clearance for Kaiga Units 5 & 6 (2×700 MW PHWR) on 24 February 2026.\n(b) First Pour of Concrete occurred on 1 March 2026.\n(c) Once completed, total Kaiga capacity will rise from 880 MW to 2,280 MW.\nHow many statements are correct?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Only one"
+        },
+        {
+          "label": "B",
+          "text": "Only two"
+        },
+        {
+          "label": "C",
+          "text": "All three"
+        },
+        {
+          "label": "D",
+          "text": "None"
+        }
+      ],
+      "answer": "C",
+      "explanation": "All three statements are confirmed via PIB and NPCIL: 880 MW + 1,400 MW = 2,280 MW.",
+      "style": "statement-based"
+    },
+    {
+      "id": "DD-FDA-017",
+      "exam": "KEA Deep Textbook Drill 2026-27",
+      "year": 2026,
+      "paper": "P1",
+      "qno": 17,
+      "subject": "General Knowledge",
+      "syllabus_id": "P1-1.3",
+      "label": "expected",
+      "verbatim": false,
+      "source_url": "https://waterresources.karnataka.gov.in/",
+      "source_tier": 1,
+      "key_source": "Triple-verified 2026-12-30 deep textbook drill (expected, NOT PYQ)",
+      "text": "Which of the following correctly lists Karnataka's river-basin area shares in descending order?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Krishna (59.48%) > Kaveri (17.99%) > West-flowing (12.73%) > North Pennar (3.64%)"
+        },
+        {
+          "label": "B",
+          "text": "Kaveri (59.48%) > Krishna (17.99%) > West-flowing (12.73%)"
+        },
+        {
+          "label": "C",
+          "text": "Krishna (42%) > West-flowing (30%) > Kaveri (20%)"
+        },
+        {
+          "label": "D",
+          "text": "Godavari (17.99%) > Krishna (59.48%) > Kaveri (12.73%)"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Official Karnataka drainage shares: Krishna 59.48%, Kaveri 17.99%, West-flowing 12.73%, North Pennar 3.64%, Godavari 2.31%, South Pennar 2.29%, Palar 1.56%.",
+      "style": "direct"
+    },
+    {
+      "id": "DD-FDA-018",
+      "exam": "KEA Deep Textbook Drill 2026-27",
+      "year": 2026,
+      "paper": "P1",
+      "qno": 18,
+      "subject": "General Knowledge",
+      "syllabus_id": "P1-1.3",
+      "label": "expected",
+      "verbatim": false,
+      "source_url": "https://uasbangalore.edu.in/",
+      "source_tier": 1,
+      "key_source": "Triple-verified 2026-12-30 deep textbook drill (expected, NOT PYQ)",
+      "text": "How many Agro-Climatic Zones is Karnataka divided into under the NARP classification (UAS Bengaluru)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "6 zones"
+        },
+        {
+          "label": "B",
+          "text": "8 zones"
+        },
+        {
+          "label": "C",
+          "text": "10 zones"
+        },
+        {
+          "label": "D",
+          "text": "12 zones"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Karnataka has 10 Agro-Climatic Zones under NARP (North-Eastern Transition to Coastal Zone).",
+      "style": "direct"
+    },
+    {
+      "id": "DD-FDA-019",
+      "exam": "KEA Deep Textbook Drill 2026-27",
+      "year": 2026,
+      "paper": "P1",
+      "qno": 19,
+      "subject": "General Knowledge",
+      "syllabus_id": "P1-1.14",
+      "label": "expected",
+      "verbatim": false,
+      "source_url": "https://www.thehindu.com/",
+      "source_tier": 1,
+      "key_source": "Triple-verified 2026-12-30 deep textbook drill (expected, NOT PYQ)",
+      "text": "Consider the following statements about Karnataka's wild elephant population:\n(a) In the SAIEE 2021–25 DNA-based Elephant Census (released Oct 2025), Karnataka ranked #1 with 6,013 elephants.\n(b) The earlier 2023 state visual/dung-count estimate was 6,395.\n(c) India's total SAIEE 2021–25 DNA elephant estimate was 22,446.\nHow many statements are correct?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Only one"
+        },
+        {
+          "label": "B",
+          "text": "Only two"
+        },
+        {
+          "label": "C",
+          "text": "All three"
+        },
+        {
+          "label": "D",
+          "text": "None"
+        }
+      ],
+      "answer": "C",
+      "explanation": "All three statements are verified: SAIEE 2021–25 (Oct 2025) put Karnataka #1 at 6,013 (range 4,792–7,235) out of 22,446 nationwide; 2023 state estimate was 6,395.",
+      "style": "statement-based"
+    },
+    {
+      "id": "DD-FDA-020",
+      "exam": "KEA Deep Textbook Drill 2026-27",
+      "year": 2026,
+      "paper": "P1",
+      "qno": 20,
+      "subject": "General Knowledge",
+      "syllabus_id": "P1-1.14",
+      "label": "expected",
+      "verbatim": false,
+      "source_url": "https://indianwetlands.in/",
+      "source_tier": 1,
+      "key_source": "Triple-verified 2026-12-30 deep textbook drill (expected, NOT PYQ)",
+      "text": "Match Karnataka's 4 Ramsar wetlands (Pins R1–R4) with their approximate areas:\n(a) Ranganathittu BS (R1) — (i) 4,801 ha\n(b) Ankasamudra BCR (R2) — (ii) 518 ha\n(c) Aghanashini Estuary (R3) — (iii) 54.38 ha\n(d) Magadi Kere CR (R4) — (iv) 98.76 ha",
+      "options": [
+        {
+          "label": "A",
+          "text": "(a)-(ii), (b)-(iv), (c)-(i), (d)-(iii)"
+        },
+        {
+          "label": "B",
+          "text": "(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)"
+        },
+        {
+          "label": "C",
+          "text": "(a)-(ii), (b)-(i), (c)-(iv), (d)-(iii)"
+        },
+        {
+          "label": "D",
+          "text": "(a)-(iii), (b)-(iv), (c)-(i), (d)-(ii)"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Official Ramsar areas: Ranganathittu = 518 ha, Ankasamudra = 98.76 ha, Aghanashini Estuary = 4,801 ha, Magadi Kere = 54.38 ha.",
+      "style": "match"
+    },
+    {
+      "id": "DD-FDA-021",
+      "exam": "KEA Deep Textbook Drill 2026-27",
+      "year": 2026,
+      "paper": "P1",
+      "qno": 21,
+      "subject": "General Knowledge",
+      "syllabus_id": "P1-1.3",
+      "label": "expected",
+      "verbatim": false,
+      "source_url": "https://shipmin.gov.in/",
+      "source_tier": 1,
+      "key_source": "Triple-verified 2026-12-30 deep textbook drill (expected, NOT PYQ)",
+      "text": "According to the MoPSW/SoI/NHO revised coastline measurement (29 April 2025), what are India's and Karnataka's revised coastlines?",
+      "options": [
+        {
+          "label": "A",
+          "text": "India 7,516.60 km; Karnataka 320 km"
+        },
+        {
+          "label": "B",
+          "text": "India 11,098.81 km; Karnataka 343.30 km"
+        },
+        {
+          "label": "C",
+          "text": "India 11,098.81 km; Karnataka 280 km"
+        },
+        {
+          "label": "D",
+          "text": "India 15,106.70 km; Karnataka 343.30 km"
+        }
+      ],
+      "answer": "B",
+      "explanation": "29 Apr 2025 revision: India coastline = 11,098.81 km (land border = 15,106.7 km per MHA); Karnataka = 343.30 km.",
+      "style": "direct"
+    },
+    {
+      "id": "DD-FDA-022",
+      "exam": "KEA Deep Textbook Drill 2026-27",
+      "year": 2026,
+      "paper": "P1",
+      "qno": 22,
+      "subject": "General Knowledge",
+      "syllabus_id": "P1-1.3",
+      "label": "expected",
+      "verbatim": false,
+      "source_url": "https://vadhvanport.in/",
+      "source_tier": 1,
+      "key_source": "Triple-verified 2026-12-30 deep textbook drill (expected, NOT PYQ)",
+      "text": "Statement-I: South Coast Railway (SCoR), headquartered at Visakhapatnam (Pin 12), became operational on 1 June 2026.\nStatement-II: Vadhavan Port (Pin 10, Palghar, Maharashtra) is being developed as India's 13th major port.\nChoose the correct option:",
+      "options": [
+        {
+          "label": "A",
+          "text": "Both Statement-I and Statement-II are correct"
+        },
+        {
+          "label": "B",
+          "text": "Both are incorrect"
+        },
+        {
+          "label": "C",
+          "text": "Only Statement-I is correct"
+        },
+        {
+          "label": "D",
+          "text": "Only Statement-II is correct"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Both statements are verified: SCoR (18th operational zone incl. Kolkata Metro) began 1 Jun 2026; Vadhavan Port (JNPA 74% + MMB 26%) is India's 13th major port.",
+      "style": "statement-based"
+    },
+    {
+      "id": "DD-FDA-023",
+      "exam": "KEA Deep Textbook Drill 2026-27",
+      "year": 2026,
+      "paper": "P1",
+      "qno": 23,
+      "subject": "General Knowledge",
+      "syllabus_id": "P1-1.3",
+      "label": "expected",
+      "verbatim": false,
+      "source_url": "https://waterresources.karnataka.gov.in/",
+      "source_tier": 1,
+      "key_source": "Triple-verified 2026-12-30 deep textbook drill (expected, NOT PYQ)",
+      "text": "Which dam in Karnataka is the tallest (101 m) and which has the largest storage capacity (~151.75 TMC) respectively?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Linganamakki and Supa"
+        },
+        {
+          "label": "B",
+          "text": "Supa and Linganamakki"
+        },
+        {
+          "label": "C",
+          "text": "Alamatti and KRS"
+        },
+        {
+          "label": "D",
+          "text": "KRS and Tungabhadra"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Supa Dam (Kali River, 101 m) is Karnataka's tallest dam; Linganamakki (Sharavathi, ~151.75 TMC) has the largest storage capacity.",
+      "style": "direct"
+    },
+    {
+      "id": "DD-FDA-024",
+      "exam": "KEA Deep Textbook Drill 2026-27",
+      "year": 2026,
+      "paper": "P1",
+      "qno": 24,
+      "subject": "General Knowledge",
+      "syllabus_id": "P1-1.7",
+      "label": "expected",
+      "verbatim": false,
+      "source_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2350310",
+      "source_tier": 1,
+      "key_source": "Triple-verified 2026-12-30 deep textbook drill (expected, NOT PYQ)",
+      "text": "Consider the following statements about the Constitution (106th) & (107th) Amendment Acts:\n(a) The 106th Amendment Act (2023, Women's Reservation) was notified in force on 16 April 2026.\n(b) The 107th Amendment Act (2026, assent 12 Dec 2026) sets Lok Sabha ceiling at 850 and freezes delimitation until 2051.\n(c) The Karnataka Legislature passed a resolution on 22 December 2026 backing the 33% women's quota while rejecting the delimitation-linked 107th Amendment framework.\nHow many statements are correct?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Only one"
+        },
+        {
+          "label": "B",
+          "text": "Only two"
+        },
+        {
+          "label": "C",
+          "text": "All three"
+        },
+        {
+          "label": "D",
+          "text": "None"
+        }
+      ],
+      "answer": "C",
+      "explanation": "All three statements are verified as of 30 December 2026.",
+      "style": "statement-based"
+    },
+    {
+      "id": "DD-FDA-025",
+      "exam": "KEA Deep Textbook Drill 2026-27",
+      "year": 2026,
+      "paper": "P1",
+      "qno": 25,
+      "subject": "General Knowledge",
+      "syllabus_id": "P1-1.7",
+      "label": "expected",
+      "verbatim": false,
+      "source_url": "https://prsindia.org/",
+      "source_tier": 1,
+      "key_source": "Triple-verified 2026-12-30 deep textbook drill (expected, NOT PYQ)",
+      "text": "Under the Supreme Court (Number of Judges) Amendment Act, 2026 (Act No. 14 of 2026), which pair of dates is correct?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Assent: 16 May 2026; Deemed in force: 11 Aug 2026"
+        },
+        {
+          "label": "B",
+          "text": "Deemed in force retrospectively: 16 May 2026; Presidential assent: 11 Aug 2026"
+        },
+        {
+          "label": "C",
+          "text": "Both on 11 Aug 2026"
+        },
+        {
+          "label": "D",
+          "text": "Both on 1 Jul 2026"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Per Gazette Extraordinary PDF (CG-DL-E-11082026-275379): Act No. 14 of 2026 received assent 11 Aug 2026 and Sec. 1(2) deemed it in force from 16 May 2026 (33->37 puisne judges + CJI = 38).",
+      "style": "direct-trap"
+    },
+    {
+      "id": "DD-FDA-026",
+      "exam": "KEA Deep Textbook Drill 2026-27",
+      "year": 2026,
+      "paper": "P1",
+      "qno": 26,
+      "subject": "General Knowledge",
+      "syllabus_id": "P1-1.7",
+      "label": "expected",
+      "verbatim": false,
+      "source_url": "https://kkrdb.karnataka.gov.in/",
+      "source_tier": 1,
+      "key_source": "Triple-verified 2026-12-30 deep textbook drill (expected, NOT PYQ)",
+      "text": "What is the reservation percentage under Article 371(J) for Kalyana Karnataka local cadre in Group A (Jr. Scale)/B, Group C, Group D, Education, and Residual Parent Cadre (RPC) respectively?",
+      "options": [
+        {
+          "label": "A",
+          "text": "70% / 75% / 80% / 70% / 8%"
+        },
+        {
+          "label": "B",
+          "text": "75% / 80% / 85% / 70% / 8%"
+        },
+        {
+          "label": "C",
+          "text": "80% / 80% / 80% / 70% / 8%"
+        },
+        {
+          "label": "D",
+          "text": "75% / 75% / 85% / 65% / 8%"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Official Art. 371(J) local quota splits: Group A (Jr. Scale) & B = 75%, Group C = 80%, Group D = 85%, Education = 70%, and RPC = 8%.",
+      "style": "direct"
+    },
+    {
+      "id": "DD-FDA-027",
+      "exam": "KEA Deep Textbook Drill 2026-27",
+      "year": 2026,
+      "paper": "P1",
+      "qno": 27,
+      "subject": "General Knowledge",
+      "syllabus_id": "P1-1.13",
+      "label": "expected",
+      "verbatim": false,
+      "source_url": "https://cic.gov.in/",
+      "source_tier": 1,
+      "key_source": "Triple-verified 2026-12-30 deep textbook drill (expected, NOT PYQ)",
+      "text": "Consider the following statements about Karnataka's Sakala Services (Amendment) Act, 2026 (passed Aug 2026) and RTI Act 2005:\n(a) Under Sakala's original Sec. 9, baseline delay compensation is ₹20/day up to ₹500.\n(b) The 2026 Sakala Amendment added up to ₹1,500 penalties for officials AND a ₹1,500 deterrent fine for false/malicious complaints.\n(c) Under RTI Act 2005 Sec. 20, penalty is ₹250/day up to ₹25,000.\nHow many statements are correct?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Only one"
+        },
+        {
+          "label": "B",
+          "text": "Only two"
+        },
+        {
+          "label": "C",
+          "text": "All three"
+        },
+        {
+          "label": "D",
+          "text": "None"
+        }
+      ],
+      "answer": "C",
+      "explanation": "All three statutory penalty figures are verified as of Dec 2026.",
+      "style": "statement-based"
+    },
+    {
+      "id": "DD-FDA-028",
+      "exam": "KEA Deep Textbook Drill 2026-27",
+      "year": 2026,
+      "paper": "P1",
+      "qno": 28,
+      "subject": "General Knowledge",
+      "syllabus_id": "P1-1.7",
+      "label": "expected",
+      "verbatim": false,
+      "source_url": "https://darpg.gov.in/",
+      "source_tier": 1,
+      "key_source": "Triple-verified 2026-12-30 deep textbook drill (expected, NOT PYQ)",
+      "text": "Which report of the 2nd Administrative Reforms Commission (constituted 31 Aug 2005, Veerappa Moily) recommended repealing Articles 310 and 311 in favour of an Article 309 statute?",
+      "options": [
+        {
+          "label": "A",
+          "text": "1st Report — Right to Information"
+        },
+        {
+          "label": "B",
+          "text": "4th Report — Ethics in Governance"
+        },
+        {
+          "label": "C",
+          "text": "6th Report — Local Governance"
+        },
+        {
+          "label": "D",
+          "text": "12th Report — Citizen Centric Administration"
+        }
+      ],
+      "answer": "B",
+      "explanation": "The 4th Report (Ethics in Governance, Jan/Feb 2007) recommended repealing Articles 310 & 311 and enacting a comprehensive civil-service law under Art. 309.",
+      "style": "direct"
+    },
+    {
+      "id": "DD-FDA-029",
+      "exam": "KEA Deep Textbook Drill 2026-27",
+      "year": 2026,
+      "paper": "P1",
+      "qno": 29,
+      "subject": "General Knowledge",
+      "syllabus_id": "P1-1.7",
+      "label": "expected",
+      "verbatim": false,
+      "source_url": "https://www.sci.gov.in/",
+      "source_tier": 1,
+      "key_source": "Triple-verified 2026-12-30 deep textbook drill (expected, NOT PYQ)",
+      "text": "Match the landmark 2026 Supreme Court judgments with their holdings/issues:\n(a) Dr. Jaya Thakur (2026 INSC 97) — (i) Aadhaar not conclusive proof of citizenship (Bihar SIR)\n(b) Harish Rana (2026 INSC 222) — (ii) Menstrual health under Article 21\n(c) ADR v. ECI (2026 INSC 564) — (iii) Passive euthanasia / withdrawal of life support\n(d) Pooja Ramesh Singh (2026 INSC 668) — (iv) AI-generated fake judicial citations",
+      "options": [
+        {
+          "label": "A",
+          "text": "(a)-(ii), (b)-(iii), (c)-(i), (d)-(iv)"
+        },
+        {
+          "label": "B",
+          "text": "(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)"
+        },
+        {
+          "label": "C",
+          "text": "(a)-(iii), (b)-(ii), (c)-(i), (d)-(iv)"
+        },
+        {
+          "label": "D",
+          "text": "(a)-(ii), (b)-(i), (c)-(iii), (d)-(iv)"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Exact 2026 SC citations: Jaya Thakur = menstrual health Art. 21; Harish Rana = passive euthanasia; ADR v. ECI = Bihar SIR / Aadhaar; Pooja Ramesh Singh = fake AI citations.",
+      "style": "match"
+    },
+    {
+      "id": "DD-FDA-030",
+      "exam": "KEA Deep Textbook Drill 2026-27",
+      "year": 2026,
+      "paper": "P1",
+      "qno": 30,
+      "subject": "General Knowledge",
+      "syllabus_id": "P1-1.12",
+      "label": "expected",
+      "verbatim": false,
+      "source_url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2350162&lang=1&reg=1",
+      "source_tier": 1,
+      "key_source": "Triple-verified 2026-12-30 deep textbook drill (expected, NOT PYQ)",
+      "text": "Distinguish correctly between Karnataka Act No. 36 of 2025 and Union Act No. 36 of 2025:",
+      "options": [
+        {
+          "label": "A",
+          "text": "Both refer to the same panchayat law"
+        },
+        {
+          "label": "B",
+          "text": "Karnataka Act 36/2025 = Greater Bengaluru Governance Act (2024); Union Act 36/2025 = VB–G RAM G Act (2025)"
+        },
+        {
+          "label": "C",
+          "text": "Karnataka Act 36/2025 = Land Reforms Act; Union Act 36/2025 = DPDP Act"
+        },
+        {
+          "label": "D",
+          "text": "Karnataka Act 36/2025 = Sakala Amend Act; Union Act 36/2025 = GST 2.0"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Clean disambiguation: GBGA 2024 is Karnataka Act No. 36 of 2025 (5 corporations / 369 wards); VB–G RAM G Act 2025 is Parliament's Union Act No. 36 of 2025 (125 days/yr rural wage guarantee).",
+      "style": "direct-trap"
+    },
+    {
+      "id": "DD-FDA-031",
+      "exam": "KEA Deep Textbook Drill 2026-27",
+      "year": 2026,
+      "paper": "P1",
+      "qno": 31,
+      "subject": "General Knowledge",
+      "syllabus_id": "P1-1.11",
+      "label": "expected",
+      "verbatim": false,
+      "source_url": "https://www.rbi.org.in/",
+      "source_tier": 1,
+      "key_source": "Triple-verified 2026-12-30 deep textbook drill (expected, NOT PYQ)",
+      "text": "According to the official RBI MPC decision (2–4 December 2026), which set of policy rates is accurate?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Repo 5.50%, SDF 5.25%, CRR 4.00%, Stance: Accommodative"
+        },
+        {
+          "label": "B",
+          "text": "Repo 6.00%, SDF 5.75%, MSF/Bank Rate 6.25%, CRR 3.00%, SLR 18.00%, Stance: Calibrated Tightening"
+        },
+        {
+          "label": "C",
+          "text": "Repo 6.50%, SDF 6.25%, CRR 4.50%, Stance: Neutral"
+        },
+        {
+          "label": "D",
+          "text": "Repo 5.75%, SDF 5.50%, CRR 3.50%, Stance: Withdrawal of Accommodation"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Verified directly on rbi.org.in for 2–4 Dec 2026 MPC: Repo raised +50 bps (5.50% -> 6.00%), SDF 5.75%, MSF/Bank Rate 6.25%, CRR 3.00% (90% daily minimum eff. 1 Dec 2026), SLR 18.00%.",
+      "style": "direct"
+    },
+    {
+      "id": "DD-FDA-032",
+      "exam": "KEA Deep Textbook Drill 2026-27",
+      "year": 2026,
+      "paper": "P1",
+      "qno": 32,
+      "subject": "General Knowledge",
+      "syllabus_id": "P1-1.11",
+      "label": "expected",
+      "verbatim": false,
+      "source_url": "https://www.pib.gov.in/",
+      "source_tier": 1,
+      "key_source": "Triple-verified 2026-12-30 deep textbook drill (expected, NOT PYQ)",
+      "text": "Consider the following statements about MoSPI's 2026 Base-Year Overhaul:\n(a) GDP base year was updated to 2022–23 (released 27 Feb 2026).\n(b) CPI base year was updated to 2024=100 (12 Feb 2026), reducing food weight from 45.86% to 36.75%.\n(c) WPI base year was updated to 2022–23.\nWhich statements are correct?",
+      "options": [
+        {
+          "label": "A",
+          "text": "(a) and (b) only"
+        },
+        {
+          "label": "B",
+          "text": "(b) and (c) only"
+        },
+        {
+          "label": "C",
+          "text": "(a) and (c) only"
+        },
+        {
+          "label": "D",
+          "text": "(a), (b) and (c)"
+        }
+      ],
+      "answer": "A",
+      "explanation": "GDP and IIP moved to 2022–23, CPI moved to 2024=100 (food 45.86% -> 36.75%). Statement (c) is wrong because WPI remains on 2011–12 base (697 items).",
+      "style": "statement-based"
+    },
+    {
+      "id": "DD-FDA-033",
+      "exam": "KEA Deep Textbook Drill 2026-27",
+      "year": 2026,
+      "paper": "P1",
+      "qno": 33,
+      "subject": "General Knowledge",
+      "syllabus_id": "P1-1.11",
+      "label": "expected",
+      "verbatim": false,
+      "source_url": "https://www.pib.gov.in/",
+      "source_tier": 1,
+      "key_source": "Triple-verified 2026-12-30 deep textbook drill (expected, NOT PYQ)",
+      "text": "Under the 16th Finance Commission (2026–31), Karnataka's horizontal tax-devolution share changed from _____ to _____, aided by a new 10% criterion for _____:",
+      "options": [
+        {
+          "label": "A",
+          "text": "3.647% to 4.131%; Contribution to GDP"
+        },
+        {
+          "label": "B",
+          "text": "4.713% to 3.647%; Forest Cover"
+        },
+        {
+          "label": "C",
+          "text": "3.647% to 3.900%; Demographic Performance"
+        },
+        {
+          "label": "D",
+          "text": "4.131% to 3.647%; Tax Effort"
+        }
+      ],
+      "answer": "A",
+      "explanation": "16th FC kept 41% vertical devolution, introduced 10% 'Contribution to GDP', and lifted Karnataka's horizontal share from 3.647% (15th FC) to 4.131%.",
+      "style": "direct"
+    },
+    {
+      "id": "DD-FDA-034",
+      "exam": "KEA Deep Textbook Drill 2026-27",
+      "year": 2026,
+      "paper": "P1",
+      "qno": 34,
+      "subject": "General Knowledge",
+      "syllabus_id": "P1-1.11",
+      "label": "expected",
+      "verbatim": false,
+      "source_url": "https://des.karnataka.gov.in/",
+      "source_tier": 1,
+      "key_source": "Triple-verified 2026-12-30 deep textbook drill (expected, NOT PYQ)",
+      "text": "According to Table 1.9 of the official DES Economic Survey of Karnataka 2025–26 (2024–25 District PCI), which pair shows the HIGHEST and LOWEST per capita income districts?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Bengaluru Urban (₹8,55,960) and Kalaburagi (₹1,44,449)"
+        },
+        {
+          "label": "B",
+          "text": "Dakshina Kannada (₹6,26,279) and Yadgir (₹1,64,388)"
+        },
+        {
+          "label": "C",
+          "text": "Bengaluru Urban (₹8,55,960) and Raichur (₹1,78,888)"
+        },
+        {
+          "label": "D",
+          "text": "Udupi (₹6,00,683) and Chamarajanagara (₹1,90,000)"
+        }
+      ],
+      "answer": "A",
+      "explanation": "DES Economic Survey 2025–26 Table 1.9: Bengaluru Urban #1 (₹8,55,960; 40.4% GSDP) vs Kalaburagi #31 (₹1,44,449) — a 5.93x gap.",
+      "style": "direct"
+    },
+    {
+      "id": "DD-FDA-035",
+      "exam": "KEA Deep Textbook Drill 2026-27",
+      "year": 2026,
+      "paper": "P1",
+      "qno": 35,
+      "subject": "General Knowledge",
+      "syllabus_id": "P1-1.11",
+      "label": "expected",
+      "verbatim": false,
+      "source_url": "https://des.karnataka.gov.in/",
+      "source_tier": 1,
+      "key_source": "Triple-verified 2026-12-30 deep textbook drill (expected, NOT PYQ)",
+      "text": "Consider the following indicators from the official 674-page DES Economic Survey of Karnataka 2025–26:\n(a) IMR = 14 (SRS 2023) and MMR = 68 (2021–23)\n(b) Total Road Length = 2,89,104 km and Rail Route Length = 3,647 km\n(c) Installed Power Capacity (Dec 2025) = 37,072.95 MW (>53% Renewable Energy)\nHow many statements are correct?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Only one"
+        },
+        {
+          "label": "B",
+          "text": "Only two"
+        },
+        {
+          "label": "C",
+          "text": "All three"
+        },
+        {
+          "label": "D",
+          "text": "None"
+        }
+      ],
+      "answer": "C",
+      "explanation": "All three sets of indicators come directly from the official DES Economic Survey 2025–26 PDF (correcting noisy secondary estimates like IMR 15 / MMR 44).",
+      "style": "statement-based"
+    },
+    {
+      "id": "DD-FDA-036",
+      "exam": "KEA Deep Textbook Drill 2026-27",
+      "year": 2026,
+      "paper": "P1",
+      "qno": 36,
+      "subject": "General Knowledge",
+      "syllabus_id": "P1-1.11",
+      "label": "expected",
+      "verbatim": false,
+      "source_url": "https://www.thehindu.com/news/national/karnataka/",
+      "source_tier": 1,
+      "key_source": "Triple-verified 2026-12-30 deep textbook drill (expected, NOT PYQ)",
+      "text": "Compare Karnataka's two Regional Imbalance Committees correctly:",
+      "options": [
+        {
+          "label": "A",
+          "text": "Nanjundappa (2002): 114/175 backward taluks; Prof. M. Govinda Rao (submitted 31 Jan 2026): 172/236 backward taluks"
+        },
+        {
+          "label": "B",
+          "text": "Nanjundappa (2002): 172/236; Govinda Rao (2026): 114/175"
+        },
+        {
+          "label": "C",
+          "text": "Both recommended 114 backward taluks"
+        },
+        {
+          "label": "D",
+          "text": "Govinda Rao Committee dealt with Cauvery waters"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Dr. D. M. Nanjundappa Committee (2002) classified 114 of 175 taluks as backward (39/40/35); Prof. M. Govinda Rao Committee (31 Jan 2026) classified 172 of 236 taluks as backward (93 Most, 36 More, 43 Backward, 64 Developed).",
+      "style": "direct"
+    },
+    {
+      "id": "DD-FDA-037",
+      "exam": "KEA Deep Textbook Drill 2026-27",
+      "year": 2026,
+      "paper": "P1",
+      "qno": 37,
+      "subject": "General Knowledge",
+      "syllabus_id": "P1-1.11",
+      "label": "expected",
+      "verbatim": false,
+      "source_url": "https://www.niti.gov.in/",
+      "source_tier": 1,
+      "key_source": "Triple-verified 2026-12-30 deep textbook drill (expected, NOT PYQ)",
+      "text": "Who are the Vice-Chairperson and CEO of NITI Aayog as of December 2026?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Suman Bery and B. V. R. Subrahmanyam"
+        },
+        {
+          "label": "B",
+          "text": "Dr. Ashok Kumar Lahiri and Anurag Jain"
+        },
+        {
+          "label": "C",
+          "text": "Dr. Arvind Panagariya and Amitabh Kant"
+        },
+        {
+          "label": "D",
+          "text": "Rajiv Kumar and Parameswaran Iyer"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Updated 2026 leadership: Dr. Ashok Kumar Lahiri (VC, notified 24 Apr 2026) and Anurag Jain (CEO, ACC Jul 2026, assumed charge 17 Aug 2026).",
+      "style": "direct"
+    },
+    {
+      "id": "DD-FDA-038",
+      "exam": "KEA Deep Textbook Drill 2026-27",
+      "year": 2026,
+      "paper": "P1",
+      "qno": 38,
+      "subject": "General Knowledge",
+      "syllabus_id": "P1-1.11",
+      "label": "expected",
+      "verbatim": false,
+      "source_url": "https://www.pib.gov.in/",
+      "source_tier": 1,
+      "key_source": "Triple-verified 2026-12-30 deep textbook drill (expected, NOT PYQ)",
+      "text": "What are the four GST 2.0 rate slabs active in India as of 2026, and which old slab was abolished?",
+      "options": [
+        {
+          "label": "A",
+          "text": "0%, 5%, 12%, 28% (18% abolished)"
+        },
+        {
+          "label": "B",
+          "text": "0%, 5%, 18%, 40% (12% abolished)"
+        },
+        {
+          "label": "C",
+          "text": "0%, 3%, 15%, 30% (28% abolished)"
+        },
+        {
+          "label": "D",
+          "text": "5%, 12%, 18%, 28% (none abolished)"
+        }
+      ],
+      "answer": "B",
+      "explanation": "GST 2.0 consolidated into 0%, 5%, 18%, and 40% (sin/luxury), abolishing the 12% slab and shrinking the old 28% slab.",
+      "style": "direct"
+    },
+    {
+      "id": "DD-FDA-039",
+      "exam": "KEA Deep Textbook Drill 2026-27",
+      "year": 2026,
+      "paper": "P1",
+      "qno": 39,
+      "subject": "General Knowledge",
+      "syllabus_id": "P1-1.11",
+      "label": "expected",
+      "verbatim": false,
+      "source_url": "https://www.imf.org/",
+      "source_tier": 1,
+      "key_source": "Triple-verified 2026-12-30 deep textbook drill (expected, NOT PYQ)",
+      "text": "What are the current total member counts of the International Monetary Fund (IMF) and World Bank's IDA as of December 2026?",
+      "options": [
+        {
+          "label": "A",
+          "text": "IMF 190, IDA 174"
+        },
+        {
+          "label": "B",
+          "text": "IMF 191, IDA 175"
+        },
+        {
+          "label": "C",
+          "text": "IMF 193, IDA 174"
+        },
+        {
+          "label": "D",
+          "text": "IMF 189, IDA 172"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Liechtenstein joined the IMF as its 191st member on 21 Oct 2024; World Bank IDA has 175 members.",
+      "style": "direct"
+    },
+    {
+      "id": "DD-FDA-040",
+      "exam": "KEA Deep Textbook Drill 2026-27",
+      "year": 2026,
+      "paper": "P1",
+      "qno": 40,
+      "subject": "General Knowledge",
+      "syllabus_id": "P1-1.11",
+      "label": "expected",
+      "verbatim": false,
+      "source_url": "https://prsindia.org/",
+      "source_tier": 1,
+      "key_source": "Triple-verified 2026-12-30 deep textbook drill (expected, NOT PYQ)",
+      "text": "Consider the following statements about India's Union Budget 2026–27 & Karnataka Budget 2026–27:\n(a) Union Budget 2026–27 outlay is ₹53,47,315 crore with fiscal deficit 4.3% of GDP.\n(b) Karnataka Budget 2026–27 outlay is ₹4,48,004 crore with fiscal deficit 2.95% of GSDP and public debt 24.94%.\n(c) Under PLFS Q2 2026, India's unemployment rate stood at 5.1% (rural 4.3%, urban 6.8%).\nHow many statements are correct?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Only one"
+        },
+        {
+          "label": "B",
+          "text": "Only two"
+        },
+        {
+          "label": "C",
+          "text": "All three"
+        },
+        {
+          "label": "D",
+          "text": "None"
+        }
+      ],
+      "answer": "C",
+      "explanation": "All three statements are triple-verified against PRS India, PIB, and DES official publications as of 30 Dec 2026.",
+      "style": "statement-based"
+    }
+  ]
+}

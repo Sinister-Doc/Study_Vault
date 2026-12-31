@@ -22,13 +22,13 @@ Built & verified **`2026-12-30`** from the official KEA notifications **`ED/KEA/
 
 ## Vault Map
 - **Syllabus & Pattern:** `02_Syllabus_and_Pattern/` → [[Exam_Brief]], [[Discrepancy_Log]], [[Traceability_Matrix]], `Raw_Syllabus/`, `exam_config.json`, `syllabus_lines.json`
-- **Core Notes (10 concise PUC-level notes, 100% syllabus covered):** `03_Notes/`
-  - `01_Paper1_General_Knowledge/` (7 notes): [[SDA_Everyday_Science_and_Observation]], [[SDA_Indian_Constitution_Overview]], [[SDA_History_India_and_Karnataka]], [[SDA_Geography_India_and_Karnataka]], [[SDA_State_and_Regional_Administration]], [[SDA_Karnataka_Economy_RDPR_Cooperatives]], [[SDA_Karnataka_Environment_and_Development]]
+- **Core Notes (12 concise PUC-level notes, 100% syllabus covered):** `03_Notes/`
+  - `01_Paper1_General_Knowledge/` (9 notes): [[SDA_Everyday_Science_and_Observation]], [[SDA_Indian_Constitution_Overview]], [[SDA_History_India_and_Karnataka]], [[SDA_Geography_India_and_Karnataka]], [[SDA_World_Geography_Basics]], [[SDA_State_and_Regional_Administration]], [[SDA_Karnataka_Economy_RDPR_Cooperatives]], [[SDA_Karnataka_Economic_Survey_2025_26_Highlights]], [[SDA_Karnataka_Environment_and_Development]]
   - `02_Paper2_Languages_Computer/` (3 notes): [[SDA_General_Kannada_Quick_Guide]], [[SDA_General_English_Quick_Guide]], [[SDA_Computer_Knowledge_Quick_Guide]]
-  - `assets/`: **10 real Wikimedia Commons maps + 2 Nano Banana infographics** (all offline PNG/JPG, credited in `SOURCES_AND_CREDITS.md`)
+  - `assets/`: **10 Wikimedia Commons PNG maps + 4 Numbered-Pin Annotated Pointer Maps + 2 Nano Banana JPG infographics** (all offline, credited in `SOURCES_AND_CREDITS.md`)
 - **Current Affairs 2026 (`as of 2026-12-30`):** `04_Current_Affairs_GK/` → [[SDA_Current_Affairs_2026_Quick_Pack]] (75 highest-probability facts)
-- **Resources & Verbatim PYQs:** `05_Resources/` → [[Source_Registry]], [[YouTube_Resources]], [[PYQ_Analysis]], `PYQ_Archive/` (10 verbatim papers), `Question_Bank/` (`question_bank.json` = 989 validated Qs)
-- **Offline Mock Tests (12 HTML mocks):** `06_Mock_Tests/` (see `06_Mock_Tests/README.md`)
+- **Resources & Verbatim PYQs:** `05_Resources/` → [[Source_Registry]], [[YouTube_Resources]], [[PYQ_Analysis]], `PYQ_Archive/` (10 verbatim papers), `Question_Bank/` (`question_bank.json` = 989 Qs; `deep_drill_bank.json` = 25 deep-supplement drill Qs)
+- **Offline Mock Tests (13 HTML mocks):** `06_Mock_Tests/` (12 original mocks untouched + **new** `SDA_Deep_Drill_Geo_Hist_EconSurvey.html`; see `06_Mock_Tests/README.md`)
 - **Verification & Build Log:** `07_Agent_Log/` → `decisions.md`, `qa_report.md` (cross-vault fact-check ledger in `../FDA/07_Agent_Log/`)
 
 ## Coverage Summary

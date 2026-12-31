@@ -29,3 +29,11 @@ Built with `examkit.py build-mock` from `02_Syllabus_and_Pattern/exam_config.jso
 | `SDA_Computer_Knowledge_v2.html` | Computer Knowledge | 30 | 30 | 0 | 35 min |
 
 > **Note:** 17 genuine KEA dual-key PYQ items (revised keys accepting 2 options) are preserved in `pyq_raw_sda.json` and `05_Resources/PYQ_Archive/` and excluded from the single-answer mock bank so scoring stays exact.
+
+
+## Added Deep Supplement Drill Mock (Original 12 Mocks Untouched)
+| File | Scope | Questions | PYQ | Expected (Triple-Verified Deep Notes) | Duration |
+|---|---|---:|---:|---:|---:|
+| `SDA_Deep_Drill_Geo_Hist_EconSurvey.html` | World Geo (Pin maps), India/KA Geography, KA History, Polity 2026 & Econ Survey 2025–26 | 25 | 0 | 25 | 30 min |
+
+> Built from `05_Resources/Question_Bank/deep_drill_bank.json` using the exact same lean, offline, single-file `omr-style` template. None of the 12 original HTML mocks were modified.

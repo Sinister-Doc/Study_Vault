@@ -29,7 +29,28 @@ priority: high
 - **Coastline (April 2025 Official Revision — PIB/NHO!):** Revised from **7,516.6 km** (old) to **11,098.81 km** (mainland **7,870.51 km** + islands **3,228.30 km**). Top 3 states: **Gujarat (2,340.62 km)** > **Tamil Nadu (1,068.69 km)** > **Andhra Pradesh (1,053.07 km)**.
 - **Tropic of Cancer (23.5°N) — 8 States (West → East):** **Gujarat, Rajasthan, Madhya Pradesh, Chhattisgarh, Jharkhand, West Bengal, Tripura, Mizoram**. Longest in **MP**, shortest in **Rajasthan**; **Mahi river** cuts it twice!
 - **IST Meridian (82.5°E, GMT +5:30) — 5 States:** **Uttar Pradesh, Madhya Pradesh, Chhattisgarh, Odisha, Andhra Pradesh**.
-- **Highest Peaks:** **Kanchenjunga (8,586 m, Sikkim)** = highest in undisputed India · **K2 / Godwin-Austen (8,611 m)** = Karakoram (disputed PoK territory claimed by India).
+- **Highest Peaks:** **Kanchenjunga (8,586 m, Sikkim) `[Pin 3]`** = highest in undisputed India · **K2 / Godwin-Austen (8,611 m) `[Pin 1]`** = Karakoram (disputed PoK territory claimed by India).
+
+### India Annotated Pointer Map (`[Pin 1]`–`[Pin 14]`: Peaks, Passes, Ports & Landforms)
+
+![India Geography Annotated Pointer Map — Peaks, Passes, Ports & Landforms](../assets/india_geography_annotated.png)
+
+| Pin | Site / Feature | Location / Key Fact |
+|---|---|---|
+| `[Pin 1]` | **K2 / Godwin-Austen** | **8,611 m**, Karakoram (PoK) |
+| `[Pin 2]` | **Zoji La Pass** | Ladakh–Kashmir link |
+| `[Pin 3]` | **Kanchenjunga** | **8,586 m**, Sikkim (highest in undisputed India) |
+| `[Pin 4]` | **Nathu La Pass** | Sikkim–Tibet border pass |
+| `[Pin 5]` | **Guru Shikhar** | **1,722 m**, Aravalli Range |
+| `[Pin 6]` | **Jindhagada** | **1,690 m**, Eastern Ghats (Andhra Pradesh) |
+| `[Pin 7]` | **Anaimudi** | **2,695 m**, Western Ghats (Kerala) |
+| `[Pin 8]` | **Palghat Gap** | Mountain pass linking TN–Keralam |
+| `[Pin 9]` | **Kandla / Deendayal Port** | Gujarat (tidal major port) |
+| `[Pin 10]` | **Vadhavan Port** | **13th Major Port** (Maharashtra) |
+| `[Pin 11]` | **New Mangaluru Port** | Major port of Karnataka |
+| `[Pin 12]` | **Visakhapatnam — SCoR HQ** | South Coast Railway HQ (**1 Jun 2026**) |
+| `[Pin 13]` | **Chota Nagpur Plateau** | Mineral heartland of eastern India |
+| `[Pin 14]` | **Thar Desert (Marusthali)** | Arid NW India (Rajasthan) |
 
 ## 2. Major Rivers & Soils of India
 
@@ -43,7 +64,7 @@ priority: high
 | **Godavari** | **1,465 km** (*Dakshina Ganga*) | Trimbakeshwar (Maharashtra) | Bay of Bengal |
 | **Krishna** | **1,400 km** | Mahabaleshwar (Maharashtra) | Bay of Bengal |
 | **Narmada** | **1,312 km** (rift valley) | Amarkantak Plateau (MP) | **Arabian Sea** |
-| **Kaveri** | **800 km** | Talakaveri, Kodagu (Karnataka) | Bay of Bengal |
+| **Kaveri** | **800 km** | Talakaveri, Kodagu (Karnataka) `[Pin 3]` | Bay of Bengal |
 
 ![NCERT Map of Major Soil Types in India](../assets/india_soils_map.png)
 
@@ -63,8 +84,14 @@ priority: high
 
 - **Area:** **191,791 sq km** (**6th largest** state in India).
 - **Coastline:** Revised April 2025 official length = **343.30 km** (older textbook figure ~280–320 km across Uttara Kannada, Udupi, Dakshina Kannada).
-- **Highest Peak:** **Mullayanagiri (1,925–1,930 m)**, Baba Budangiri range, Chikkamagaluru dist.
-- **Highest Plunge Waterfall:** **Jog Falls (253 m / 830 ft)** on **Sharavathi River**, Shivamogga dist.
+- **Highest Peak:** **Mullayanagiri (1,925–1,930 m) `[Pin 1]`**, Baba Budangiri range, Chikkamagaluru dist.
+- **Highest Plunge Waterfall:** **Jog Falls (253 m / 830 ft) `[Pin 2]`** on **Sharavathi River**, Shivamogga dist.
+
+### Karnataka Key Geographic Sites Pointer Map (`[Pin 1]`–`[Pin 16]`)
+
+![Karnataka Key Geographic Sites Annotated Pointer Map — Peaks, Falls, Dams, Minerals, Ports & Heritage](../assets/karnataka_sites_annotated.png)
+
+*Match inline `[Pin 1]`–`[Pin 16]` tags below straight to the exact lat/lon dots on the map above (`[Pin 1]` Mullayanagiri · `[Pin 2]` Jog Falls · `[Pin 3]` Talakaveri · `[Pin 4]` KRS · `[Pin 5]` Alamatti · `[Pin 6]` Tungabhadra · `[Pin 7]` Linganamakki · `[Pin 8]` Kaiga Nuclear Plant · `[Pin 9]` KGF · `[Pin 10]` Hutti Gold · `[Pin 11]` Gogi Uranium · `[Pin 12]` Kudremukh · `[Pin 13]` New Mangaluru Port · `[Pin 14]` Karwar Port · `[Pin 15]` Pavagada Solar Park · `[Pin 16]` Hampi UNESCO WHS).*
 
 | Division (HQ) | Count | Districts |
 |---|---|---|
@@ -93,17 +120,17 @@ This diagram splits Karnataka into its three natural belts from west to east. Ra
 
 | Dam (Alt. Name) | River | District |
 |---|---|---|
-| **KRS (Krishnaraja Sagar)** | Kaveri | Mandya / Mysuru |
+| **KRS (Krishnaraja Sagar)** `[Pin 4]` | Kaveri | Mandya / Mysuru |
 | **Harangi** | Harangi (Kaveri trib.) | Kodagu |
 | **Hemavathi (Gorur)** | Hemavathi (Kaveri trib.) | Hassan |
 | **Kabini** | Kabini/Kapila (Kaveri trib.) | Mysuru |
-| **Almatti** | Krishna (Upper Krishna) | Vijayapura |
+| **Almatti** (*Alamatti*) `[Pin 5]` | Krishna (Upper Krishna) | Vijayapura |
 | **Narayanpur (Basava Sagara)** | Krishna | Yadgir |
-| **Tungabhadra** | Tungabhadra | Vijayanagara / Koppal (near Hosapete) |
+| **Tungabhadra** `[Pin 6]` | Tungabhadra | Vijayanagara / Koppal (near Hosapete) |
 | **Bhadra** | Bhadra | Chikkamagaluru |
 | **Hidkal (Raja Lakhamagowda)** | Ghataprabha | Belagavi |
 | **Naviluteertha (Renuka Sagara)** | Malaprabha | Belagavi |
-| **Linganamakki** | Sharavathi | Shivamogga |
+| **Linganamakki** `[Pin 7]` | Sharavathi | Shivamogga |
 | **Supa** | Kali | Uttara Kannada |
 
 ```mermaid
@@ -122,8 +149,12 @@ This basin map groups Karnataka's twelve exam-favourite dams into three drainage
 | **Coffee** | Chikkamagaluru, Kodagu, Hassan | **#1 (~70% of India)** |
 | **Mulberry Silk** | Ramanagara (Bengaluru South), Mysuru, Kolar | **#1 ("Silk State")** |
 | **Ragi (Finger Millet)** | South Maidan (Mandya, Hassan, Tumakuru, Ramanagara) | **#1 in India** |
-| **Gold** | **Kolar Gold Fields** & **Hutti Gold Mines** (Raichur) | **Leading producer** |
-| **Iron Ore** | Ballari–Hosapete–Sandur, Kudremukh | **Top producer** |
+| **Gold** | **Kolar Gold Fields `[Pin 9]`** *(historic)* & **Hutti Gold Mines `[Pin 10]`** (Raichur, *active*) | **Leading producer** |
+| **Iron Ore** | Ballari–Hosapete–Sandur, **Kudremukh `[Pin 12]`** *(closed 2005)* | **Top producer** |
+
+**Additional Key Sites on Pointer Map (`[Pin 8]`, `[Pin 11]`, `[Pin 13]`–`[Pin 16]`):**
+- **Energy & Nuclear:** **Kaiga Nuclear Plant `[Pin 8]`** (Kali River, Uttara Kannada) · **Gogi Uranium Deposit `[Pin 11]`** (Yadgir) · **Pavagada Solar Park `[Pin 15]`** (Tumakuru).
+- **Ports & Heritage:** **New Mangaluru Port `[Pin 13]`** (Major Port) · **Karwar Port `[Pin 14]`** (Uttara Kannada) · **Hampi `[Pin 16]`** (Vijayanagara, UNESCO World Heritage Site).
 
 ## Mnemonics
 - **Tropic of Cancer 8 States ("G-R-M-C-J-W-T-M"):** **G**ujarat, **R**ajasthan, **M**P, **C**hhattisgarh, **J**harkhand, **W**est Bengal, **T**ripura, **M**izoram.
@@ -132,6 +163,7 @@ This basin map groups Karnataka's twelve exam-favourite dams into three drainage
 - **West-Flowing KA Rivers ("SKNA"):** **S**haravathi, **K**ali, **N**etravati, **A**ghanashini.
 
 ## Related notes
+- [[SDA_World_Geography_Basics]]
 - [[SDA_Karnataka_Environment_and_Development]]
 - [[SDA_State_and_Regional_Administration]]
 - [[SDA_History_India_and_Karnataka]]

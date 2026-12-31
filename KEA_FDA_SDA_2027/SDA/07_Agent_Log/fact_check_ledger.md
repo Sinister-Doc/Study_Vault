@@ -7,3 +7,5 @@ Full claim-by-claim rows (URL + retrieval date + verdict) are stored centrally i
 - `fact_check_ca_awards_sci.md` — Verifier #2 (SDA Quick Pack Awards/Sports/Indices/Sci rows: **69** total across FDA/SDA; **58** confirmed, **11** corrected; **HDR 2026 = 127/0.700**, **Henley Oct 2026 = 84**)
 - `fact_check_polity_sci_sda.md` — Verifier #4 (All 7 SDA Paper-1 GK notes + cross-consistency vs FDA: **68** total; **55** confirmed, **13** corrected; Gazette `Act No. 14 of 2026` SC judges assent 11 Aug / retro. eff. 16 May 2026; VB–G RAM G BE `₹95,692.31 cr` harmonized)
 - `fact_check_paper2.md` — Verifier #5 (All 3 SDA Paper-2 notes: **65** total across FDA/SDA; **50** confirmed, **15** corrected; `SDA_General_English_Quick_Guide.md` & `SDA_Computer_Knowledge_Quick_Guide.md` required **0 edits**)
+
+- `fact_check_deep_polity_econ.md` — Deep Verifier B (audited `SDA_World_Geography_Basics.md` & `SDA_Karnataka_Economic_Survey_2025_26_Highlights.md`; added Govinda Rao `31 Jan 2026` committee, aligned `$390–420B` BMR 2037 target, verified `world_geography_annotated.png` red/blue legend parity!)

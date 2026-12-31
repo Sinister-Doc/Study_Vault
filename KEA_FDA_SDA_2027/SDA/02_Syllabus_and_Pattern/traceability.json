@@ -26,7 +26,7 @@
       "[[SDA_Indian_Constitution_Overview]]"
     ],
     "pyq": 41,
-    "expected": 2,
+    "expected": 3,
     "status": "covered"
   },
   {
@@ -36,7 +36,7 @@
       "[[SDA_History_India_and_Karnataka]]"
     ],
     "pyq": 70,
-    "expected": 0,
+    "expected": 2,
     "status": "covered"
   },
   {
@@ -44,10 +44,11 @@
     "text": "(ಇ). ಕರ್ನಾಟಕಕ್ಕೆ ಸಂಬಂಧಿಸಿದಂತೆ ಭಾರತದ ಭೂಗೋಳ ವಿಷಯಗಳು; [Geography of India as it relates to Karnataka]",
     "notes": [
       "[[SDA_Geography_India_and_Karnataka]]",
+      "[[SDA_World_Geography_Basics]]",
       "[[SOURCES_AND_CREDITS]]"
     ],
     "pyq": 34,
-    "expected": 0,
+    "expected": 11,
     "status": "covered"
   },
   {
@@ -57,17 +58,18 @@
       "[[SDA_State_and_Regional_Administration]]"
     ],
     "pyq": 1,
-    "expected": 1,
+    "expected": 3,
     "status": "covered"
   },
   {
     "id": "P1-1.7",
     "text": "(ಜಿ). ಗ್ರಾಮೀಣಾಭಿವೃದ್ಧಿ, ಪಂಚಾಯತ್ ರಾಜ್ ಸಂಸ್ಥೆಗಳು ಮತ್ತು ಗ್ರಾಮೀಣ ಸಹಕಾರ ಸಂಸ್ಥೆಗಳಿಗೆ ಸಂಬಂಧಿಸಿದ ಉಪ ಕ್ರಮಗಳನ್ನು ಒಳಗೊಂಡಂತೆ ಕರ್ನಾಟಕದ ಆರ್ಥಿಕತೆಯ ಅಭಿವೃದ್ಧಿ ಕುರಿತ ವಿಷಯಗಳು; [Development of Karnataka's economy, including measures relating to rural development, Panchayat Raj institutions and rural cooperative institutions]",
     "notes": [
+      "[[SDA_Karnataka_Economic_Survey_2025_26_Highlights]]",
       "[[SDA_Karnataka_Economy_RDPR_Cooperatives]]"
     ],
     "pyq": 54,
-    "expected": 2,
+    "expected": 9,
     "status": "covered"
   },
   {
@@ -77,7 +79,7 @@
       "[[SDA_Karnataka_Environment_and_Development]]"
     ],
     "pyq": 26,
-    "expected": 1,
+    "expected": 3,
     "status": "covered"
   },
   {

@@ -52,3 +52,10 @@ Because **FDA (9–10 Jan)** has higher weightage and covers every SDA topic at 
 - **Day 8:** `SDA_General_Kannada_v2.html`, `SDA_General_English_v2.html`, `SDA_Computer_Knowledge_v2.html`, `SDA_General_Knowledge_v2.html`
 - **Day 9:** `SDA_Full_P1_v2.html` + `SDA_Full_P2_v2.html` + error review
 - **Day 10:** Light revision of all `> [!summary]` boxes, maps & infographics only!
+
+
+## Added Deep Supplements & Annotated Pointer Maps
+- **World Geography Basics (`24/24` pins mapped):** [[SDA_World_Geography_Basics]]
+- **Economic Survey of Karnataka 2025–26 Digest:** [[SDA_Karnataka_Economic_Survey_2025_26_Highlights]]
+- **Annotated Maps:** Embedded right inside [[SDA_Geography_India_and_Karnataka]] (`india_geography_annotated.png`, `karnataka_sites_annotated.png`) and [[SDA_Karnataka_Environment_and_Development]] (`karnataka_env_annotated.png`).
+- **New Lean Topic-Drill Mock (25 Qs, 30 min, untouched originals!):** `06_Mock_Tests/SDA_Deep_Drill_Geo_Hist_EconSurvey.html`

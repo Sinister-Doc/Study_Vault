@@ -29,27 +29,37 @@
     "notes": [
       "[[Indian_Geography]]",
       "[[Karnataka_Geography]]",
+      "[[Deep_GEO_01_Karnataka_Physiography_Geology_and_Climate]]",
+      "[[Deep_GEO_02_Karnataka_Drainage_Soils_and_Agro_Zones]]",
+      "[[Deep_GEO_03_Karnataka_Biodiversity_Minerals_and_Energy]]",
+      "[[Deep_GEO_04_India_Geography_Deep_Dive]]",
+      "[[Deep_GEO_05_World_Physical_Geography_and_Mapping]]",
+      "[[Geography_Deep_Hub]]",
       "[[SOURCES_AND_CREDITS]]"
     ],
     "pyq": 47,
-    "expected": 0,
+    "expected": 9,
     "status": "covered"
   },
   {
     "id": "P1-1.4",
     "text": "(ಡಿ). ಸಮಾಜ ವಿಜ್ಞಾನ ವಿಷಯಗಳು; [Topics in social science]",
     "notes": [
-      "[[Indian_Society_and_Social_Science]]"
+      "[[Indian_Society_and_Social_Science]]",
+      "[[Deep_IN_04_Post_Independence_Society_and_Foreign_Policy]]",
+      "[[Indian_History_Deep_Hub]]"
     ],
     "pyq": 0,
-    "expected": 0,
+    "expected": 1,
     "status": "covered"
   },
   {
     "id": "P1-1.5",
     "text": "(ಇ). ಭಾರತೀಯ ಸಮಾಜ ಮತ್ತು ಅದರ ಬೆಳವಣಿಗೆಗಳ ಇತಿಹಾಸದ ವಿಷಯಗಳು; [History of Indian society and its development]",
     "notes": [
-      "[[Indian_Society_and_Social_Science]]"
+      "[[Indian_Society_and_Social_Science]]",
+      "[[Deep_IN_04_Post_Independence_Society_and_Foreign_Policy]]",
+      "[[Indian_History_Deep_Hub]]"
     ],
     "pyq": 1,
     "expected": 0,
@@ -61,20 +71,36 @@
     "notes": [
       "[[Ancient_and_Medieval_India]]",
       "[[Karnataka_History_and_Culture]]",
-      "[[Modern_India_and_Freedom_Struggle]]"
+      "[[Modern_India_and_Freedom_Struggle]]",
+      "[[Deep_KA_01_Prehistory_and_Early_Dynasties]]",
+      "[[Deep_KA_02_Badami_Chalukyas_and_Rashtrakutas]]",
+      "[[Deep_KA_03_Kalyana_Chalukyas_Hoysalas_and_Vachana]]",
+      "[[Deep_KA_04_Vijayanagara_Bahmani_Adil_Shahi_and_Nayakas]]",
+      "[[Deep_KA_05_Mysore_Kingdom_Wodeyars_Hyder_Tipu_and_Dewans]]",
+      "[[Deep_KA_06_Karnataka_Armed_Revolts_and_Freedom_Struggle]]",
+      "[[Karnataka_History_Deep_Hub]]",
+      "[[Deep_IN_01_Ancient_India_Indus_to_Guptas]]",
+      "[[Deep_IN_02_Medieval_India_Sultanate_Mughals_Marathas]]",
+      "[[Deep_IN_03_Modern_India_and_National_Movement]]",
+      "[[Indian_History_Deep_Hub]]"
     ],
     "pyq": 72,
-    "expected": 0,
+    "expected": 9,
     "status": "covered"
   },
   {
     "id": "P1-1.7",
     "text": "(ಜಿ). ಭಾರತದ ಸಂವಿಧಾನ ಮತ್ತು ಸಾರ್ವಜನಿಕ ಆಡಳಿತ; [Constitution of India and public administration]",
     "notes": [
-      "[[Indian_Constitution_and_Public_Admin]]"
+      "[[Indian_Constitution_and_Public_Admin]]",
+      "[[Deep_POL_01_Constitutional_Framework_Rights_and_Duties]]",
+      "[[Deep_POL_02_Executives_Legislatures_Judiciary_and_Federalism]]",
+      "[[Deep_POL_03_Constitutional_Bodies_Public_Admin_and_Transparency]]",
+      "[[Deep_POL_04_Panchayati_Raj_Urban_Bodies_and_Article_371J]]",
+      "[[Polity_Governance_Deep_Hub]]"
     ],
     "pyq": 35,
-    "expected": 2,
+    "expected": 7,
     "status": "covered"
   },
   {
@@ -91,60 +117,81 @@
     "id": "P1-1.9",
     "text": "(ಐ). ಕರ್ನಾಟಕದ ಸಾಮಾಜಿಕ ಮತ್ತು ಸಾಂಸ್ಕೃತಿಕ ಇತಿಹಾಸದ ವಿಷಯಗಳು; [Social and cultural history of Karnataka]",
     "notes": [
-      "[[Karnataka_History_and_Culture]]"
+      "[[Karnataka_History_and_Culture]]",
+      "[[Deep_KA_02_Badami_Chalukyas_and_Rashtrakutas]]",
+      "[[Deep_KA_03_Kalyana_Chalukyas_Hoysalas_and_Vachana]]",
+      "[[Deep_KA_04_Vijayanagara_Bahmani_Adil_Shahi_and_Nayakas]]",
+      "[[Deep_KA_05_Mysore_Kingdom_Wodeyars_Hyder_Tipu_and_Dewans]]",
+      "[[Deep_KA_06_Karnataka_Armed_Revolts_and_Freedom_Struggle]]",
+      "[[Deep_KA_07_Unification_Land_Reforms_and_Culture]]",
+      "[[Karnataka_History_Deep_Hub]]"
     ],
     "pyq": 3,
-    "expected": 0,
+    "expected": 1,
     "status": "covered"
   },
   {
     "id": "P1-1.10",
     "text": "(ಜೆ). ಸ್ವಾತಂತ್ರ್ಯಾ ನಂತರದಲ್ಲಿ ಕರ್ನಾಟಕದ ಭೂ ಸುಧಾರಣೆಗಳು ಮತ್ತು ಸಾಮಾಜಿಕ ಬದಲಾವಣೆಗಳ ವಿಷಯಗಳು; [Land reforms and social changes in Karnataka after Independence]",
     "notes": [
-      "[[Karnataka_Land_Reforms_and_Social_Change]]"
+      "[[Karnataka_Land_Reforms_and_Social_Change]]",
+      "[[Deep_KA_07_Unification_Land_Reforms_and_Culture]]",
+      "[[Karnataka_History_Deep_Hub]]"
     ],
     "pyq": 2,
-    "expected": 1,
+    "expected": 2,
     "status": "covered"
   },
   {
     "id": "P1-1.11",
     "text": "(ಕೆ). ಕರ್ನಾಟಕದ ಅರ್ಥವ್ಯವಸ್ಥೆ: ಅದರ ಸಾಮರ್ಥ್ಯ ಮತ್ತು ದೌರ್ಬಲ್ಯತೆ: ಪ್ರಸ್ತುತ ಸ್ಥಿತಿಗತಿ ಕುರಿತ ವಿಷಯಗಳು; [Economy of Karnataka: its strengths and weaknesses; present status]",
     "notes": [
-      "[[Karnataka_Economy_Overview]]"
+      "[[Karnataka_Economy_Overview]]",
+      "[[Deep_ECON_01_Economic_Survey_of_Karnataka_2025_26]]",
+      "[[Deep_ECON_02_Karnataka_Budget_2026_27_and_Schemes]]",
+      "[[Deep_ECON_03_Indian_Economy_Banking_Planning_and_Union_Budget]]",
+      "[[Economic_Survey_Deep_Hub]]"
     ],
     "pyq": 40,
-    "expected": 1,
+    "expected": 11,
     "status": "covered"
   },
   {
     "id": "P1-1.12",
     "text": "(ಎಲ್). ಗ್ರಾಮೀಣಾಭಿವೃದ್ಧಿ, ಪಂಚಾಯತ್ ರಾಜ್ ಸಂಸ್ಥೆಗಳು ಮತ್ತು ಗ್ರಾಮೀಣ ಸಹಕಾರ ಸಂಸ್ಥೆಗಳ ವಿಷಯಗಳು; [Rural development, Panchayat Raj institutions and rural cooperative institutions]",
     "notes": [
-      "[[Rural_Development_Panchayat_Raj_Cooperatives]]"
+      "[[Rural_Development_Panchayat_Raj_Cooperatives]]",
+      "[[Deep_POL_04_Panchayati_Raj_Urban_Bodies_and_Article_371J]]",
+      "[[Polity_Governance_Deep_Hub]]",
+      "[[Deep_ECON_02_Karnataka_Budget_2026_27_and_Schemes]]",
+      "[[Economic_Survey_Deep_Hub]]"
     ],
     "pyq": 30,
-    "expected": 1,
+    "expected": 2,
     "status": "covered"
   },
   {
     "id": "P1-1.13",
     "text": "(ಎಂ). ಕರ್ನಾಟಕ ಪರಿಣಾಮಕಾರಿ ಆಡಳಿತಕ್ಕಾಗಿ ವಿಜ್ಞಾನ ಮತ್ತು ತಂತ್ರಜ್ಞಾನದ ಪಾತ್ರ ಕುರಿತ ವಿಷಯಗಳು; [Role of science and technology for effective administration in Karnataka]",
     "notes": [
-      "[[Science_Tech_in_Karnataka_Administration]]"
+      "[[Science_Tech_in_Karnataka_Administration]]",
+      "[[Deep_POL_03_Constitutional_Bodies_Public_Admin_and_Transparency]]",
+      "[[Polity_Governance_Deep_Hub]]"
     ],
     "pyq": 0,
-    "expected": 1,
+    "expected": 2,
     "status": "covered"
   },
   {
     "id": "P1-1.14",
     "text": "(ಎನ್). ಕರ್ನಾಟಕದ ಪರಿಸರ ಸಂಬಂಧಿ ಸಮಸ್ಯೆಗಳು ಮತ್ತು ಅಭಿವೃದ್ಧಿ ಕುರಿತ ವಿಷಯಗಳು; [Environmental issues and development in Karnataka]",
     "notes": [
-      "[[Karnataka_Environment_and_Development]]"
+      "[[Karnataka_Environment_and_Development]]",
+      "[[Deep_GEO_03_Karnataka_Biodiversity_Minerals_and_Energy]]",
+      "[[Geography_Deep_Hub]]"
     ],
     "pyq": 19,
-    "expected": 1,
+    "expected": 3,
     "status": "covered"
   },
   {

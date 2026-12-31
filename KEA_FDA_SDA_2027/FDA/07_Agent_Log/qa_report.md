@@ -28,3 +28,16 @@
 - **Double-shading (`multiple`) penalty:** Official KEA PDFs are silent on double-shading; configured conservatively as `"wrong"` (`-0.25`) in `exam_config.json`. Confirm against the physical OMR booklet instructions on exam day.
 - **Parked items (unverifiable / pending as of `2026-12-30`):** See `_Unverified_Parking_Lot.md` (7 remaining items, e.g., rescheduled Karnataka Ratna ceremony date, post-Aug 2026 CVC, unannounced Sahitya Akademi 2026 / 61st Jnanpith / NSA 2026 editions — none asserted in any note).
 - **Third Nano Banana infographic (`Computer Knowledge`):** Hit temporary server `503` capacity error; covered instead with clean Mermaid diagrams (Memory Hierarchy pyramid + OSI 7-Layer stack) inside `Computer_Knowledge_Complete.md`.
+
+
+---
+
+## Round-2 Textbook-Depth Expansion QA (`2026-12-30` evening)
+- **Added 5 modular deep folders (28 files, `~55,000+` body words)** modeled on `StudyArchive/KPSC/AGY/03_Notes` and aligned to canonical textbooks (*Suryanath U. Kamath*, *R. S. Sharma*, *Satish Chandra*, *Spectrum*, *Prof. K. Ranganatha*, *G. C. Leong*, *Majid Husain*, *M. Laxmikanth*, *D. D. Basu*, *2nd ARC*, *674-p DES Economic Survey 2025–26 PDF*).
+- **Added 4 numbered-pin annotated pointer maps** (`karnataka_sites_annotated.png`, `karnataka_env_annotated.png`, `india_geography_annotated.png`, `world_geography_annotated.png`) visually inspected and placed right beside matching `[Pin ...]` tables.
+- **Added 1 new lean topic-drill mock** (`FDA_Deep_Drill_Hist_Geo_Polity_EconSurvey.html`, 40 Qs, 45 min, `omr-style`, `deep_drill_bank.json` `bank: OK`); **all 13 original HTML mocks untouched**.
+- **Deep Independent Fact-Checking:**
+  - Deep Verifier A (`05_Deep_*`, `06_Deep_*`, `07_Deep_*`): **76 checked → 65 confirmed, 11 corrected in place, 0 parked**; **36/36 Mermaid diagrams** passed `mermaid-verify` AST + headless Chromium (`mmdc`)!
+  - Deep Verifier B (`08_Deep_*`, `09_Deep_*` + SDA supplements): **66 checked → 60 confirmed, 6 corrected in place, 0 parked**; **21/21 Mermaid diagrams** clean!
+  - **Grand total across all 7 independent audits:** **`492` claims audited → `409` confirmed, `83` corrected in place, `0` unverified claims in notes.**
+- **Final Automated Checks:** `traceability`: **18/18 covered, 0 missing** · `lint --profile prep --all`: **83 md files, 52 notes checked → 0 error(s), 0 warning(s)**.

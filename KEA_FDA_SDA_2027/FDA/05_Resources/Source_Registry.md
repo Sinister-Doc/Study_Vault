@@ -30,3 +30,13 @@
 - **Primary PYQ Sourcing:** All verbatim questions in `FDA/05_Resources/Question_Bank/pyq_raw_fda.json` are sourced from Rank 16 (`source_tier: 2`), cross-referenced to KEA revised final key dates; original booklet PDFs can be cross-checked visually against Ranks 4, 5, and 18.
 - **Current Affairs & Economy:** Prefer Ranks 6, 7, 8, and 12 for exact dates, scheme names, and Karnataka fiscal numbers.
 - **Degree-Level FDA Depth:** Supplement KTBS (Rank 9) with PUC/NCERT textbooks (Rank 11), India Code statutory text (Rank 13), and Economic Survey 2025–26 (Rank 8) to handle FDA's multi-statement and UPSC-style Paper-1 questions.
+
+
+## Canonical Textbook & Statutory References (Synced from `StudyArchive/KPSC/AGY` & `VAO/AGY`)
+| Subject | Canonical Textbook / Statute | Used In |
+|---|---|---|
+| Karnataka History & Culture | **Dr. Suryanath U. Kamath**, *A Concise History of Karnataka*; *Epigraphia Carnatica* (B. L. Rice); KTBS Class 6–10 & PUC History | `05_Deep_Karnataka_History/` |
+| Indian History & National Movement | **R. S. Sharma**, *India's Ancient Past*; **Satish Chandra**, *Medieval India*; **Rajiv Ahir (Spectrum)**; **Bipan Chandra**; NCERT Class 6–12 | `06_Deep_Indian_History/` |
+| Geography (KA, India & World) | **Prof. K. Ranganatha / Dr. M. B. Patil**, *Geography of Karnataka*; **G. C. Leong**; **Majid Husain**, *Geography of India*; NCERT Class 11–12 | `07_Deep_Geography_Karnataka_and_World/` |
+| Polity, Governance & PRIs | **M. Laxmikanth**, *Indian Polity*; **D. D. Basu**; **2nd ARC Reports** (1st/4th/6th, `darpg.gov.in`); KA Gram Swaraj & Panchayat Raj Act 1993; Sakala Act 2011 (2026 Amend); Land Reforms Act 1961/1974/2020 | `08_Deep_Polity_and_Governance/` |
+| Economic Survey & Economy | Official **674-p Economic Survey of Karnataka 2025–26 PDF** (`des.karnataka.gov.in`); Karnataka Budget 2026–27 (`finance.karnataka.gov.in` / PRS); Union Budget 2026–27 (`indiabudget.gov.in`); **Ramesh Singh**, *Indian Economy* | `09_Deep_Economic_Survey_and_Budget/` |

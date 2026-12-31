@@ -83,3 +83,13 @@
 1. **Paper-2 (50%):** [[General_Kannada_Grammar_and_Usage]], [[General_English_Grammar_and_Vocab]], [[Computer_Knowledge_Complete]] + `FDA_Full_P2_v1.html`.
 2. **Top-ROI Paper-1:** [[Karnataka_History_and_Culture]], [[Indian_Constitution_and_Public_Admin]], [[Karnataka_Geography]], [[Karnataka_Environment_and_Development]], [[Rural_Development_Panchayat_Raj_Cooperatives]], [[Karnataka_Land_Reforms_and_Social_Change]], [[Practical_Knowledge_and_Mental_Ability]].
 3. **Current Affairs:** All 4 `> [!summary]` boxes + `FDA_Full_P1_v1.html` + `FDA_General_Knowledge_v1.html`.
+
+
+## Textbook-Depth Reference Track (Pick & Choose as Needed)
+If you want full textbook detail on any subject (matching the `KPSC/AGY` structure — *Dr. Suryanath U. Kamath*, *R. S. Sharma*, *Satish Chandra*, *Spectrum*, *Prof. K. Ranganatha*, *G. C. Leong*, *Majid Husain*, *M. Laxmikanth*, *2nd ARC*, and the *674-p DES Economic Survey 2025–26 PDF*):
+- **Karnataka History & Culture (7 chapters):** [[Karnataka_History_Deep_Hub]]
+- **Indian History & National Movement (4 chapters):** [[Indian_History_Deep_Hub]]
+- **Geography — Karnataka, India & World + 4 Annotated Pointer Maps (5 chapters):** [[Geography_Deep_Hub]]
+- **Polity & Governance (4 chapters):** [[Polity_Governance_Deep_Hub]]
+- **Economic Survey 2025–26 & Budget 2026–27 (3 chapters):** [[Economic_Survey_Deep_Hub]]
+- **New Lean Topic-Drill Mock (40 Qs, 45 min, untouched originals!):** `06_Mock_Tests/FDA_Deep_Drill_Hist_Geo_Polity_EconSurvey.html`

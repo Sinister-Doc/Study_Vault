@@ -1,0 +1,906 @@
+{
+  "exam": "KEA SDA 2026-27 Deep Textbook Drill",
+  "generated": "2026-12-30",
+  "questions": [
+    {
+      "id": "DD-SDA-001",
+      "exam": "KEA Deep Textbook Drill 2026-27",
+      "year": 2026,
+      "paper": "P1",
+      "qno": 1,
+      "subject": "General Knowledge",
+      "syllabus_id": "P1-1.5",
+      "label": "expected",
+      "verbatim": false,
+      "source_url": "https://www.noaa.gov/",
+      "source_tier": 1,
+      "key_source": "Triple-verified 2026-12-30 deep textbook drill (expected, NOT PYQ)",
+      "text": "Which strait (Pin S1 on World Geography map) connects the Persian Gulf with the Gulf of Oman?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Strait of Malacca"
+        },
+        {
+          "label": "B",
+          "text": "Strait of Hormuz"
+        },
+        {
+          "label": "C",
+          "text": "Bab-el-Mandeb"
+        },
+        {
+          "label": "D",
+          "text": "Strait of Gibraltar"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Strait of Hormuz (Pin S1) links the Persian Gulf and the Gulf of Oman.",
+      "style": "direct"
+    },
+    {
+      "id": "DD-SDA-002",
+      "exam": "KEA Deep Textbook Drill 2026-27",
+      "year": 2026,
+      "paper": "P1",
+      "qno": 2,
+      "subject": "General Knowledge",
+      "syllabus_id": "P1-1.5",
+      "label": "expected",
+      "verbatim": false,
+      "source_url": "https://www.noaa.gov/",
+      "source_tier": 1,
+      "key_source": "Triple-verified 2026-12-30 deep textbook drill (expected, NOT PYQ)",
+      "text": "Which of these ocean currents is a WARM current?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Humboldt / Peru Current (Pin C1)"
+        },
+        {
+          "label": "B",
+          "text": "Benguela Current (Pin C2)"
+        },
+        {
+          "label": "C",
+          "text": "Labrador Current (Pin C3)"
+        },
+        {
+          "label": "D",
+          "text": "Kuroshio Current (Pin W2)"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Kuroshio (W2) and Gulf Stream (W1) are warm currents (red pins); Humboldt, Benguela, and Labrador are cold.",
+      "style": "direct"
+    },
+    {
+      "id": "DD-SDA-003",
+      "exam": "KEA Deep Textbook Drill 2026-27",
+      "year": 2026,
+      "paper": "P1",
+      "qno": 3,
+      "subject": "General Knowledge",
+      "syllabus_id": "P1-1.5",
+      "label": "expected",
+      "verbatim": false,
+      "source_url": "https://ncert.nic.in/",
+      "source_tier": 1,
+      "key_source": "Triple-verified 2026-12-30 deep textbook drill (expected, NOT PYQ)",
+      "text": "Match the temperate grasslands with their regions:\n(a) Prairies — (i) Argentina\n(b) Pampas — (ii) North America\n(c) Velds — (iii) Australia\n(d) Downs — (iv) South Africa",
+      "options": [
+        {
+          "label": "A",
+          "text": "(a)-(ii), (b)-(i), (c)-(iv), (d)-(iii)"
+        },
+        {
+          "label": "B",
+          "text": "(a)-(i), (b)-(ii), (c)-(iv), (d)-(iii)"
+        },
+        {
+          "label": "C",
+          "text": "(a)-(ii), (b)-(iv), (c)-(i), (d)-(iii)"
+        },
+        {
+          "label": "D",
+          "text": "(a)-(iii), (b)-(i), (c)-(iv), (d)-(ii)"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Prairies = N. America (L7), Pampas = Argentina (L8), Velds = S. Africa (L9), Downs = Australia (L11).",
+      "style": "match"
+    },
+    {
+      "id": "DD-SDA-004",
+      "exam": "KEA Deep Textbook Drill 2026-27",
+      "year": 2026,
+      "paper": "P1",
+      "qno": 4,
+      "subject": "General Knowledge",
+      "syllabus_id": "P1-1.5",
+      "label": "expected",
+      "verbatim": false,
+      "source_url": "https://ncert.nic.in/",
+      "source_tier": 1,
+      "key_source": "Triple-verified 2026-12-30 deep textbook drill (expected, NOT PYQ)",
+      "text": "If it is 12:00 noon at Greenwich (0°), what is the local time at IST (82.5°E)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "4:30 PM"
+        },
+        {
+          "label": "B",
+          "text": "5:00 PM"
+        },
+        {
+          "label": "C",
+          "text": "5:30 PM"
+        },
+        {
+          "label": "D",
+          "text": "6:00 PM"
+        }
+      ],
+      "answer": "C",
+      "explanation": "1° = 4 min -> 82.5 × 4 = 330 min = 5 hours 30 minutes ahead of GMT = 5:30 PM.",
+      "style": "numerical"
+    },
+    {
+      "id": "DD-SDA-005",
+      "exam": "KEA Deep Textbook Drill 2026-27",
+      "year": 2026,
+      "paper": "P1",
+      "qno": 5,
+      "subject": "General Knowledge",
+      "syllabus_id": "P1-1.5",
+      "label": "expected",
+      "verbatim": false,
+      "source_url": "https://ncert.nic.in/",
+      "source_tier": 1,
+      "key_source": "Triple-verified 2026-12-30 deep textbook drill (expected, NOT PYQ)",
+      "text": "Which discontinuity separates the Earth's Crust from the Mantle?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Gutenberg"
+        },
+        {
+          "label": "B",
+          "text": "Mohorovicic (Moho)"
+        },
+        {
+          "label": "C",
+          "text": "Lehmann"
+        },
+        {
+          "label": "D",
+          "text": "Conrad"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Mohorovicic (Moho) separates Crust & Mantle; Gutenberg = Mantle/Outer Core; Lehmann = Outer/Inner Core.",
+      "style": "direct"
+    },
+    {
+      "id": "DD-SDA-006",
+      "exam": "KEA Deep Textbook Drill 2026-27",
+      "year": 2026,
+      "paper": "P1",
+      "qno": 6,
+      "subject": "General Knowledge",
+      "syllabus_id": "P1-1.5",
+      "label": "expected",
+      "verbatim": false,
+      "source_url": "https://ncert.nic.in/",
+      "source_tier": 1,
+      "key_source": "Triple-verified 2026-12-30 deep textbook drill (expected, NOT PYQ)",
+      "text": "Which is the highest peak of the Eastern Ghats (Pin 6 on India Geography map)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Mahendragiri (1,501 m)"
+        },
+        {
+          "label": "B",
+          "text": "Jindhagada (1,690 m)"
+        },
+        {
+          "label": "C",
+          "text": "Anaimudi (2,695 m)"
+        },
+        {
+          "label": "D",
+          "text": "Guru Shikhar (1,722 m)"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Jindhagada (1,690 m, Andhra Pradesh) is the highest peak of the Eastern Ghats.",
+      "style": "direct"
+    },
+    {
+      "id": "DD-SDA-007",
+      "exam": "KEA Deep Textbook Drill 2026-27",
+      "year": 2026,
+      "paper": "P1",
+      "qno": 7,
+      "subject": "General Knowledge",
+      "syllabus_id": "P1-1.5",
+      "label": "expected",
+      "verbatim": false,
+      "source_url": "https://www.pib.gov.in/",
+      "source_tier": 1,
+      "key_source": "Triple-verified 2026-12-30 deep textbook drill (expected, NOT PYQ)",
+      "text": "Which city became the headquarters of South Coast Railway (SCoR), operational 1 June 2026?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Vijayawada"
+        },
+        {
+          "label": "B",
+          "text": "Visakhapatnam"
+        },
+        {
+          "label": "C",
+          "text": "Secunderabad"
+        },
+        {
+          "label": "D",
+          "text": "Hubballi"
+        }
+      ],
+      "answer": "B",
+      "explanation": "SCoR (18th operational zone incl. Kolkata Metro) is headquartered at Visakhapatnam (Pin 12).",
+      "style": "direct"
+    },
+    {
+      "id": "DD-SDA-008",
+      "exam": "KEA Deep Textbook Drill 2026-27",
+      "year": 2026,
+      "paper": "P1",
+      "qno": 8,
+      "subject": "General Knowledge",
+      "syllabus_id": "P1-1.5",
+      "label": "expected",
+      "verbatim": false,
+      "source_url": "https://shipmin.gov.in/",
+      "source_tier": 1,
+      "key_source": "Triple-verified 2026-12-30 deep textbook drill (expected, NOT PYQ)",
+      "text": "What is India's revised coastline (29 Apr 2025) and Karnataka's share?",
+      "options": [
+        {
+          "label": "A",
+          "text": "7,516.60 km / 320 km"
+        },
+        {
+          "label": "B",
+          "text": "11,098.81 km / 343.30 km"
+        },
+        {
+          "label": "C",
+          "text": "15,106.7 km / 343.30 km"
+        },
+        {
+          "label": "D",
+          "text": "10,000 km / 300 km"
+        }
+      ],
+      "answer": "B",
+      "explanation": "MoPSW/SoI/NHO 29 Apr 2025 revision: India = 11,098.81 km, Karnataka = 343.30 km.",
+      "style": "direct"
+    },
+    {
+      "id": "DD-SDA-009",
+      "exam": "KEA Deep Textbook Drill 2026-27",
+      "year": 2026,
+      "paper": "P1",
+      "qno": 9,
+      "subject": "General Knowledge",
+      "syllabus_id": "P1-1.5",
+      "label": "expected",
+      "verbatim": false,
+      "source_url": "https://karnataka.gov.in/",
+      "source_tier": 1,
+      "key_source": "Triple-verified 2026-12-30 deep textbook drill (expected, NOT PYQ)",
+      "text": "Which Karnataka district hosts the Gogi Uranium deposit (Pin 11) and Hutti Gold Mines (Pin 10) respectively?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Raichur and Yadgir"
+        },
+        {
+          "label": "B",
+          "text": "Yadgir and Raichur"
+        },
+        {
+          "label": "C",
+          "text": "Kolar and Ballari"
+        },
+        {
+          "label": "D",
+          "text": "Chikkamagaluru and Yadgir"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Gogi Uranium = Yadgir; Hutti Gold = Raichur; KGF = Kolar.",
+      "style": "direct"
+    },
+    {
+      "id": "DD-SDA-010",
+      "exam": "KEA Deep Textbook Drill 2026-27",
+      "year": 2026,
+      "paper": "P1",
+      "qno": 10,
+      "subject": "General Knowledge",
+      "syllabus_id": "P1-1.8",
+      "label": "expected",
+      "verbatim": false,
+      "source_url": "https://www.thehindu.com/",
+      "source_tier": 1,
+      "key_source": "Triple-verified 2026-12-30 deep textbook drill (expected, NOT PYQ)",
+      "text": "In the SAIEE 2021–25 DNA-based Elephant Census (Oct 2025), how many elephants were recorded in Karnataka (#1 in India)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "4,500"
+        },
+        {
+          "label": "B",
+          "text": "5,200"
+        },
+        {
+          "label": "C",
+          "text": "6,013"
+        },
+        {
+          "label": "D",
+          "text": "7,500"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Karnataka ranked #1 with 6,013 elephants (India total 22,446); the earlier 2023 state visual/dung estimate was 6,395.",
+      "style": "direct"
+    },
+    {
+      "id": "DD-SDA-011",
+      "exam": "KEA Deep Textbook Drill 2026-27",
+      "year": 2026,
+      "paper": "P1",
+      "qno": 11,
+      "subject": "General Knowledge",
+      "syllabus_id": "P1-1.8",
+      "label": "expected",
+      "verbatim": false,
+      "source_url": "https://indianwetlands.in/",
+      "source_tier": 1,
+      "key_source": "Triple-verified 2026-12-30 deep textbook drill (expected, NOT PYQ)",
+      "text": "Which Ramsar wetland site in Karnataka is the LARGEST by area (4,801 ha, Pin R3)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Ranganathittu BS"
+        },
+        {
+          "label": "B",
+          "text": "Ankasamudra BCR"
+        },
+        {
+          "label": "C",
+          "text": "Aghanashini Estuary"
+        },
+        {
+          "label": "D",
+          "text": "Magadi Kere CR"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Aghanashini Estuary (Uttara Kannada) covers 4,801 ha — far larger than Ranganathittu (518 ha), Ankasamudra (98.76 ha), and Magadi Kere (54.38 ha).",
+      "style": "direct"
+    },
+    {
+      "id": "DD-SDA-012",
+      "exam": "KEA Deep Textbook Drill 2026-27",
+      "year": 2026,
+      "paper": "P1",
+      "qno": 12,
+      "subject": "General Knowledge",
+      "syllabus_id": "P1-1.7",
+      "label": "expected",
+      "verbatim": false,
+      "source_url": "https://des.karnataka.gov.in/",
+      "source_tier": 1,
+      "key_source": "Triple-verified 2026-12-30 deep textbook drill (expected, NOT PYQ)",
+      "text": "According to the DES Economic Survey of Karnataka 2025–26, which district has the HIGHEST and which has the LOWEST Per Capita Income?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Bengaluru Urban & Kalaburagi"
+        },
+        {
+          "label": "B",
+          "text": "Dakshina Kannada & Raichur"
+        },
+        {
+          "label": "C",
+          "text": "Udupi & Yadgir"
+        },
+        {
+          "label": "D",
+          "text": "Mysuru & Bidar"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Bengaluru Urban = ₹8,55,960 (#1) vs Kalaburagi = ₹1,44,449 (#31).",
+      "style": "direct"
+    },
+    {
+      "id": "DD-SDA-013",
+      "exam": "KEA Deep Textbook Drill 2026-27",
+      "year": 2026,
+      "paper": "P1",
+      "qno": 13,
+      "subject": "General Knowledge",
+      "syllabus_id": "P1-1.7",
+      "label": "expected",
+      "verbatim": false,
+      "source_url": "https://prsindia.org/budgets/states/karnataka-budget-analysis-2026-27",
+      "source_tier": 1,
+      "key_source": "Triple-verified 2026-12-30 deep textbook drill (expected, NOT PYQ)",
+      "text": "What is Karnataka's real GSDP growth rate (2025–26 AE) and total Karnataka Budget 2026–27 outlay?",
+      "options": [
+        {
+          "label": "A",
+          "text": "7.4% and ₹3,71,383 cr"
+        },
+        {
+          "label": "B",
+          "text": "8.1% and ₹4,48,004 cr"
+        },
+        {
+          "label": "C",
+          "text": "6.5% and ₹4,12,688 cr"
+        },
+        {
+          "label": "D",
+          "text": "9.1% and ₹5,12,860 cr"
+        }
+      ],
+      "answer": "B",
+      "explanation": "DES Survey 2025–26 real GSDP growth = 8.1% (vs India 7.4%); Budget 2026–27 gross outlay = ₹4,48,004 cr (net ₹4,12,688 cr).",
+      "style": "direct"
+    },
+    {
+      "id": "DD-SDA-014",
+      "exam": "KEA Deep Textbook Drill 2026-27",
+      "year": 2026,
+      "paper": "P1",
+      "qno": 14,
+      "subject": "General Knowledge",
+      "syllabus_id": "P1-1.7",
+      "label": "expected",
+      "verbatim": false,
+      "source_url": "https://www.thehindu.com/news/national/karnataka/",
+      "source_tier": 1,
+      "key_source": "Triple-verified 2026-12-30 deep textbook drill (expected, NOT PYQ)",
+      "text": "How many taluks did the Prof. M. Govinda Rao Committee (31 Jan 2026) identify as backward out of 236 taluks in Karnataka?",
+      "options": [
+        {
+          "label": "A",
+          "text": "114"
+        },
+        {
+          "label": "B",
+          "text": "136"
+        },
+        {
+          "label": "C",
+          "text": "172"
+        },
+        {
+          "label": "D",
+          "text": "200"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Govinda Rao Committee (31 Jan 2026) identified 172/236 backward taluks (93 Most, 36 More, 43 Backward; 64 Developed). Nanjundappa (2002) had 114/175.",
+      "style": "direct"
+    },
+    {
+      "id": "DD-SDA-015",
+      "exam": "KEA Deep Textbook Drill 2026-27",
+      "year": 2026,
+      "paper": "P1",
+      "qno": 15,
+      "subject": "General Knowledge",
+      "syllabus_id": "P1-1.7",
+      "label": "expected",
+      "verbatim": false,
+      "source_url": "https://www.pib.gov.in/",
+      "source_tier": 1,
+      "key_source": "Triple-verified 2026-12-30 deep textbook drill (expected, NOT PYQ)",
+      "text": "Under the 16th Finance Commission (2026–31), Karnataka's share of central divisible tax pool moved from 3.647% to:",
+      "options": [
+        {
+          "label": "A",
+          "text": "3.200%"
+        },
+        {
+          "label": "B",
+          "text": "3.647%"
+        },
+        {
+          "label": "C",
+          "text": "4.131%"
+        },
+        {
+          "label": "D",
+          "text": "4.713%"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Karnataka's share increased from 3.647% (15th FC) to 4.131% (16th FC), helped by the new 10% Contribution-to-GDP weight.",
+      "style": "direct"
+    },
+    {
+      "id": "DD-SDA-016",
+      "exam": "KEA Deep Textbook Drill 2026-27",
+      "year": 2026,
+      "paper": "P1",
+      "qno": 16,
+      "subject": "General Knowledge",
+      "syllabus_id": "P1-1.7",
+      "label": "expected",
+      "verbatim": false,
+      "source_url": "https://www.rbi.org.in/",
+      "source_tier": 1,
+      "key_source": "Triple-verified 2026-12-30 deep textbook drill (expected, NOT PYQ)",
+      "text": "What is the RBI Repo Rate set by the Monetary Policy Committee on 2–4 December 2026?",
+      "options": [
+        {
+          "label": "A",
+          "text": "5.25%"
+        },
+        {
+          "label": "B",
+          "text": "5.50%"
+        },
+        {
+          "label": "C",
+          "text": "6.00%"
+        },
+        {
+          "label": "D",
+          "text": "6.50%"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Per rbi.org.in (2–4 Dec 2026 MPC): Repo Rate = 6.00% (SDF 5.75%, MSF/Bank Rate 6.25%, CRR 3.00%, SLR 18.00%).",
+      "style": "direct"
+    },
+    {
+      "id": "DD-SDA-017",
+      "exam": "KEA Deep Textbook Drill 2026-27",
+      "year": 2026,
+      "paper": "P1",
+      "qno": 17,
+      "subject": "General Knowledge",
+      "syllabus_id": "P1-1.4",
+      "label": "expected",
+      "verbatim": false,
+      "source_url": "https://textbooks.karnataka.gov.in/",
+      "source_tier": 1,
+      "key_source": "Triple-verified 2026-12-30 deep textbook drill (expected, NOT PYQ)",
+      "text": "Who composed the Talagunda Pillar Inscription and who sculpted the Belur Chennakeshava Temple (1117 CE)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Ravikirti; Ruvari Mallitamma"
+        },
+        {
+          "label": "B",
+          "text": "Kubja; Dasoja & Chavana"
+        },
+        {
+          "label": "C",
+          "text": "Pampa; Chavundaraya"
+        },
+        {
+          "label": "D",
+          "text": "Kubja; Ravikirti"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Kubja composed the Talagunda inscription; Dasoja & Chavana sculpted Belur (1117 CE), while Ruvari Mallitamma worked later (1196–1268 CE).",
+      "style": "direct"
+    },
+    {
+      "id": "DD-SDA-018",
+      "exam": "KEA Deep Textbook Drill 2026-27",
+      "year": 2026,
+      "paper": "P1",
+      "qno": 18,
+      "subject": "General Knowledge",
+      "syllabus_id": "P1-1.4",
+      "label": "expected",
+      "verbatim": false,
+      "source_url": "https://asi.nic.in/",
+      "source_tier": 1,
+      "key_source": "Triple-verified 2026-12-30 deep textbook drill (expected, NOT PYQ)",
+      "text": "Where are the Sannati and Kanaganahalli Ashokan Edict sites located in Karnataka?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Raichur district"
+        },
+        {
+          "label": "B",
+          "text": "Kalaburagi district"
+        },
+        {
+          "label": "C",
+          "text": "Koppal district"
+        },
+        {
+          "label": "D",
+          "text": "Chitradurga district"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Sannati and Kanaganahalli lie in Chitapur taluk, Kalaburagi district (Maski = Raichur; Brahmagiri = Chitradurga).",
+      "style": "direct"
+    },
+    {
+      "id": "DD-SDA-019",
+      "exam": "KEA Deep Textbook Drill 2026-27",
+      "year": 2026,
+      "paper": "P1",
+      "qno": 19,
+      "subject": "General Knowledge",
+      "syllabus_id": "P1-1.6",
+      "label": "expected",
+      "verbatim": false,
+      "source_url": "https://prsindia.org/",
+      "source_tier": 1,
+      "key_source": "Triple-verified 2026-12-30 deep textbook drill (expected, NOT PYQ)",
+      "text": "Under the Karnataka Sakala Services (Amendment) Act, 2026 (passed Aug 2026), what fine applies to officials for major delay/wrongful rejection AND to false/malicious complaints?",
+      "options": [
+        {
+          "label": "A",
+          "text": "₹100"
+        },
+        {
+          "label": "B",
+          "text": "₹500"
+        },
+        {
+          "label": "C",
+          "text": "Up to ₹1,500"
+        },
+        {
+          "label": "D",
+          "text": "₹25,000"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Baseline delay compensation remains ₹20/day max ₹500 (Sec. 9), while the Aug 2026 Amendment added up to ₹1,500 penalty on officials and ₹1,500 fine on false complaints.",
+      "style": "direct"
+    },
+    {
+      "id": "DD-SDA-020",
+      "exam": "KEA Deep Textbook Drill 2026-27",
+      "year": 2026,
+      "paper": "P1",
+      "qno": 20,
+      "subject": "General Knowledge",
+      "syllabus_id": "P1-1.6",
+      "label": "expected",
+      "verbatim": false,
+      "source_url": "https://www.thehindu.com/news/national/karnataka/",
+      "source_tier": 1,
+      "key_source": "Triple-verified 2026-12-30 deep textbook drill (expected, NOT PYQ)",
+      "text": "How many city corporations and wards are covered under the Greater Bengaluru Authority (GBA, Act No. 36 of 2025)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "3 corporations, 198 wards"
+        },
+        {
+          "label": "B",
+          "text": "4 corporations, 243 wards"
+        },
+        {
+          "label": "C",
+          "text": "5 corporations, 369 wards"
+        },
+        {
+          "label": "D",
+          "text": "7 corporations, 400 wards"
+        }
+      ],
+      "answer": "C",
+      "explanation": "GBA currently has 5 city corporations and 369 wards (Act allows up to 7 corporations).",
+      "style": "direct"
+    },
+    {
+      "id": "DD-SDA-021",
+      "exam": "KEA Deep Textbook Drill 2026-27",
+      "year": 2026,
+      "paper": "P1",
+      "qno": 21,
+      "subject": "General Knowledge",
+      "syllabus_id": "P1-1.3",
+      "label": "expected",
+      "verbatim": false,
+      "source_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2350310",
+      "source_tier": 1,
+      "key_source": "Triple-verified 2026-12-30 deep textbook drill (expected, NOT PYQ)",
+      "text": "Which Constitutional Amendment Act notified on 16 April 2026 provides 33% Women's Reservation in Lok Sabha & State Assemblies?",
+      "options": [
+        {
+          "label": "A",
+          "text": "103rd Amendment"
+        },
+        {
+          "label": "B",
+          "text": "105th Amendment"
+        },
+        {
+          "label": "C",
+          "text": "106th Amendment"
+        },
+        {
+          "label": "D",
+          "text": "107th Amendment"
+        }
+      ],
+      "answer": "C",
+      "explanation": "The 106th Amendment Act (2023) was notified in force on 16 April 2026; the 107th Amendment Act (assent 12 Dec 2026) sets LS 850 / Assemblies 650 / freeze till 2051.",
+      "style": "direct"
+    },
+    {
+      "id": "DD-SDA-022",
+      "exam": "KEA Deep Textbook Drill 2026-27",
+      "year": 2026,
+      "paper": "P1",
+      "qno": 22,
+      "subject": "General Knowledge",
+      "syllabus_id": "P1-1.7",
+      "label": "expected",
+      "verbatim": false,
+      "source_url": "https://des.karnataka.gov.in/",
+      "source_tier": 1,
+      "key_source": "Triple-verified 2026-12-30 deep textbook drill (expected, NOT PYQ)",
+      "text": "In Karnataka's Economic Survey 2025–26, which sector grew the FASTEST in real GSVA?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Services (8.1%)"
+        },
+        {
+          "label": "B",
+          "text": "Industry (6.7%)"
+        },
+        {
+          "label": "C",
+          "text": "Agriculture & Allied (9.1%)"
+        },
+        {
+          "label": "D",
+          "text": "Mining (4.0%)"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Agriculture & Allied (10.77% share) grew fastest at +9.1%, followed by Services (+8.1%) and Industry (+6.7%).",
+      "style": "direct"
+    },
+    {
+      "id": "DD-SDA-023",
+      "exam": "KEA Deep Textbook Drill 2026-27",
+      "year": 2026,
+      "paper": "P1",
+      "qno": 23,
+      "subject": "General Knowledge",
+      "syllabus_id": "P1-1.5",
+      "label": "expected",
+      "verbatim": false,
+      "source_url": "https://waterresources.karnataka.gov.in/",
+      "source_tier": 1,
+      "key_source": "Triple-verified 2026-12-30 deep textbook drill (expected, NOT PYQ)",
+      "text": "Which major dam in Karnataka is the tallest (101 m)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "KRS Dam"
+        },
+        {
+          "label": "B",
+          "text": "Supa Dam"
+        },
+        {
+          "label": "C",
+          "text": "Alamatti Dam"
+        },
+        {
+          "label": "D",
+          "text": "Tungabhadra Dam"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Supa Dam (101 m, Kali River) is Karnataka's tallest dam; Linganamakki (~151.75 TMC) has the largest storage capacity.",
+      "style": "direct"
+    },
+    {
+      "id": "DD-SDA-024",
+      "exam": "KEA Deep Textbook Drill 2026-27",
+      "year": 2026,
+      "paper": "P1",
+      "qno": 24,
+      "subject": "General Knowledge",
+      "syllabus_id": "P1-1.5",
+      "label": "expected",
+      "verbatim": false,
+      "source_url": "https://www.npcil.nic.in/",
+      "source_tier": 1,
+      "key_source": "Triple-verified 2026-12-30 deep textbook drill (expected, NOT PYQ)",
+      "text": "Which unit of Kaiga Nuclear Plant received AERB clearance on 24 Feb 2026 and began First Pour of Concrete on 1 Mar 2026?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Units 1 & 2"
+        },
+        {
+          "label": "B",
+          "text": "Units 3 & 4"
+        },
+        {
+          "label": "C",
+          "text": "Units 5 & 6 (2×700 MW PHWR)"
+        },
+        {
+          "label": "D",
+          "text": "Units 7 & 8"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Kaiga Units 5 & 6 (2×700 MW PHWR) will expand Kaiga capacity from 880 MW to 2,280 MW.",
+      "style": "direct"
+    },
+    {
+      "id": "DD-SDA-025",
+      "exam": "KEA Deep Textbook Drill 2026-27",
+      "year": 2026,
+      "paper": "P1",
+      "qno": 25,
+      "subject": "General Knowledge",
+      "syllabus_id": "P1-1.7",
+      "label": "expected",
+      "verbatim": false,
+      "source_url": "https://des.karnataka.gov.in/",
+      "source_tier": 1,
+      "key_source": "Triple-verified 2026-12-30 deep textbook drill (expected, NOT PYQ)",
+      "text": "What is Karnataka's official share of India's total coffee production, and how many GI tags does Karnataka hold (latest: Patteda Anchu, Mar 2025)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "~40% and 35 GI tags"
+        },
+        {
+          "label": "B",
+          "text": "~71% and 49 GI tags"
+        },
+        {
+          "label": "C",
+          "text": "~55% and 42 GI tags"
+        },
+        {
+          "label": "D",
+          "text": "~85% and 55 GI tags"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Karnataka produces ~71% of India's coffee and holds 49 registered GI tags (latest confirmed grant: Patteda Anchu Sarees & Fabrics, 28 Mar 2025).",
+      "style": "direct"
+    }
+  ]
+}

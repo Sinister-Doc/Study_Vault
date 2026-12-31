@@ -51,3 +51,15 @@ All 34 study notes across **FDA (23)** and **SDA (11)** were audited by **5 inde
 | Verifier #4 | FDA Notes `03_Polity_Science_Aptitude` (5) + SDA Paper-1 Notes (7) + cross-vault checks | `fact_check_polity_sci_sda.md` | 68 | 55 | 13 | 0 |
 | Verifier #5 | FDA Paper-2 (4) + SDA Paper-2 (3) | `fact_check_paper2.md` | 65 | 50 | 15 | 0 |
 | **Total** | **All 34 Study Notes (FDA + SDA)** | **5 ledgers** | **350** | **284** | **66** | **0** |
+
+---
+
+## Deep Textbook Modules Independent Fact-Check Rollup (2026-12-30)
+
+| Auditor | Scope | Ledger File | Checked | Confirmed | Corrected in Place | Parked |
+|---|---|---|---:|---:|---:|---:|
+| Deep Verifier A | `05_Deep_Karnataka_History` (Hub+7), `06_Deep_Indian_History` (Hub+4), `07_Deep_Geography_Karnataka_and_World` (Hub+5) — 19 files | `fact_check_deep_hist_geo.md` | 76 | 65 | 11 | 0 |
+
+| Deep Verifier A | FDA `05_Deep_Karnataka_History` (8) + `06_Deep_Indian_History` (5) + `07_Deep_Geography` (6) | `fact_check_deep_hist_geo.md` | 76 | 65 | 11 | 0 |
+| Deep Verifier B | FDA `08_Deep_Polity` (5) + `09_Deep_Econ_Survey` (4) + SDA World Geo & Econ Survey (2) | `fact_check_deep_polity_econ.md` | 66 | 60 | 6 | 0 |
+| **Grand Total (All Rounds)** | **64 Study & Hub Files Across FDA + SDA** | **7 audit ledgers** | **492** | **409** | **83** | **0** |

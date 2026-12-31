@@ -30,3 +30,10 @@
 - **Primary PYQ Sourcing:** All verbatim questions in `SDA/05_Resources/Question_Bank/pyq_raw_sda.json` are sourced from Rank 16 (`source_tier: 2`), cross-referenced to KEA revised final key dates; original booklet PDFs can be cross-checked visually against Ranks 4, 5, and 18.
 - **PUC-Level SDA Focus:** KTBS Class 6–10 (Rank 7) and II PUC textbooks (Rank 8) directly cover SDA's core Paper-1 and Paper-2 grammar/CS facts; note from Oct 2026 SDA papers that even SDA now features 45% P1 / 42% P2 multi-statement/matching questions!
 - **Current Affairs & Economy:** Prefer Ranks 6, 10, 11, and 12 for exact dates and statistics.
+
+
+## Canonical Textbook & Statutory References (Synced from `StudyArchive/KPSC/AGY` & `VAO/AGY`)
+- **Karnataka History:** Dr. Suryanath U. Kamath, *A Concise History of Karnataka*; KTBS Class 6–10 & PUC History
+- **Geography (KA, India & World):** Prof. K. Ranganatha, *Geography of Karnataka*; G. C. Leong; NCERT Class 6–12
+- **Polity & Administration:** M. Laxmikanth, *Indian Polity*; Karnataka Gram Swaraj & Panchayat Raj Act, 1993; Karnataka Land Revenue Act, 1964
+- **Economy & Survey:** Official DES *Economic Survey of Karnataka 2025–26* (`des.karnataka.gov.in`); Karnataka Budget 2026–27 (`prsindia.org`)

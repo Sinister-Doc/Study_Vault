@@ -17,8 +17,17 @@
 
 | Vault | Level | Notes | Offline OMR Mocks | Verbatim PYQs | Start Here |
 |---|---|---:|---:|---:|---|
-| **`FDA/` (PRIMARY)** | Degree (15 P1 topics + 3 P2) | **23** (19 core + 4 CA) | **13** (3 Full P1, 2 Full P2, 8 Subject) | **794** single-key (+1 dual-key archived) | [[FDA/00_START_HERE\|FDA Start Here]] · [[FDA/01_Study_Plan\|10-Day FDA Sprint Plan]] |
-| **`SDA/` (Separate)** | II PUC (8 P1 topics + 3 P2) | **11** (10 core + 1 CA Quick Pack) | **12** (2 Full P1, 2 Full P2, 8 Subject) | **974** single-key (+17 dual-key archived) | [[SDA/00_START_HERE\|SDA Start Here]] · [[SDA/01_Study_Plan\|SDA Study Plan]] |
+| **`FDA/` (PRIMARY)** | Degree (15 P1 topics + 3 P2) | **51** (19 Quick + **28 Textbook-Depth across 5 Hubs** + 4 CA) | **14** (3 Full P1, 2 Full P2, 8 Subject + **1 Deep Drill**) | **794** single-key (+1 dual-key archived) | [[FDA/00_START_HERE\|FDA Start Here]] · [[FDA/01_Study_Plan\|10-Day FDA Sprint Plan]] |
+| **`SDA/` (Separate)** | II PUC (8 P1 topics + 3 P2) | **13** (12 core + **World Geo & Econ Survey** + 1 CA Quick Pack) | **13** (2 Full P1, 2 Full P2, 8 Subject + **1 Deep Drill**) | **974** single-key (+17 dual-key archived) | [[SDA/00_START_HERE\|SDA Start Here]] · [[SDA/01_Study_Plan\|SDA Study Plan]] |
+
+## Two Ways to Study (Pick What You Need!)
+- **10-Day Fast Sprint:** Follow [[FDA/01_Study_Plan]] (`03_Notes/01–04` Quick notes + `04_Current_Affairs_GK/` + `06_Mock_Tests/`).
+- **Textbook-Depth Reference Track** *(matching `StudyArchive/KPSC/AGY/03_Notes` — read chapter-by-chapter where you want deeper mastery!)*:
+  - **Karnataka History & Culture** *(Suryanath U. Kamath / Epigraphia Carnatica / KTBS)*: [[FDA/03_Notes/05_Deep_Karnataka_History/Karnataka_History_Deep_Hub|Karnataka History Deep Hub]] (7 chapters)
+  - **Indian History & National Movement** *(R. S. Sharma / Satish Chandra / Spectrum / Bipan Chandra)*: [[FDA/03_Notes/06_Deep_Indian_History/Indian_History_Deep_Hub|Indian History Deep Hub]] (4 chapters)
+  - **Geography of Karnataka, India & World** *(Ranganatha / G. C. Leong / Majid Husain / NCERT + **4 Annotated Pointer Maps**)*: [[FDA/03_Notes/07_Deep_Geography_Karnataka_and_World/Geography_Deep_Hub|Geography Deep Hub]] (5 chapters)
+  - **Polity & Governance** *(M. Laxmikanth / D. D. Basu / 2nd ARC / KA Acts)*: [[FDA/03_Notes/08_Deep_Polity_and_Governance/Polity_Governance_Deep_Hub|Polity & Governance Deep Hub]] (4 chapters)
+  - **Economic Survey of Karnataka 2025–26 & Budget 2026–27** *(Official 674-p DES PDF / PRS / RBI)*: [[FDA/03_Notes/09_Deep_Economic_Survey_and_Budget/Economic_Survey_Deep_Hub|Economic Survey Deep Hub]] (3 chapters)
 
 ## What Our PYQ Analysis Found (1,586 Verbatim KEA Questions, 2023–2026)
 
