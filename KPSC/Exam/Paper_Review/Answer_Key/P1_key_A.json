@@ -1,0 +1,407 @@
+{
+  "P1": {
+    "series": "J",
+    "answers": {
+      "1": {
+        "answer": "B",
+        "confidence": "high"
+      },
+      "2": {
+        "answer": "C",
+        "confidence": "high"
+      },
+      "3": {
+        "answer": "D",
+        "confidence": "high"
+      },
+      "4": {
+        "answer": "D",
+        "confidence": "high"
+      },
+      "5": {
+        "answer": "C",
+        "confidence": "high"
+      },
+      "6": {
+        "answer": "D",
+        "confidence": "high"
+      },
+      "7": {
+        "answer": "B",
+        "confidence": "high"
+      },
+      "8": {
+        "answer": "C",
+        "confidence": "high"
+      },
+      "9": {
+        "answer": "C",
+        "confidence": "high"
+      },
+      "10": {
+        "answer": "D",
+        "confidence": "high"
+      },
+      "11": {
+        "answer": "C",
+        "confidence": "high"
+      },
+      "12": {
+        "answer": "D",
+        "confidence": "high"
+      },
+      "13": {
+        "answer": "C",
+        "confidence": "high"
+      },
+      "14": {
+        "answer": "C",
+        "confidence": "high"
+      },
+      "15": {
+        "answer": "C",
+        "confidence": "high"
+      },
+      "16": {
+        "answer": "A",
+        "confidence": "high"
+      },
+      "17": {
+        "answer": "B",
+        "confidence": "high"
+      },
+      "18": {
+        "answer": "D",
+        "confidence": "high"
+      },
+      "19": {
+        "answer": "B",
+        "confidence": "high"
+      },
+      "20": {
+        "answer": "C",
+        "confidence": "high"
+      },
+      "21": {
+        "answer": "B",
+        "confidence": "high"
+      },
+      "22": {
+        "answer": "B",
+        "confidence": "high"
+      },
+      "23": {
+        "answer": "C",
+        "confidence": "high"
+      },
+      "24": {
+        "answer": "C",
+        "confidence": "high"
+      },
+      "25": {
+        "answer": "A",
+        "confidence": "high"
+      },
+      "26": {
+        "answer": "B",
+        "confidence": "high"
+      },
+      "27": {
+        "answer": "A",
+        "confidence": "high"
+      },
+      "28": {
+        "answer": "C",
+        "confidence": "high"
+      },
+      "29": {
+        "answer": "B",
+        "confidence": "high"
+      },
+      "30": {
+        "answer": "D",
+        "confidence": "high"
+      },
+      "31": {
+        "answer": "C",
+        "confidence": "high"
+      },
+      "32": {
+        "answer": "D",
+        "confidence": "high"
+      },
+      "33": {
+        "answer": "B",
+        "confidence": "high"
+      },
+      "34": {
+        "answer": "C",
+        "confidence": "high"
+      },
+      "35": {
+        "answer": "C",
+        "confidence": "high"
+      },
+      "36": {
+        "answer": "D",
+        "confidence": "high"
+      },
+      "37": {
+        "answer": "D",
+        "confidence": "high"
+      },
+      "38": {
+        "answer": "C",
+        "confidence": "high"
+      },
+      "39": {
+        "answer": "C",
+        "confidence": "high"
+      },
+      "40": {
+        "answer": "B",
+        "confidence": "high"
+      },
+      "41": {
+        "answer": "B",
+        "confidence": "high"
+      },
+      "42": {
+        "answer": "B",
+        "confidence": "high"
+      },
+      "43": {
+        "answer": "C",
+        "confidence": "high"
+      },
+      "44": {
+        "answer": "A",
+        "confidence": "high"
+      },
+      "45": {
+        "answer": "C",
+        "confidence": "high"
+      },
+      "46": {
+        "answer": "C",
+        "confidence": "high"
+      },
+      "47": {
+        "answer": "D",
+        "confidence": "high"
+      },
+      "48": {
+        "answer": "B",
+        "confidence": "high"
+      },
+      "49": {
+        "answer": "B",
+        "confidence": "high"
+      },
+      "50": {
+        "answer": "D",
+        "confidence": "high"
+      },
+      "51": {
+        "answer": "A",
+        "confidence": "high"
+      },
+      "52": {
+        "answer": "A",
+        "confidence": "high"
+      },
+      "53": {
+        "answer": "B",
+        "confidence": "high"
+      },
+      "54": {
+        "answer": "B",
+        "confidence": "high"
+      },
+      "55": {
+        "answer": "B",
+        "confidence": "high"
+      },
+      "56": {
+        "answer": "B",
+        "confidence": "high"
+      },
+      "57": {
+        "answer": "D",
+        "confidence": "high"
+      },
+      "58": {
+        "answer": "B",
+        "confidence": "high"
+      },
+      "59": {
+        "answer": "B",
+        "confidence": "high"
+      },
+      "60": {
+        "answer": "D",
+        "confidence": "high"
+      },
+      "61": {
+        "answer": "C",
+        "confidence": "high"
+      },
+      "62": {
+        "answer": "C",
+        "confidence": "high"
+      },
+      "63": {
+        "answer": "D",
+        "confidence": "high"
+      },
+      "64": {
+        "answer": "A",
+        "confidence": "high"
+      },
+      "65": {
+        "answer": "C",
+        "confidence": "high"
+      },
+      "66": {
+        "answer": "C",
+        "confidence": "high"
+      },
+      "67": {
+        "answer": "B",
+        "confidence": "high"
+      },
+      "68": {
+        "answer": "D",
+        "confidence": "high"
+      },
+      "69": {
+        "answer": "A",
+        "confidence": "high"
+      },
+      "70": {
+        "answer": "C",
+        "confidence": "high"
+      },
+      "71": {
+        "answer": "A",
+        "confidence": "high"
+      },
+      "72": {
+        "answer": "D",
+        "confidence": "high"
+      },
+      "73": {
+        "answer": "B",
+        "confidence": "high"
+      },
+      "74": {
+        "answer": "B",
+        "confidence": "high"
+      },
+      "75": {
+        "answer": "C",
+        "confidence": "high"
+      },
+      "76": {
+        "answer": "C",
+        "confidence": "high"
+      },
+      "77": {
+        "answer": "B",
+        "confidence": "high"
+      },
+      "78": {
+        "answer": "A",
+        "confidence": "high"
+      },
+      "79": {
+        "answer": "D",
+        "confidence": "high"
+      },
+      "80": {
+        "answer": "A",
+        "confidence": "high"
+      },
+      "81": {
+        "answer": "B",
+        "confidence": "high"
+      },
+      "82": {
+        "answer": "A",
+        "confidence": "high"
+      },
+      "83": {
+        "answer": "D",
+        "confidence": "high"
+      },
+      "84": {
+        "answer": "C",
+        "confidence": "high"
+      },
+      "85": {
+        "answer": "C",
+        "confidence": "high"
+      },
+      "86": {
+        "answer": "C",
+        "confidence": "high"
+      },
+      "87": {
+        "answer": "B",
+        "confidence": "high"
+      },
+      "88": {
+        "answer": "A",
+        "confidence": "high"
+      },
+      "89": {
+        "answer": "B",
+        "confidence": "high"
+      },
+      "90": {
+        "answer": "B",
+        "confidence": "high"
+      },
+      "91": {
+        "answer": "C",
+        "confidence": "high"
+      },
+      "92": {
+        "answer": "C",
+        "confidence": "high"
+      },
+      "93": {
+        "answer": "A",
+        "confidence": "high"
+      },
+      "94": {
+        "answer": "B",
+        "confidence": "high"
+      },
+      "95": {
+        "answer": "A",
+        "confidence": "high"
+      },
+      "96": {
+        "answer": "C",
+        "confidence": "high"
+      },
+      "97": {
+        "answer": "A",
+        "confidence": "high"
+      },
+      "98": {
+        "answer": "D",
+        "confidence": "high"
+      },
+      "99": {
+        "answer": "D",
+        "confidence": "high"
+      },
+      "100": {
+        "answer": "A",
+        "confidence": "high"
+      }
+    }
+  }
+}

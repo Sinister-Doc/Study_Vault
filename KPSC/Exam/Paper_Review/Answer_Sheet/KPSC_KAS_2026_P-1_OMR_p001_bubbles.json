@@ -1,0 +1,1176 @@
+{
+  "bubble_diameter_px": 26,
+  "rows": 25,
+  "blocks": [
+    {
+      "block": 0,
+      "questions": [
+        {
+          "number": 1,
+          "row": 0,
+          "read": "E",
+          "fills": [
+            0.249,
+            0.336,
+            0.36,
+            0.34,
+            0.874
+          ],
+          "uncertain": true
+        },
+        {
+          "number": 2,
+          "row": 1,
+          "read": "E",
+          "fills": [
+            0.265,
+            0.379,
+            0.348,
+            0.34,
+            0.787
+          ],
+          "uncertain": true
+        },
+        {
+          "number": 3,
+          "row": 2,
+          "read": "D",
+          "fills": [
+            0.241,
+            0.344,
+            0.356,
+            0.862,
+            0.336
+          ],
+          "uncertain": true
+        },
+        {
+          "number": 4,
+          "row": 3,
+          "read": "A",
+          "fills": [
+            0.933,
+            0.364,
+            0.36,
+            0.348,
+            0.34
+          ],
+          "uncertain": true
+        },
+        {
+          "number": 5,
+          "row": 4,
+          "read": "C",
+          "fills": [
+            0.233,
+            0.379,
+            0.858,
+            0.348,
+            0.221
+          ],
+          "uncertain": true
+        },
+        {
+          "number": 6,
+          "row": 5,
+          "read": "D",
+          "fills": [
+            0.249,
+            0.34,
+            0.364,
+            0.934,
+            0.237
+          ],
+          "uncertain": true
+        },
+        {
+          "number": 7,
+          "row": 6,
+          "read": "A",
+          "fills": [
+            0.858,
+            0.372,
+            0.364,
+            0.375,
+            0.249
+          ],
+          "uncertain": true
+        },
+        {
+          "number": 8,
+          "row": 7,
+          "read": "C",
+          "fills": [
+            0.245,
+            0.36,
+            0.87,
+            0.336,
+            0.348
+          ],
+          "uncertain": true
+        },
+        {
+          "number": 9,
+          "row": 8,
+          "read": "E",
+          "fills": [
+            0.249,
+            0.375,
+            0.372,
+            0.348,
+            0.888
+          ],
+          "uncertain": true
+        },
+        {
+          "number": 10,
+          "row": 9,
+          "read": "D",
+          "fills": [
+            0.249,
+            0.36,
+            0.375,
+            0.893,
+            0.336
+          ],
+          "uncertain": true
+        },
+        {
+          "number": 11,
+          "row": 10,
+          "read": "B",
+          "fills": [
+            0.252,
+            0.87,
+            0.372,
+            0.36,
+            0.344
+          ],
+          "uncertain": true
+        },
+        {
+          "number": 12,
+          "row": 11,
+          "read": "C",
+          "fills": [
+            0.245,
+            0.334,
+            0.885,
+            0.364,
+            0.328
+          ],
+          "uncertain": true
+        },
+        {
+          "number": 13,
+          "row": 12,
+          "read": "E",
+          "fills": [
+            0.233,
+            0.368,
+            0.347,
+            0.356,
+            0.904
+          ],
+          "uncertain": true
+        },
+        {
+          "number": 14,
+          "row": 13,
+          "read": "C",
+          "fills": [
+            0.237,
+            0.36,
+            0.901,
+            0.348,
+            0.352
+          ],
+          "uncertain": true
+        },
+        {
+          "number": 15,
+          "row": 14,
+          "read": "C",
+          "fills": [
+            0.281,
+            0.356,
+            0.85,
+            0.352,
+            0.372
+          ],
+          "uncertain": true
+        },
+        {
+          "number": 16,
+          "row": 15,
+          "read": "A",
+          "fills": [
+            0.957,
+            0.341,
+            0.379,
+            0.368,
+            0.364
+          ],
+          "uncertain": true
+        },
+        {
+          "number": 17,
+          "row": 16,
+          "read": "B",
+          "fills": [
+            0.268,
+            0.838,
+            0.383,
+            0.375,
+            0.372
+          ],
+          "uncertain": true
+        },
+        {
+          "number": 18,
+          "row": 17,
+          "read": "E",
+          "fills": [
+            0.253,
+            0.366,
+            0.383,
+            0.387,
+            0.934
+          ],
+          "uncertain": true
+        },
+        {
+          "number": 19,
+          "row": 18,
+          "read": "E",
+          "fills": [
+            0.259,
+            0.385,
+            0.395,
+            0.387,
+            0.957
+          ],
+          "uncertain": true
+        },
+        {
+          "number": 20,
+          "row": 19,
+          "read": "A",
+          "fills": [
+            0.929,
+            0.423,
+            0.395,
+            0.383,
+            0.368
+          ],
+          "uncertain": true
+        },
+        {
+          "number": 21,
+          "row": 20,
+          "read": "B",
+          "fills": [
+            0.249,
+            0.933,
+            0.338,
+            0.375,
+            0.352
+          ],
+          "uncertain": true
+        },
+        {
+          "number": 22,
+          "row": 21,
+          "read": "A",
+          "fills": [
+            0.917,
+            0.35,
+            0.353,
+            0.387,
+            0.213
+          ],
+          "uncertain": true
+        },
+        {
+          "number": 23,
+          "row": 22,
+          "read": "D",
+          "fills": [
+            0.249,
+            0.375,
+            0.303,
+            0.945,
+            0.407
+          ],
+          "uncertain": true
+        },
+        {
+          "number": 24,
+          "row": 23,
+          "read": "C",
+          "fills": [
+            0.221,
+            0.344,
+            0.901,
+            0.364,
+            0.36
+          ],
+          "uncertain": true
+        },
+        {
+          "number": 25,
+          "row": 24,
+          "read": "C",
+          "fills": [
+            0.262,
+            0.341,
+            0.913,
+            0.383,
+            0.387
+          ],
+          "uncertain": true
+        }
+      ]
+    },
+    {
+      "block": 1,
+      "questions": [
+        {
+          "number": 26,
+          "row": 0,
+          "read": "E",
+          "fills": [
+            0.273,
+            0.403,
+            0.364,
+            0.356,
+            0.832
+          ],
+          "uncertain": true
+        },
+        {
+          "number": 27,
+          "row": 1,
+          "read": "B",
+          "fills": [
+            0.245,
+            0.853,
+            0.356,
+            0.356,
+            0.437
+          ],
+          "uncertain": true
+        },
+        {
+          "number": 28,
+          "row": 2,
+          "read": "D",
+          "fills": [
+            0.265,
+            0.379,
+            0.383,
+            0.914,
+            0.348
+          ],
+          "uncertain": true
+        },
+        {
+          "number": 29,
+          "row": 3,
+          "read": "C",
+          "fills": [
+            0.245,
+            0.36,
+            0.868,
+            0.344,
+            0.431
+          ],
+          "uncertain": true
+        },
+        {
+          "number": 30,
+          "row": 7,
+          "read": "B",
+          "fills": [
+            0.241,
+            0.858,
+            0.364,
+            0.344,
+            0.328
+          ],
+          "uncertain": true
+        },
+        {
+          "number": 31,
+          "row": 8,
+          "read": "C",
+          "fills": [
+            0.225,
+            0.364,
+            0.898,
+            0.36,
+            0.352
+          ],
+          "uncertain": true
+        },
+        {
+          "number": 32,
+          "row": 9,
+          "read": "C",
+          "fills": [
+            0.257,
+            0.379,
+            0.878,
+            0.348,
+            0.213
+          ],
+          "uncertain": true
+        },
+        {
+          "number": 33,
+          "row": 10,
+          "read": "A",
+          "fills": [
+            0.934,
+            0.387,
+            0.372,
+            0.348,
+            0.332
+          ],
+          "uncertain": true
+        },
+        {
+          "number": 34,
+          "row": 11,
+          "read": "A",
+          "fills": [
+            0.883,
+            0.368,
+            0.356,
+            0.356,
+            0.344
+          ],
+          "uncertain": true
+        },
+        {
+          "number": 35,
+          "row": 12,
+          "read": "C",
+          "fills": [
+            0.245,
+            0.368,
+            0.797,
+            0.344,
+            0.348
+          ],
+          "uncertain": true
+        },
+        {
+          "number": 36,
+          "row": 13,
+          "read": "E",
+          "fills": [
+            0.241,
+            0.395,
+            0.364,
+            0.356,
+            0.944
+          ],
+          "uncertain": true
+        },
+        {
+          "number": 37,
+          "row": 14,
+          "read": "C",
+          "fills": [
+            0.265,
+            0.383,
+            0.898,
+            0.348,
+            0.34
+          ],
+          "uncertain": true
+        },
+        {
+          "number": 38,
+          "row": 15,
+          "read": "A",
+          "fills": [
+            0.797,
+            0.368,
+            0.34,
+            0.34,
+            0.352
+          ],
+          "uncertain": true
+        },
+        {
+          "number": 39,
+          "row": 16,
+          "read": "C",
+          "fills": [
+            0.233,
+            0.383,
+            0.853,
+            0.36,
+            0.344
+          ],
+          "uncertain": true
+        },
+        {
+          "number": 40,
+          "row": 17,
+          "read": "C",
+          "fills": [
+            0.265,
+            0.372,
+            0.889,
+            0.356,
+            0.324
+          ],
+          "uncertain": true
+        },
+        {
+          "number": 41,
+          "row": 18,
+          "read": "E",
+          "fills": [
+            0.229,
+            0.387,
+            0.364,
+            0.364,
+            0.883
+          ],
+          "uncertain": true
+        },
+        {
+          "number": 42,
+          "row": 19,
+          "read": "A",
+          "fills": [
+            0.921,
+            0.391,
+            0.399,
+            0.372,
+            0.352
+          ],
+          "uncertain": true
+        },
+        {
+          "number": 43,
+          "row": 20,
+          "read": "D",
+          "fills": [
+            0.257,
+            0.372,
+            0.383,
+            1.0,
+            0.352
+          ],
+          "uncertain": true
+        },
+        {
+          "number": 44,
+          "row": 22,
+          "read": "B",
+          "fills": [
+            0.265,
+            0.905,
+            0.375,
+            0.368,
+            0.391
+          ],
+          "uncertain": true
+        },
+        {
+          "number": 45,
+          "row": 23,
+          "read": "D",
+          "fills": [
+            0.249,
+            0.399,
+            0.368,
+            0.957,
+            0.387
+          ],
+          "uncertain": true
+        },
+        {
+          "number": 46,
+          "row": 24,
+          "read": "B",
+          "fills": [
+            0.257,
+            0.921,
+            0.387,
+            0.356,
+            0.372
+          ],
+          "uncertain": true
+        }
+      ]
+    },
+    {
+      "block": 2,
+      "questions": [
+        {
+          "number": 51,
+          "row": 4,
+          "read": "A",
+          "fills": [
+            0.878,
+            0.364,
+            0.375,
+            0.348,
+            0.245
+          ],
+          "uncertain": true
+        },
+        {
+          "number": 52,
+          "row": 5,
+          "read": "D",
+          "fills": [
+            0.352,
+            0.375,
+            0.364,
+            0.822,
+            0.241
+          ],
+          "uncertain": true
+        },
+        {
+          "number": 53,
+          "row": 6,
+          "read": "D",
+          "fills": [
+            0.356,
+            0.36,
+            0.344,
+            0.944,
+            0.233
+          ],
+          "uncertain": true
+        },
+        {
+          "number": 54,
+          "row": 21,
+          "read": "D",
+          "fills": [
+            0.399,
+            0.391,
+            0.375,
+            0.939,
+            0.265
+          ],
+          "uncertain": true
+        }
+      ]
+    },
+    {
+      "block": 3,
+      "questions": [
+        {
+          "number": 76,
+          "row": 0,
+          "read": "A",
+          "fills": [
+            0.751,
+            0.36,
+            0.375,
+            0.34,
+            0.368
+          ],
+          "uncertain": true
+        },
+        {
+          "number": 77,
+          "row": 1,
+          "read": "B",
+          "fills": [
+            0.253,
+            0.868,
+            0.364,
+            0.348,
+            0.36
+          ],
+          "uncertain": true
+        },
+        {
+          "number": 78,
+          "row": 2,
+          "read": "E",
+          "fills": [
+            0.253,
+            0.336,
+            0.407,
+            0.344,
+            0.863
+          ],
+          "uncertain": true
+        },
+        {
+          "number": 79,
+          "row": 3,
+          "read": "D",
+          "fills": [
+            0.229,
+            0.368,
+            0.356,
+            0.917,
+            0.332
+          ],
+          "uncertain": true
+        },
+        {
+          "number": 80,
+          "row": 4,
+          "read": "B",
+          "fills": [
+            0.375,
+            0.878,
+            0.336,
+            0.336,
+            0.229
+          ],
+          "uncertain": true
+        },
+        {
+          "number": 81,
+          "row": 5,
+          "read": "A",
+          "fills": [
+            0.838,
+            0.348,
+            0.344,
+            0.344,
+            0.269
+          ],
+          "uncertain": true
+        },
+        {
+          "number": 82,
+          "row": 6,
+          "read": "D",
+          "fills": [
+            0.368,
+            0.372,
+            0.348,
+            0.787,
+            0.249
+          ],
+          "uncertain": true
+        },
+        {
+          "number": 83,
+          "row": 7,
+          "read": "A",
+          "fills": [
+            0.888,
+            0.336,
+            0.36,
+            0.356,
+            0.352
+          ],
+          "uncertain": true
+        },
+        {
+          "number": 84,
+          "row": 8,
+          "read": "B",
+          "fills": [
+            0.253,
+            0.883,
+            0.36,
+            0.344,
+            0.34
+          ],
+          "uncertain": true
+        },
+        {
+          "number": 85,
+          "row": 9,
+          "read": "D",
+          "fills": [
+            0.375,
+            0.372,
+            0.364,
+            0.843,
+            0.206
+          ],
+          "uncertain": true
+        },
+        {
+          "number": 86,
+          "row": 10,
+          "read": "A",
+          "fills": [
+            0.873,
+            0.372,
+            0.344,
+            0.336,
+            0.261
+          ],
+          "uncertain": true
+        },
+        {
+          "number": 87,
+          "row": 11,
+          "read": "E",
+          "fills": [
+            0.241,
+            0.336,
+            0.372,
+            0.352,
+            0.822
+          ],
+          "uncertain": true
+        },
+        {
+          "number": 88,
+          "row": 12,
+          "read": "C",
+          "fills": [
+            0.257,
+            0.388,
+            0.858,
+            0.364,
+            0.328
+          ],
+          "uncertain": true
+        },
+        {
+          "number": 89,
+          "row": 13,
+          "read": "E",
+          "fills": [
+            0.257,
+            0.372,
+            0.379,
+            0.332,
+            0.843
+          ],
+          "uncertain": true
+        },
+        {
+          "number": 90,
+          "row": 14,
+          "read": "E",
+          "fills": [
+            0.245,
+            0.438,
+            0.379,
+            0.36,
+            0.953
+          ],
+          "uncertain": true
+        },
+        {
+          "number": 91,
+          "row": 15,
+          "read": "C",
+          "fills": [
+            0.249,
+            0.348,
+            0.878,
+            0.383,
+            0.332
+          ],
+          "uncertain": true
+        },
+        {
+          "number": 92,
+          "row": 16,
+          "read": "B",
+          "fills": [
+            0.261,
+            0.949,
+            0.364,
+            0.356,
+            0.336
+          ],
+          "uncertain": true
+        },
+        {
+          "number": 93,
+          "row": 17,
+          "read": "E",
+          "fills": [
+            0.269,
+            0.368,
+            0.344,
+            0.36,
+            0.913
+          ],
+          "uncertain": true
+        },
+        {
+          "number": 94,
+          "row": 18,
+          "read": "A",
+          "fills": [
+            0.919,
+            0.375,
+            0.387,
+            0.36,
+            0.36
+          ],
+          "uncertain": true
+        },
+        {
+          "number": 95,
+          "row": 19,
+          "read": "E",
+          "fills": [
+            0.257,
+            0.375,
+            0.356,
+            0.368,
+            0.949
+          ],
+          "uncertain": true
+        },
+        {
+          "number": 96,
+          "row": 20,
+          "read": "C",
+          "fills": [
+            0.29,
+            0.364,
+            0.868,
+            0.336,
+            0.257
+          ],
+          "uncertain": true
+        },
+        {
+          "number": 97,
+          "row": 21,
+          "read": "multiple",
+          "fills": [
+            0.403,
+            0.352,
+            0.375,
+            0.848,
+            1.0
+          ],
+          "uncertain": true
+        },
+        {
+          "number": 98,
+          "row": 22,
+          "read": "E",
+          "fills": [
+            0.269,
+            0.372,
+            0.364,
+            0.34,
+            0.949
+          ],
+          "uncertain": true
+        },
+        {
+          "number": 99,
+          "row": 23,
+          "read": "B",
+          "fills": [
+            0.233,
+            0.889,
+            0.364,
+            0.348,
+            0.245
+          ],
+          "uncertain": true
+        },
+        {
+          "number": 100,
+          "row": 24,
+          "read": "C",
+          "fills": [
+            0.273,
+            0.383,
+            0.868,
+            0.356,
+            0.375
+          ],
+          "uncertain": true
+        }
+      ]
+    },
+    {
+      "block": 4,
+      "questions": [
+        {
+          "number": null,
+          "row": 0,
+          "read": "B",
+          "fills": [
+            0.253,
+            0.909,
+            0.391,
+            0.383,
+            0.379
+          ],
+          "uncertain": true
+        },
+        {
+          "number": null,
+          "row": 1,
+          "read": "B",
+          "fills": [
+            0.249,
+            0.787,
+            0.383,
+            0.356,
+            0.372
+          ],
+          "uncertain": true
+        },
+        {
+          "number": null,
+          "row": 2,
+          "read": "A",
+          "fills": [
+            0.893,
+            0.395,
+            0.387,
+            0.36,
+            0.36
+          ],
+          "uncertain": true
+        },
+        {
+          "number": null,
+          "row": 3,
+          "read": "D",
+          "fills": [
+            0.225,
+            0.372,
+            0.375,
+            0.893,
+            0.36
+          ],
+          "uncertain": true
+        },
+        {
+          "number": null,
+          "row": 11,
+          "read": "E",
+          "fills": [
+            0.209,
+            0.356,
+            0.372,
+            0.36,
+            0.854
+          ],
+          "uncertain": true
+        },
+        {
+          "number": null,
+          "row": 12,
+          "read": "D",
+          "fills": [
+            0.241,
+            0.416,
+            0.364,
+            0.934,
+            0.348
+          ],
+          "uncertain": true
+        },
+        {
+          "number": null,
+          "row": 13,
+          "read": "D",
+          "fills": [
+            0.249,
+            0.372,
+            0.352,
+            1.0,
+            0.387
+          ],
+          "uncertain": true
+        },
+        {
+          "number": null,
+          "row": 14,
+          "read": "E",
+          "fills": [
+            0.261,
+            0.387,
+            0.379,
+            0.348,
+            1.0
+          ],
+          "uncertain": true
+        },
+        {
+          "number": null,
+          "row": 16,
+          "read": "E",
+          "fills": [
+            0.261,
+            0.375,
+            0.336,
+            0.34,
+            0.99
+          ],
+          "uncertain": true
+        },
+        {
+          "number": null,
+          "row": 17,
+          "read": "E",
+          "fills": [
+            0.249,
+            0.356,
+            0.332,
+            0.368,
+            0.984
+          ],
+          "uncertain": true
+        },
+        {
+          "number": null,
+          "row": 19,
+          "read": "E",
+          "fills": [
+            0.245,
+            0.372,
+            0.467,
+            0.336,
+            0.934
+          ],
+          "uncertain": true
+        },
+        {
+          "number": null,
+          "row": 22,
+          "read": "E",
+          "fills": [
+            0.257,
+            0.391,
+            0.368,
+            0.372,
+            0.985
+          ],
+          "uncertain": true
+        },
+        {
+          "number": null,
+          "row": 24,
+          "read": "A",
+          "fills": [
+            1.0,
+            0.391,
+            0.379,
+            0.344,
+            0.364
+          ],
+          "uncertain": true
+        }
+      ]
+    }
+  ],
+  "note": "ASSIST ONLY - verify every read against the enhanced image; faint, smudged or overwritten marks must be flagged, never guessed"
+}

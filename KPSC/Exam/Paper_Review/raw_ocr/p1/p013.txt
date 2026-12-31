@@ -1,0 +1,31 @@
+27. Consider the following Assertion (A) and Reason (R):
+Assertion (A): Procurement prices are fixed at a higher level as compared to the minimum
+support price.
+Reason (R): It is done essentially for the purchase of quantities needed by the Government for
+maintaining the. public distribution system and for building up buffer stocks.
+
+Choose the correct answer from the options given below.
+
+AG Both (A) and (R) are correct and (R) is the correct explanation of (A) —
+(2) Both (A) and (R) are correct but (R) is not the correct explanation of (A)
+(3) (A) is correct but (R) is incorrect
+
+(4) Both (A) and (R) are incorrect
+
+28. Which of the following statement/statements is/are correct regarding the Mahalanobis Model?
+
+(a) It was a trade model.
+
+(b) It was initially a single sector model. Then it was developed into two-sector and
+
+four-sector models.
+(c) It assumes total shiftability of capital goods once installed in any of the sectors. |
+(1) Only (a)
+(2) (a) and (b)
+(3) Only (b)
+
+(4) (a), (b) and (c)
+
+SPACE FOR ROUGH WORK
+
+671 27
